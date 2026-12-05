@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:46:33.855674",
+  "generated_at": "2026-12-05T12:32:48.932338",
   "lookback_days": 7,
   "categories": {
     "Shapewear & Vest": {
@@ -7,50 +7,50 @@
       "group": "Innerwear",
       "group_emoji": "\ud83e\ude72",
       "order": 1012,
-      "total_ads": 11,
-      "total_purchases": 65,
+      "total_ads": 12,
+      "total_purchases": 86,
       "group_summary": false,
-      "total_spend": 24182.329999999998,
-      "blended_roas": 2.9770865751976756,
-      "best_roas": 3.5496,
+      "total_spend": 35626.729999999996,
+      "blended_roas": 2.676701454217101,
+      "best_roas": 2.5935,
       "top_ads": [
         {
           "ad_name": "August2026-Paras-Invisible-Vest-MB23-Video-UGC-Dark-Post-V3-Direct-14.08.2026",
           "ad_id": "120248889937580298",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
-          "spend": 14698.41,
-          "roas": 2.9514,
-          "conv_value": 43380.78,
-          "purchases": 36,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKj6zZSboB5lbIqk5IBClx1Suh1C7zhdt_orDsSpYXL-wucc9OKkhsYfy5T--auW9xzKPkC3Geh3g3ieXqtWmC6ctPFRb--Ycv2PfrD9VJqJu3yhabFld1czPn9ne3xqvupXS8zRmhS4qBJK5MwnA2nF4mKbNyxf-CaO3T1FYrzKJL6XkLxwbv7zPUX5wOGAcsJCobuNg1oypZhFS0nsAY_1O2BAGBLYVZFyIOCMleeNkhpJB85Uuk0-nV2RRUkmz06uDcmXpA8bxGw8fWkIz5N9t72tzUJOqzJOYIMdGXgBa0rGbP1YVa4SEyiYEz4RbG-QGMlCrw4evj9cGYyKwl3wpi-kz1gIcoKkfDlPO82eGz28p2pZ3vdq6n2T-NoBjXIiMj-TxTSNP39IbK45YaZbAnCk1hZ8oKDwQiiNNnGrH_UQJpb_ZfpKGszYC1refY&t=AQKPBx3dVqcslEYrLu8"
+          "spend": 24798.66,
+          "roas": 2.5935,
+          "conv_value": 64314.58,
+          "purchases": 55,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJpZaKRf3sXTQrNRGtprbW8ZHPK8SHx9DYyygdb5gZrH3T1RCH1juVMUrqwk9Ml7vpfeluLrD3-fZq5kG8MBjx0Lb469nA68RGBtwdy2wauVIff1raISjk7waiUqzQiJ3r4LZEs7GlUsg0q6Fl9AcRet3tCKMOHcnc2kExJEjBpEGmh2yU9VFy6dFBkK2jME8S1gak4B_36mzhqWBO6shEH2vfBF1ttDPKmF90eOud_K3EBH-UxHzbR5yQA8LdFxqRqfmV1KiL359hxKAjdZBSA2RVakoOouQsAbzlXR-n3d-3K91wAiSuq64WtpsuXV1rYynOwUTzRoBfn-xq2OEBQ-QQtXZFK9S9fjcKRVyayEf9PJC1-vCG3UYKCCWXyaGCrNKfCNojm8h3VBajplRiWWBpDpLaEdaqE6e_WobmvvQ9EnwLTbZw5LcteaT-R_wU&t=AQIB2mJk5QBB5IBctuQ"
         },
         {
           "ad_name": "July2026-Designed-To-Dissappear-Invisible-Vest-MB23-Video-PLV-Studio_11-22.07.2026",
           "ad_id": "120248244290260298",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
-          "spend": 2002.34,
-          "roas": 3.5496,
-          "conv_value": 7107.45,
-          "purchases": 5,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
+          "spend": 2369.56,
+          "roas": 2.2913,
+          "conv_value": 5429.45,
+          "purchases": 4,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
           "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJGHS5eoJM_hRi_x6woxWTxM-f_QN6_RV4W7LTdi3w-hHkx2sfBFm1Y901rb2kkH4VP8VqloubQfsFaBR2w7NrCSfLPDnnk8cKzxB7j-Yv8afPzgA7mdvR9xNdu_zexw3JhQ-fzLZvJBE9WDMmPHwJ0Cw7ExTddTD_ZhvVImsx4ouBk8I1xIk6Z7iZbfejSIspRanMS6Yli1thoVotwWXN3NbliONVSQ9pjYwwYiqtjanpeLPO10jaHxCdqMSftGLCxK1Mqd8yn42-i_QUFNeL2mW3EMSsm-WgK-1BGbyEC3v8w9MWu3xg_jwur2zLzF10aQXUrUA7F3ogTa0sjURKS9qcPUzuc2R2MJ3hn93G9mQ7npuXzzGIHC8wQIy1WnP_MJPUwnoTvlSe9qiqw4E6kfOY5u_nNPTOf69gE6YXyQTYbC-Rdpt8lju4T-4CgaiI&t=AQIzJ8CTnAddSm4VBaY"
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKPC4RHxuuAILtTKpOgS5vvBShNwy_Z4aoAL25Jb3GlIhMHrNp3aeQqvH69GkA2V9zw9V7EcJEW2bs4LX3iiTg6TrqRqpWlApu_rhXcBNE2p6i11pWbGsPmF5vuJppKlU5FwOvFvNbgyKtEwwj1wM8F5QCiSwrUjD7b5tFEUXVLzyDDiZ71jb69v-6ogyDPDQwwI8Le8UelV3wusw2wsDljNHtvldvGi2OfY6pMVVmWqo3gVnrJcuRlNsL1fmyDp9fQ_vXHroA8X-We0jrjwMzQovmZYGZEOZzPbSryJFNqCWVtdPomgfxIgi90ZaSW1Hqvb2AEH9KMr_WTYORPdWKNF3RU9KtYfk0NGEmwHBVf5l1-5P6NcbWI_bEKJzbezPHZzVT0CHjR8sJMM1KYtURwmrf2KzakbKJ02lUi31um2-2P5Ul5JBsgMnQFP98No2E&t=AQJGhF0bNk9E9su_Drk"
         },
         {
           "ad_name": "October2026-Heth-Khania-Supersaint-Good-v-Bad-Invisible-Vest-MB23-Video-UGC-Dark-Post-Direct-15.10.2026",
           "ad_id": "120249955064930298",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
-          "spend": 1305.11,
-          "roas": 1.2352,
+          "spend": 1353.88,
+          "roas": 1.1907,
           "conv_value": 1612.01,
           "purchases": 1,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
           "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKlEY7aOt9CFCJlLQonjv--pUqIyUaw0NoKUvjh17yGRk8M2wyHCyObPnzauJYnHJS9LRucIbN_bNmRXDNhjfN55MZ9AjPCevG5F_wB82eprqScXiPcNddqRNWUkUTFuDQahL565JoklymJDnERI81zvxQRS3ukzJhrzYiFnjgn33d3nvtU5r8kQKNoAHEig_eGzwZYEytJSBc_Ot8oGBvH7wZ-u_sD8u-5afi7SH_rOWKbD38lRe2yzaxRrjdUzPrNto7vqcUrRBAdpAWZEoeN3WYZbcFNJM8ofy5cJegrvT_-TJ992ujbLpCW9MFtYXPQvDyG4YhjSMTeMCOwvIzf1tA-wwuMFY3qF0SV09otuDs70bfWfDANQydnwOvXLUVSRzJPbRqFivl9XXHLXyIEQVq8vgR7L9PS34NKRaEoOk15xYZZww48rV0vtt5_JIg&t=AQKTOfLTnpWVW0I-lKA"
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI-wqWzqQVHVNxCDOt7Bd0ZnD7Gb7svdPsvOe7jrJvLt39m1gbHr2gIVTPf8XWHXVjPC291X2OyvYgqjoy_XtoeFt-IEh3b7yswL0joL8umUYQ-PkHwAEVRSeC4c8v4HqRCClZn1-hLvvgoSIi1tozJNY-_VOyQHzBh9M3QOKeg4pTiV87JqKAtyVikCyyKUs47DHFbmnJBUadaPf42HbmSLOV_-1KmEx59JZsUkMkcLSno6eF9vh1a1GFscll_iY-CTMwp891v-YaG1mrBgoaqufuCy_bXZvUHf-F4kZUbhD7pwO0m6H03HxmjutfeHeeokvOIEVNM0qK9lHEUpdjdc-HbBIWd3AOFyBkerVtjqP5u-24yMhW5rthUr0A_tXAEPvcN4O5wfT3CM6HF-unjFoGvcIY6E7blxZPQifu7D3SCOopANyRo893mBCx2R6s&t=AQK31GDPghYAnClF7Kw"
         }
       ],
       "month": {
@@ -61,7 +61,7 @@
         "share": 0.0,
         "best": null,
         "best_all": {
-          "roas": 2.9514,
+          "roas": 2.5935,
           "label": "AUG",
           "is_view": false,
           "ad_name": "August2026-Paras-Invisible-Vest-MB23-Video-UGC-Dark-Post-V3-Direct-14.08.2026"
@@ -71,56 +71,63 @@
         {
           "ad_name": "Pros-MB23-Vest-Sahil-H2-UGC-Video-29.12.2025",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
-          "spend": 1053.21,
-          "roas": 1.1536,
+          "spend": 1155.82,
+          "roas": 1.0512,
           "purchases": 7
-        },
-        {
-          "ad_name": "October2026-Akshar-Mevawala-Navaratri-Hindi-Regional-Invisible-Vest-MB23-Video-UGC-PA-Direct-09.10.2026",
-          "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
-          "spend": 955.66,
-          "roas": 5.2168,
-          "purchases": 4
         },
         {
           "ad_name": "July2026-Mittal-Sab-Invisible-Vest-MB23-Video-UGC-PA-Direct-24.07.2026",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
-          "spend": 920.55,
-          "roas": 11.5887,
-          "purchases": 8
+          "spend": 1014.35,
+          "roas": 8.3524,
+          "purchases": 5
         },
         {
-          "ad_name": "June2026-Make-Invisible-The-Standard-Invisible-Vest-MB23-Video-PLV-Cinqa-26.06.2026",
+          "ad_name": "October2026-Akshar-Mevawala-Navaratri-Hindi-Regional-Invisible-Vest-MB23-Video-UGC-PA-Direct-09.10.2026",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
-          "spend": 774.57,
-          "roas": 1.7506,
-          "purchases": 2
+          "spend": 955.81,
+          "roas": 5.216,
+          "purchases": 4
         },
         {
           "ad_name": "Apr2026_Warren-direct_Invisible-Vest_MB23_Video_UGC-PA_V1_42s_07.04.2026",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
-          "spend": 767.16,
+          "spend": 833.23,
           "roas": 0.0,
-          "purchases": 0
+          "purchases": 1
+        },
+        {
+          "ad_name": "June2026-Make-Invisible-The-Standard-Invisible-Vest-MB23-Video-PLV-Cinqa-26.06.2026",
+          "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
+          "spend": 812.6,
+          "roas": 1.6687,
+          "purchases": 2
+        },
+        {
+          "ad_name": "July2026-Piyush-Gada-Invisible-Vest-MB23-Video-UGC-PA-Direct-07.07.2026",
+          "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
+          "spend": 621.01,
+          "roas": 10.1594,
+          "purchases": 5
         },
         {
           "ad_name": "November2026-Ankur-Atreya-Invisible-Vest-MB23-Video-UGC-PA-Greenroom-05.11.2026",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
-          "spend": 610.65,
-          "roas": 1.3363,
+          "spend": 612.95,
+          "roas": 1.3313,
           "purchases": 1
         },
         {
           "ad_name": "November2026-Manav-Tier-Ranking-Invisible-Vest-MB23-Video-UGC-Dark-Post-Direct-21.11.2026",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
-          "spend": 573.5,
-          "roas": 1.4859,
+          "spend": 577.1,
+          "roas": 1.4767,
           "purchases": 1
         },
         {
           "ad_name": "October2026-Shantanu-Invisible-Vest-MB23-Video-UGC-PA-Direct-15.10.2026",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Videos-09.03.2026",
-          "spend": 521.17,
+          "spend": 521.76,
           "roas": 0.0,
           "purchases": 0
         }
@@ -131,154 +138,154 @@
       "group": "Winter Overview",
       "group_emoji": "\u2744\ufe0f",
       "order": 2003,
-      "total_ads": 59,
-      "total_purchases": 1535,
+      "total_ads": 61,
+      "total_purchases": 1559,
       "group_summary": true,
-      "total_spend": 804582.9300000002,
-      "blended_roas": 3.0839152652666892,
-      "best_roas": 3.7672,
+      "total_spend": 886027.0,
+      "blended_roas": 2.8265308957853432,
+      "best_roas": 3.4746,
       "top_ads": [
         {
           "ad_name": "November2026-Avish-Rajput-Sweatpants-MB18-Video-UGC-PA-Direct-21.11.2026",
           "ad_id": "120250578117060298",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 108734.18,
-          "roas": 3.5433,
-          "conv_value": 385278.52,
-          "purchases": 227,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ6sdnYCzVVWSmBqDIxqOFUdP1owHo3nasUmgaFjQih6DSCnIzEbhPfmhI8LP5KSO3-W_LclSnbLj41MPII6C-R3PTpFpmzYnqINEPe-bYu7Xloqw6zJtuXyykHjgtHaVhlgYceth6x7b9IMQYteB4Ms7GUYiHeizN47soEM_DPr9sukwEdhJkNAnIH_QVweHrdwDAUARxs6qsgQHODpsbv4mWrRURITinOyMGS6_5mKkeJyxhA4dTstZIt5j9oP8zDpngvGgpECrycet00qk5nBWcI5NVHSTeIkjdvlNL5lpzOEiuoaN2OziwQTomVt7JkbeXBfR4c4hfML4Hwy3iT_gj-M4mXddtW67lx5G2aR-BqZLZhrXtKkxgCbj09pVbpJhxs4BVAEMergfsKmOj1H90ALB4oaSQrEF8cswr0d_Zth20pFkzvRkFEkVYUd0A&t=AQJStkxxulCiEMPe5RE"
+          "spend": 112924.73,
+          "roas": 3.3154,
+          "conv_value": 374388.97,
+          "purchases": 217,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJWh-Nm_AjXWZZjefivTaAFsrTosCI0P1G4kTL-4zNdOuSutZTj3rwsxGKy9VIBlLKgVyzpKNgmZSUNepEpIifboqrHh2Xj1v-cK15crXoFks81ZgQHSPzoYJg6cpS16ECjwfF9rI2dH2C49j1-AbQ9FqMWvxPLfRqj8Hxhl8Lj8QeJoH01jqwK2RbhYZsUQL0YRvYmCXq0bJYpLtwOLAlPHp9c0xL-hJmKO7I_gIZXXS6DLzLdmcd1dnUDYLyhcfvwrNtfQFNtvCuXAZk-hSLri7bZWGcUcTY78HKcWcvXrv7d7rjnIMVGZJ1l2_SiIlMiqQQgXQRjfudTwiqOIi0Mt0zK6ETwradzB2lUk-Pgr0D7inXuNGvorZG2MJOC4qxhF_m-U5qYC5v-KhLTJVuUztQXqMGerFP5hM_H63ORt1nP8FPt0rQ7YJfiHY2I7bs&t=AQLYF1wrha2zK3k715w"
         },
         {
           "ad_name": "November2026-Avish-Rajput-Sweatpants-MB18-Video-UGC-Dark-Post-Direct-05.11.2026",
           "ad_id": "120250322235200298",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 76575.73,
-          "roas": 2.7135,
-          "conv_value": 207788.17,
-          "purchases": 135,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJHn4xLjSyO8IEcF2jMpk4WGkwefx8FsbLjD4Q5V9bCFRyGPgvFXjAGbLQp8CnOWse6H7kCeFPrevuCuw-J8-Xsey7CkkVt4znS5S2NJk8ZuQrHgnqakn7X4evdM_K9w3ISwR7rIZYXYc5tXEHstQdgf_fdIXlaAsQc_sle8z-whZB4VTsByZ-WquQ_Xh_NagnM-d6azddwrjAkTZI49dVqH_FJgElxcrdlpwFUTHUssd23Xw1HbFVWFqGIGIMHRrVWh3fWEE1SYu1OmO5y3k4Jh5kmmpaupqCqr2McN-0yFqUqrLrD2DauAtF7MPVAiRJb25DuhGy0-2u770ca0zn9UiVrFlP8oyx488CUooCI5K16V-GYaEWG7s1hVMXq6C5RLx-odGzrxkvzOYieBD8jUMxaKdzAxrUZHKzPEhhbPLwEAheQituy_jos9XRJJ6U&t=AQJ1Y9RqqF-yLmUwAXY"
+          "spend": 81428.89,
+          "roas": 2.7727,
+          "conv_value": 225776.66,
+          "purchases": 141,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJrDrt6o6u2XfItrFpwSkW-CB-DO0nwUDnhY2B6SMhNonWcwW3EhS2_0i-cCSyq9V4rSpGUHVoj8qRp1Tlvqm9n84-sUAgHNQp3x5X_T49kUK_HYxjwDwjHl1X8aynBHxFLv1xjlQkrQ4STPt0SxPpHMN624mxZblKI-NgcSTv50xv0OcteZmlknmLvCUIKdR3j24RJdD1C6Gt_u9_Fek-QaOh-xT5Pny4xaVOIDcHHPOruSkH8-lXT3n2p8uVSIDrbvtT6QYZvw4GlQWeeQM2FzH39Ajohssbz6TfEanKLJ5aPI2zE85_MZ81K3D85lwH5E99z7HJ1_WUoHqXPmo8j3fZhn6gXvr6imxm6mPNlAQXSiygfYWZBI5b1tvw_btKm2LS7dZI2qSw47lBtlsPD3FmVxrtcX09y-z0GEQ_VNrS70NiCgU_3yfxUfxK05Go&t=AQJxf2EZzU7xfDw8bEo"
         },
         {
           "ad_name": "November2026-Ayush-Khandelwal-Sweatpants-MB18-Video-UGC-PA-Direct-23.11.2026",
           "ad_id": "120250615693140298",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 64860.43,
-          "roas": 3.3128,
-          "conv_value": 214868.87,
-          "purchases": 145,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIuKNcA7NMd7YG83CHgNj_fkw5qIx-R4FVHmouQLlUrORT0S_2I3nikHbDoDR_yzKFWBq7eoYsVhMRoxKx4Po6sQu8nbKvFgOzbILRhm9SOJq_OYxSZLAsiebPhy5-o8wlgbfzuW2MvBvN855t7tFI2y2DHNHhfN6KSkH_NbblPco9ir215HPOyv-SJNYuwSq5pNApTiIKnhCzLWLAp85926XbY1YQPvW5so6N5bU5kcQsolhfVZTVopQ3LDp8y-GBgf9EHVlDgYhHSKE9t9IEoOch_M-q4TU_S8_9MQPT8Dbmz42UpqJx0pex36WkuLq2n_q1hcDqxw-JWrRTMj26DbfNnWT8VWjS5qvyBKzPCh-zBJC7vEs2TJuYuVn2R5mjAPkAKLqRimHM-iStCwuPGh5lI8RLp-4BFQ-mnaG0se1tWpk0YSsMcW4GIyewm9Oo&t=AQKeJRxbZBMC0W2zGMQ"
+          "spend": 69735.71,
+          "roas": 2.9962,
+          "conv_value": 208944.79,
+          "purchases": 143,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLKwz7C_8q1_oQbZoV7xbcWbeFE6Y6af_POgihWbaukchfQ3m8E1iQ7UkzfOAGC9jY4MExZQjGN-97-C62kU14gh3eo3UhFhN7gAVm2opI49AB2rHoG6b6p2MyO9kWHlJ1jKaiEzz9eDp8asnRVynZISVl1oEDmc874vTLZT4jRbFgystRWkVdQ-4LsfqeJ20HlI7UNhyBni2uF00hUzj7Vk7-fGxuQddnSjM-jo7PHmgkatQfmO22fK6WvoEK59TE-1ucrVECcv1MENfF-KCwNX96OBbzBPkVX_0Tx9gN1mzKEAUb22jBJ0r3DwyHn9o2N_HRP13QqZsBaX3_OYBruVanBWg7VnAz_qsBKS7fZ3TX62rm8f_2TmPh2alf5M2OEiX_RnE_SfSp1QYQDVdsNWoRQscIlTDIogubzog-oKC4OZLSrL5DY4aNGY1c9vh8&t=AQJt48JHZvkebigyopQ"
         },
         {
           "ad_name": "November2026-Devang-Sweatpants-MB18-Video-UGC-Dark-Post-Intern-18.11.2026",
           "ad_id": "120250541382260298",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 64496.62,
-          "roas": 2.7101,
-          "conv_value": 174793.44,
-          "purchases": 114,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIKsJMC9T1_YymU2lAJt11Rb5JTRyg5e2TsYEqTE_RiNiWw1Gd5iZS-3TRc49uAEGZxZzs-8hDI3W61virXoCDCHEfBnlo1QmZZGwyEtn6iwFbY61DfGANg_Bk83BsttFm0Ew-gBDqGujCeUFE0-AxTJL0KYFcHHU6uUy8HX8rco4uUF1ghHbhQQH4F_pXEyulWz7UxmF6GZekWUvow6RSuxQumFlQRJoYdUMcLCtgOvkH2iJ1EuelmNflT6iPlNAZRTVuNy0yHn_0dDC5bENQnHNHIUnAhINmW5NrQGVkwvyXVwvKqPK84RqqUDVhwwVDrIy9gYOdIurZrIFhP2qMxlGDEUvs8o918ssq3RdlPLEJGZjO8Zpj3pL1meql11bjSMNrshlS-x_debNV83QsiZHWrDAi5dEAlJhZdJ8dGXANV1AEB8hzC6JsTCkRJM3c&t=AQKECuxbmLuwLfWnz9s"
+          "spend": 66517.83,
+          "roas": 2.5027,
+          "conv_value": 166474.4,
+          "purchases": 104,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIvJmQjclnXe9YB0lz9NWoVQRLhxWqq-zHqbT-DGrRxjx6F30keaQ3v-2ZFmZySrEF17Jyngs1mwy5nRyidXd_xBGdpExk7U9m_7dHNBnDjmlhsEHA6ozK9a6NVBjl2pEo0Qa4cm8MoKbSjYBT7WZGsApE93aNbonax0e1DE5M-pX4a_7_48tYsk1j1ytqe7pgVRLpwsJSI5Zb5hcguZGd7dmNfo8c9wpuTxKljps-ZNFERyjfq8iTwtEe2IncPgOP_I3cfebpIsIPJ_NFfayLcz_NA1GTZiX-nhxzw5UeJws-hH9KQaTPTZvZi2JdbuQsdoqVHYWNdOSRNX6jDZTf8QsithJpNi2CSo5m73euICC1bdCylLc7Pw_mE6yinf_qrZQWZZAaqagHRsTOrRs9HtKi3FoWZHZxf0Qkt8L0BUlVVgPDK0ANWasLeZtYh9-c&t=AQK08HDiKqCjr7H7Q_o"
         },
         {
           "ad_name": "November2026-Avish-Rajput-DP2-Sweatpants-CRW6-Video-UGC-Dark-Post-Direct-06.11.2026",
           "ad_id": "120250338666230298",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 54951.98,
-          "roas": 3.7379,
-          "conv_value": 205406.05,
-          "purchases": 106,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIH9ddaU1R59auHB7g9dHU1b3A5mK9Jt_1ZV6iFy9oUvk2B8SM9GCutesgiJJI8_qtluwrUq-5GktzImaHz0s_p2Kb7h2CCEDXasZQXvy-sVPuqhWm_EVr9AxmirTNZZN49dNomxa9Utbm3O_uCdcg2YUeGRlLPya13ZOyuy_SWlAVtTklQNUXZlXu2cH3wjJ-07hxnjoWgmAkE_6dzPlYQ2jU8BQnuaFelw0wBxA7OwjlA36NQjkesfOTAdVXlnERfCKSJJNrjrp9H_1K_cJ5YYIvSA2SABzdMGufBjGMUBlaOfn-e6h_kvV8uFy7zA-uahANDt5P9J97zbTV7MEuI5CF4bYrLE7_tbGG8U77aqQN-Z3gXnnsaVBGhnkE-l36QLFkbkkMw8id6_y6jsQyk8MePyqNRRPcH-EjUzOcrn2g6m6QC2ZMUSjosLMDFpdg&t=AQJR274CH7QisAe0K-8"
-        },
-        {
-          "ad_name": "November2026-Anwar-Fast-Paced-Worth-Repeating-Sweatpants-CRW11-Video-UGC-Dark-Post-Direct-14.11.2026",
-          "ad_id": "120250478208670298",
-          "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 45357.69,
-          "roas": 2.5192,
-          "conv_value": 114264.14,
-          "purchases": 50,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL-HjN2K8l-E-bCEo_cTkjbpdnCEVQC3nkUj3aDYROph73nGRWB7kXYiYE_HT6oHrjSGYTMODYNEUe0_uKKwS_k2Io-mrZtFzxnUjV4ekYuUtX0NCPrgDABB2zHN2WWuexEF0u1grf0p3i2rF0nmqvtyAcfdRsrG6QquSO7wdigj9c7zwIaRjrL_3QxxRAlFYYYC3jR6qnivDDfOaj_3Y3XeW51xtX_vMoy197zDAgt2uuKOVVZwRGUBDXvUFidDn4-L1hMuaZ9uMc0zezXgBGWUcl4qv1JVjRTuae5NQO6aKSlLZK_KxDYTvXS-u3K78RD9r11Z6jEgCF8SN8_lELpHWWNMHtLoFC1rtoKELf9WkudBXxVEsDsGYlX308qGponQBtDJyrIr4r1yz8a06zkt_gVMyeXFcT6Mn4v5res3Xrb-IvHbNkkZ33IbLoJfE0&t=AQL07jlu__EAXg59j98"
+          "spend": 61882.14,
+          "roas": 3.2029,
+          "conv_value": 198203.79,
+          "purchases": 101,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJvT6V6qcSlt9e5d9xrebu7dDgZRNlWzHxDHXxMDf4MZ1Z8Qd77tQGAvZAJDhuaoB_JDrF56XfzVznQh6DwTCW519BDAiMooDULW0PMfzuwhFDjH93Lj_iFnkfwtz6KFj8p7RC5YRkx4pt4ZkGW77UGosIzi3K9dEoW5H-ivrvWjC0F1JZwGHl5UBS0shxkAHP5uQj0XkFXEgR3nz9jRSxiKqquC7J_dcX72BQSPE0nb0cFhKSiAwhuRd1mX_sBDdobKrMTkywB1Wt9xlT64jMSLUBdu4NNk_guzj8S7n0Hvqrqw8gtMb625K67WQneF1yz05ZtpEM94oLV0WOahi4c58St0e3MX4YfBqzZ_8cSCz_4Fqrmj87e1HWINmNDq68ykeLn5cmEKj6mWaYIwL4x2Cj_Wc_pCAyZocTqB4Mz-ibExGNx1JhYOahwT3zzJnE&t=AQKQ8QGiHUa1rz662tA"
         },
         {
           "ad_name": "November2026-Detailing-vs-Fit-Fleece-Sweatpants-MB18-Video-PLV-Niti-04.11.2026",
           "ad_id": "120250296443390298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 37632.63,
-          "roas": 2.1198,
-          "conv_value": 79772.71,
-          "purchases": 56,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKgXYlSR85zEDVDnJLu8BshIcljzYIYPQcQkF7lBETl5kQ37gUIdVox30g6oIvDfnXpQAZDX_9ByNFFlvTkVqDFKj9j7hGgW3Ku_vZdtlnRfMsbhkN3NddkiA7-OshIwn7KL7Mc4_JMVb-L57i6MyNLBOiDxuVr6i60OCs0LV_VQTfEJA6cv3bxtFjxi9Ob90UFhJOpBTzoMZ3ZIKGpME2E7a-0X1DlF6rmRkL5OjTRJp9vs9I2hBaE2c4l1vTspMzX7F2lNfz4x4Be4VGOpkt-Or41-XStAhGWkkoRX27jk4ybP1pQPQMMFNTI0BPXzGTWEUJAWpXmi0j6I9yW0lmrViMuhV7O3oVO_z42ZDmPpWZ5j5ZYp2C8jLYVvR6Mcks_YYjYxoo34BbY0uc21NCt5phYhkDAsREZnSSWCvu95gaVR_Wn0-CVMzLtCPFQmDc&t=AQKx_COHAXVJ96Sa2Jk"
+          "spend": 44706.13,
+          "roas": 1.9327,
+          "conv_value": 86402.06,
+          "purchases": 58,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ86CT6BLLsSFVK_BelUAWbD4OW3TsPtJiKVsYj7Hi0Y80z1qb0X3mGueCqqSXta65zVyVF42cPJNcymbVP_XjqClzRaW4hlYbZMEV_Q-8USeQj4yeywMSmf_NmmhX_jqMoI1ZfzjF5d6IQrUnk7EEcfHcIWiuCHyzPkCDvV9tEIOlBboxMlulyDWu5q73KrzLBttTt08GRFxvEsWO1P-OnzaxxfMRfXJ_8O9LFhA0kwYHStUyZL2XT-BLaulgLu0G_UG54QCpIZNHBbNtkogB5PqIkNX6uXVCSRj-HRnA9vtkPmsaInnQPf6jxq8tlpuB97BSdHtRrrv9GVdfk3zTPd6wmKY_gVxM1oziK31c3OQLDA7uiXo-PC1jK4f7ZZ1tqKqsYcir1QOPakWE-yQPE6_U4oxF_b2jcvo6oZ7yOg7J3eKxLH4X0fiPfwkgqHE8&t=AQJcfb7c7J6wIhw8Aao"
         },
         {
-          "ad_name": "November2026-The-Cooler-Way-To-Stay-Warm-Sweatpants-MB18-Video-PLV-Internal-05.11.2026",
-          "ad_id": "120250322231790298",
+          "ad_name": "November2026-Anwar-Fast-Paced-Worth-Repeating-Sweatpants-CRW11-Video-UGC-Dark-Post-Direct-14.11.2026",
+          "ad_id": "120250478208670298",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 31761.27,
-          "roas": 3.7672,
-          "conv_value": 119652.07,
-          "purchases": 74,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJxuFv9tiGJMguZFJPCjI4Z1UM3LUBhtLlIp5s59Cm7B1GnukwBRHHlA9IpBC-kURXg6Ja4Rax3fETwwZ-M7DeqwoctY4r9JcvZxtICeCvb27ID0OYUWwRgyNa5xqKYSSArqw9t-w3yGrdwoaaHkm6eVIA8IPIsoganSwZI1A28TpWaghQWKvNVOIlN8o_foVn6EtV9VzVtm1BiLuHkBDckk_PrTA5x4_-cbbalawPJ2c692TRyRFEl6z_30heYuCJfp1jUo67SK3WaQ3d0I6mYhPrQ_GYIXw4PzKlCaBDFZ34R8ueg-UdP_4IWMtd6x664ic8nN8sK3IK6YYfXI11vFXd8znXgNxLjx1j1yngz-nU-etrk8NNK7LgQ6Mqr7E3wlou3EyYEtg-SJo1zkDt6lioGD2ahV0T4JK8RN_lRqC1smaGP3tZlNclDUHENTSw&t=AQIils47JdSgDVNsa0k"
+          "spend": 42524.22,
+          "roas": 2.3346,
+          "conv_value": 99275.37,
+          "purchases": 43,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJv5bp5_HwdF5sWw9xX3JklHrXCH86cQDjV0tUwcgfx7rX7PMXpMYd2HKHidDb7oCmKiceXs6n5TyBsgDiL_o7k-tJdegwdco1aO4K76UnNWRSNIrUi1nKsokhRnHpzgKZBQtq0Oj_aVsBeGawtXUHGrY65MHcb9AnMVIlSuXQXTICeDBFwMBK9hKpDLEF-GaIpvlmMGB4xfgRYR3usGsRmC_5OT_ZcS5SDN5DVe48Mx6-8ZuejDCIF4XdObeVMCHUutrJYsfQ-qs7DbdOY9UsYHub-3D0KPtO8ksVfecKu1NmMhq0BWsCIO8vSoxj9FitJyHkdPUjvbM_1Xipoq2Gmwb-poyj7dXUdQWmOu5Gswo5-XrLqxWW66cioAF8x9UAEQ13VynR7-7WI-g1HAxH-CZ4l1tJN5QDsajdPJLJGdc5TJxZBc6mBm-knGQ1ZXrY&t=AQKZ9O-bQVDUU4gpMLg"
         },
         {
           "ad_name": "November2026-No-More-Fleece-Sweatpants-MB18-Video-PLV-Niti-04.11.2026",
           "ad_id": "120250296571850298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 30892.17,
-          "roas": 2.3322,
-          "conv_value": 72045.85,
-          "purchases": 40,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIrG9Zb_v9sZmhi8N2cmyy6Rlr-IG8jidNNoqX7xlljazwQ3KkijUA2jec7QloNk4qHOBQNp-Q5w8cW-lfu9L1-U4rHGYGnTfKJBLdkx9MPnH3XOennzhnuBMb9A3OTgNvUbJCZwke_kMIWQQIw6MNtR2wfp46ETfheMiMCPWIjJgSNYMLBYjz2cc4P8-dQo6WiLhiwMZGgXkS-JtLukwiozoWF-at-DDnXIbmzoLHVMfM4J3tTqicYwLZiqBQd61fgGa0qTsOK7c1SJO6NUm3rh4uOyRyOu3eTYyAJ6vIKZ7-ycYzM_DaR8vlMsaHLP6ChuyxrHear_3xJtHFJ-MNHcgBYfcWI95R51tfj_xaIF8yZfcpJaOcdU7s-2KysDzydNzi2oB5GW7xp0v5hLh65wYCAy8aq_bAvMntNNkYqgty-9dICYUG8Vm72Ou4XG0Y&t=AQJpfqEo8hvuuC8UbbU"
+          "spend": 39452.69,
+          "roas": 2.0565,
+          "conv_value": 81133.94,
+          "purchases": 51,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKYPyKYNbjFQwvP9gZnr9onDy53jqMEs68ldmEO8u1mYaSvfeVTzQO5AyT7bPGNjCyx1Qs2gBAjmpZxmy2QFLcq_zL2CHKgxQyfm34Y4ZysmKwxYW1R5nUiPzvhWaolEKyMNbYXA1_PcUG-BzvWBRmhNGLzHIwp-eGBSysRi6dA11bTuuWz5VAWz4fNh0iU8kT8B8BOOa5SgBAbPpVDNJemkva1-LkWUUic18AspJZaZP2ZjljvKYsblBF1ylk1mrcMPeWqWijwZ1I8Epb-Dk_HHzNSdp4Gt4WyEQTWQzaUFYoaj9iPTDH3L2pg2_qY5AbFVuFoMyraeBkphc4l1MgVzUcdrgzrTEMo32N0675rNXquV7hLrSXMkIcoLKLAetoNdwC2RVK3YP37xhlHyO6lXMW98T0OZCQozjawTfEGvMV7luiz2T6c8SXpWYZaH3Y&t=AQJidSceNlmZxfSzSSM"
         },
         {
-          "ad_name": "November2026-Anwar-Detailing-One-Pair-Sweatpants-CRW11-Video-PLV-Direct-18.11.2026",
-          "ad_id": "120250559505510298",
+          "ad_name": "November2026-Utkarsh-Uppal-DP1-Sweatpants-MB18-Video-UGC-Dark-Post-Direct-05.11.2026",
+          "ad_id": "120250322235220298",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 28530.23,
-          "roas": 2.8145,
-          "conv_value": 80299.37,
-          "purchases": 40,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKSFxME5mrT0lWXs8D0NnMblonrU1DfJgP6tECm0eDrB50adizx_k1C5QQSkbhp1f0oDQ7W0Xp75Lzw8QPS-mhnWx3ggg_J7Lu26h1FqulsfzlbHSENmhnT2bz8wuAE2kUoyNOOzJqsWrgiObTRWq78Lw7bR9MJvc2Pkl_BX_hhYxgG1AEHMDY_0cJALPg_kmpzpXymImwahjwOkIwMZYJZIXBcJrRBXP8MFO3qZ7sa-6dlhDhHryx7-aaOrVK8G_gM1Eg8dTAS2kMMaQplkExn0phBS_DtzZ3OOOwWThvM_jWOYk_cajLHLTiZNYCMiqJ9gTAE3bAkkY6tqWunXhSzWt8HV7opxfgC2UcSjfaogv7aNwbUcD8LVw7O4iaqoxjdQtZOe6XKZQCh9gXjEWDcO4VDmS_qkgMJ0K9bfoRRz_O2KpjaFAJoG1XxZ41U3tg&t=AQKiEv_D0KSEagGK0AY"
+          "spend": 35066.94,
+          "roas": 2.4911,
+          "conv_value": 87355.08,
+          "purchases": 59,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI7OmBxBhAKcY6XJwytVAkcO3KKwTZheqZ-73na8xR8hUqZrjTH-1lqkbnINV7oNOJCuff64c-5stKmyAddWnerWLCmyl-kpx0GuyVM9_ujDHsa4RbbTKTbgrFmd2aRL0R-_AYTKHtEd80yyxrOuKs3tSglo8jcyVsm2n3unN2Mk861UMYIksJxgDvo_KIiw6l530BOrVZD_RjHsnk8-UNXbG5RaIv82eDipwK8c96TvZfHKHMPgW8o4AeUs65hTj3m3CPhgGLJrspazEC5QceLoD2_sPdrmu4NrEdsgLx93gbH71bhjQ6j0Bi5GoQpfIopiXdnNMHEw8Ue-r9gGRBm1PQkjPhA7B30pbvErSP1-z2uEbK9DXF8sVkJZiozjzDkL5kkf1PhiYVqEZRpim97BpwuAE7aaof2JnYT-iLiKyRiwoOYVGWZNbLq88g0ZUI&t=AQK0hr1WbsKtFTyoNKM"
+        },
+        {
+          "ad_name": "November2026-The-Cooler-Way-To-Stay-Warm-Sweatpants-MB18-Video-PLV-Internal-05.11.2026",
+          "ad_id": "120250322231790298",
+          "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
+          "spend": 32148.95,
+          "roas": 3.4746,
+          "conv_value": 111705.58,
+          "purchases": 72,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIh4soc5-Iwn0v_cv6YpMDR_LeCdt6jFiWehtsAuikNp7Huq8DLbaI9X_GGxQTkXxJMfwU7LiJWJ6nVI8WlDjlBfb7fGR9fIKf7tgMOljP3sgWGMwCygmCt-mhz6YlDWhYPjPsN9qMyP3CBwTrOu_sn0oWmbtcHN2DFeyk7wqQDXGYFlUJB8aa8mdkbG5VtzUR3ylaS9_JC0DPzlL7EJlPEoLKULD5w1Vm0wSe9AD_V7kg9b8nAnOm8oVOB38SR5CqCf90jBSWhkp1IpWiVnX36p6BwoBzV_2eYJg9TayVi_5WcwJbwUJrMqCU2IX-qc5F0f4eFHXy0lhJZgd5GrG6_aNaRo2j1gMeRxm713XrvSnve9ffWOq0T9yC29HI-qMpwpRAB6zSiZX9oG9PZLdjAVFataV3yvjm3EVOLNFkgA4SU7JapqZTp1qzN5pCyfXk&t=AQJWQAnIHVjAbJzZv6M"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 1,
-        "spend": 6865.38,
-        "share": 0.9,
+        "spend": 9742.47,
+        "share": 1.1,
         "best": {
           "ad_name": "December2026-Abhiraj-Mehra-Fleece-Sweatpants-MB18-Video-UGC-PA-Direct-02.12.2026",
           "ad_id": "120250780048780298",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 6865.38,
-          "roas": 3.3307,
-          "conv_value": 22866.74,
-          "purchases": 13,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKj1shvugV-xPVTvuNaSf5czQzu87pHS6aEHCxBQP4LCt2OZUhm2_gkc1tx8TqenQl5FMIj5dXgFVr-W_UaRctP1mj0-vAqiopyISLgqFBuOX-uI_tJlr3AFUhmDSNWFwNTFSy3wjK2JPXE9Sx-ZU17p7jp6qm4iJqAYe3JGHv64GccCwmunzaSZJsOO7pdKEIe5u8gjg6hQdFsoIn8x-krRX3MgIRFrHv5zMLXqcXE2GmkG2CVb1WFXJ-9mGoDRwFqLg7LzeDREICFFQSh8BJqfnGvZYYeybkXvdis6HG2dzfUBAy3BvSwdIhdSwUyvxhJx3dChRlIqp9GSDEE5FQBIw6ycUGhCyQeBVwB2h1JT_ofkm9r96sYPUAyQsnsF--tR8ygxbxpqDY0qWvQt9gp8yWDS9UyzdQoIbUTdNM3DfiJ7JMZ9FSZqmsHtWEFsB0&t=AQL6DU0fwgjMgYMTvqc"
+          "spend": 9742.47,
+          "roas": 2.6464,
+          "conv_value": 25782.74,
+          "purchases": 15,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIzL4PZZUg7a0M7friVrHwWjrnfYE6BCoMtQAZhhWZznAQKQk93mdmzuGOFRvthp1GghP6yted-BGLJmWiDAXw_nQr1cSak8CjKN-bVMVmQK0h9fQGzRpnDvAVNeUKLzfxxU3lLmO4R27aW-SM2oNLE_-C-xA38AhI1lKBJk0dydqrYEXA1pAVIkR4OgU7FE_hJ5DCHItbYTDZK2Od9gcTkSEQHZWhLfrp7KJlZW2Zfi2wwwbz4eJafB0uk1XI9WVSJQkZIzcXrl6pd46cXfX5O_xZa72MMApp5fonL9_17Sx07_HbcmvV3B_krMzoW_-SjIvIY548HqMzy3CrYMBOZ6lDvJU03tScfvn5VuNURxC6zjEUeEY_qjF9QzFg2Rs7sVvDw6RyiSZDfx-WAnjSOo7eh9D7k6Angnq6o-9cWvqT3dKG_ZCOER7OGENbZwgA&t=AQLIxacW0s9Ph1_L48w"
         },
         "best_all": {
-          "roas": 6.6744,
+          "roas": 5.9191,
           "label": "APR",
           "is_view": false,
           "ad_name": "Apr2026_Flirty-Neighbour_Track-Pants_MB42_Video_Lofi_Marty-Martin_24s_15.04.2026"
@@ -288,107 +295,107 @@
         {
           "ad_name": "November2026-Praveen-Sweatpants-MB18-Video-UGC-PA-Direct-03.11.2026",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 4953.85,
-          "roas": 1.9767,
-          "purchases": 13
-        },
-        {
-          "ad_name": "October2026-Pratham-V1-Sweatpants-MB18-Video-UGC-PA-V1-Direct-22.10.2026",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 4414.04,
-          "roas": 0.8915,
-          "purchases": 3
-        },
-        {
-          "ad_name": "October2026-Utkarsh-Uppal-DP3-Sweatpants-MB18-Video-UGC-Dark-Post-Direct-25.10.2026",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 4189.26,
-          "roas": 5.9343,
-          "purchases": 9
-        },
-        {
-          "ad_name": "November2026-Upgrade-To-Premium-Fleece-Sweatpants-MB18-Video-AI-PLV-Goldmine-18.11.2026",
-          "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 4166.87,
-          "roas": 3.9815,
-          "purchases": 8
+          "spend": 4796.06,
+          "roas": 2.6865,
+          "purchases": 17
         },
         {
           "ad_name": "November2026-Utkarsh-Uppal-DP3-Sweatpants-MB18-Video-UGC-Dark-Post-Direct-05.11.2026",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 3592.5,
-          "roas": 3.7887,
+          "spend": 3892.12,
+          "roas": 2.7401,
+          "purchases": 7
+        },
+        {
+          "ad_name": "November2026-Rohan-Fleece-Sweatpants-MB18-Video-UGC-Dark-Post-MMM-04.11.2026",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 3846.92,
+          "roas": 1.6664,
+          "purchases": 4
+        },
+        {
+          "ad_name": "October2026-Vishal-Hakki-Sweatpants-MB18-Video-UGC-PA-Direct-19.10.2026",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 3661.28,
+          "roas": 0.5427,
+          "purchases": 1
+        },
+        {
+          "ad_name": "November2026-Shivam-Chitte-DP2-Sweatpants-MB18-Video-UGC-Dark-Post-Direct-06.11.2026",
+          "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
+          "spend": 3604.83,
+          "roas": 3.0707,
           "purchases": 9
         },
         {
           "ad_name": "November2026-Sahil-Save-DP5-Sweatpants-CRW11-Video-UGC-Dark-Post-Direct-19.11.2026",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 3373.41,
-          "roas": 3.1452,
-          "purchases": 4
-        },
-        {
-          "ad_name": "November2026-Shivam-Chitte-DP2-Sweatpants-MB18-Video-UGC-Dark-Post-Direct-06.11.2026",
-          "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 3363.44,
-          "roas": 2.4912,
-          "purchases": 7
+          "spend": 3509.99,
+          "roas": 4.0416,
+          "purchases": 5
         },
         {
           "ad_name": "November2026-Ziden-Sweatpants-MB18-Video-UGC-PA-V1-CoreSmart-29.10.2026",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 3025.33,
-          "roas": 2.2138,
-          "purchases": 5
-        },
-        {
-          "ad_name": "October2026-Vishal-Hakki-Sweatpants-MB18-Video-UGC-PA-Direct-19.10.2026",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 2992.02,
-          "roas": 0.6252,
-          "purchases": 1
-        },
-        {
-          "ad_name": "November2026-Atharva-Shirkhe-DP3-Sweatpants-MB18-Video-UGC-Dark-Post-Direct-25.11.2026",
-          "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 2554.85,
-          "roas": 1.8092,
-          "purchases": 3
+          "spend": 3176.5,
+          "roas": 2.9707,
+          "purchases": 6
         },
         {
           "ad_name": "October2026-Utkarsh-Uppal-Sweatpants-MB18-Video-UGC-PA-Direct-17.10.2026",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 2408.77,
-          "roas": 2.2983,
+          "spend": 2908.26,
+          "roas": 1.9651,
           "purchases": 3
+        },
+        {
+          "ad_name": "November2026-Anwar-Fast-Paced-Main-Character-Sweatpants-CRW6-Video-UGC-Dark-Post-Direct-14.11.2026",
+          "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
+          "spend": 2814.33,
+          "roas": 1.125,
+          "purchases": 2
         },
         {
           "ad_name": "October2026-Pratham-Pawaskar-Sweatpants-MB18-Video-UGC-PA-Direct-17.10.2026",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 2282.84,
-          "roas": 1.3756,
-          "purchases": 5
+          "spend": 2775.55,
+          "roas": 1.2319,
+          "purchases": 6
         },
         {
-          "ad_name": "November2026-Rohan-Fleece-Sweatpants-MB18-Video-UGC-Dark-Post-MMM-04.11.2026",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 2119.88,
-          "roas": 2.2856,
-          "purchases": 3
-        },
-        {
-          "ad_name": "November2026-SWEAT-3-Track-Pants-CRW6-Video-UGC-Dark-Post-Goldmine-23.11.2026",
+          "ad_name": "November2026-Atharva-Shirkhe-DP3-Sweatpants-MB18-Video-UGC-Dark-Post-Direct-25.11.2026",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 1873.02,
-          "roas": 3.2918,
-          "purchases": 5
+          "spend": 2602.8,
+          "roas": 2.2385,
+          "purchases": 4
         },
         {
           "ad_name": "November2026-Yash-Parekh-Sweatpants-MB18-Video-UGC-PA-Direct-11.11.2026",
           "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
-          "spend": 1866.75,
+          "spend": 2048.28,
           "roas": 0.0,
           "purchases": 1
+        },
+        {
+          "ad_name": "November2026-SWEAT-3-Track-Pants-CRW6-Video-UGC-Dark-Post-Goldmine-23.11.2026",
+          "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
+          "spend": 1893.76,
+          "roas": 3.2558,
+          "purchases": 5
+        },
+        {
+          "ad_name": "November2026-Anwar-Rey-Outfit-Of-Day-Sweatpants-CRW11-Video-UGC-Dark-Post-Direct-09.11.2026",
+          "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
+          "spend": 1547.46,
+          "roas": 4.4557,
+          "purchases": 2
+        },
+        {
+          "ad_name": "November2026-Put-Together-Winter-Fleece-Sweatpants-MB18-Video-PLV-Niti-04.11.2026",
+          "adset_name": "Pros-Outerwear-Fleece-Sweatpant-TSQ-Broad-Videos-09.10.2026",
+          "spend": 1365.88,
+          "roas": 2.2466,
+          "purchases": 2
         }
       ]
     },
@@ -397,50 +404,50 @@
       "group": "Outerwear \u00b7 Bottomwear",
       "group_emoji": "\ud83d\udc56",
       "order": 4020,
-      "total_ads": 6,
-      "total_purchases": 74,
+      "total_ads": 9,
+      "total_purchases": 111,
       "group_summary": false,
-      "total_spend": 24770.23,
-      "blended_roas": 4.771171281009503,
-      "best_roas": 5.4094,
+      "total_spend": 44412.44,
+      "blended_roas": 3.7351503317538954,
+      "best_roas": 4.0888,
       "top_ads": [
         {
           "ad_name": "October2026-Rohan-Zero-Pants-MB20-Video-UGC-PA-Creative-Cult-05.10.2026",
           "ad_id": "120249799222950298",
           "adset_name": "Pros-Outerwear-Zero-Pants-MB20-MB21-TSQ-Broad-Videos-08.05.2026",
-          "spend": 18177.12,
-          "roas": 5.4094,
-          "conv_value": 98327.97,
-          "purchases": 57,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKfm_ObDbIeZWlHp2cQK91ykz9Jz6isb2IGfkELdZAIHUNWLLLwL7YUI4Du56HQ2cIKs4zjaSTynDRrnF1mKuU27CB7tJohorZ2uk_iQshN2aRA-sSsLSN3Ey0BrdbxEvVIkKcrrJ-ajNQOEPk1DIa6_kHXUAN_lh4THk62QuANLErWwAmwxls1szdr-jcxUHdbPKe1T2LfuSykN6gQwXKOq9eqkuasZxpOgROavSc_KNTJHGrPKRZZj1-y1XXIyiUWkveVnsJPLNHat86j__MG_FOo1qQyZsRE_iFtAai5jfp5iCqeCxDHAujReu6lGQaGaJ4lXj9k2ZDNV4EKsWwm4TmEf_lD86m3tC3kZuIJfh0us_-YQReJC-NCJEHmmk4pJ8UI0_7oh6EAXhHlFfxHnhJwssL_SIXoKYDkxRB30TOmwh9oYiktPG0C4XyrHE4&t=AQISKHUUdOonBOJKHpo"
+          "spend": 34555.8,
+          "roas": 4.0888,
+          "conv_value": 141292.83,
+          "purchases": 89,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKhO55qW-lxlv6xUc1RZuxR3_5QNmjkKBjcnbC400-7b1eGFGjMHKfEH0HpTHhLeB8VpRhigL4E1809minyH3IplcykvEBjgGTyoPxaKgTFdta6v_sOA3dYxiNuYNN0pxdBO9t6A0fAdlV9ELgAsrRKM_X-hSCvRCn-qnvBHvc9Zl232vF62rt299OzEya66UiyOTQvOMEHkJ99tquPsEGhCFbBXHFT_KgAXCS90u4AiusdK3Lrzg8WB140eZ_bYuJJnV9hghQbZkh6bOPUkOKUEC_E9ro9TDxLNR86cpz-RgV9Kw3cFDtj44d_bECjydILT0z_xyxSey2McrN2NfmnRaVHPm3NSReGpq7p8K0SFH0f5_VwV3cG7PLYa2iARc2ort2b0GrtUzdemKx9uRSCivS1YV63pPBESMzzGleVRJdYNaf3HQLH1QsapeNKqio&t=AQJlqh0b12xGG1HaBhU"
         },
         {
           "ad_name": "September2026-Vansh-Soho-Pants-Zero-Pants-MB20-Video-UGC-PA-V1-Creative-Cult-04.09.2026",
           "ad_id": "120249323133360298",
           "adset_name": "Pros-Outerwear-Zero-Pants-MB20-MB21-TSQ-Broad-Videos-08.05.2026",
-          "spend": 2350.05,
-          "roas": 4.8639,
-          "conv_value": 11430.32,
-          "purchases": 5,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
+          "spend": 3556.23,
+          "roas": 3.6939,
+          "conv_value": 13136.24,
+          "purchases": 6,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
           "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI0DU4kSlNZeL8HzhufD6glYn-gpSUzgE_mq69CDRIkeU0dF1BYCgz40M-nP2Mw3nU_LCZscsCzcm8fXVwzXDJDbnXeBKZGUKFFYdWImHSyfSR9vTsVCx1u2PWtGmQweBPOkBtQwBq-AJ90NIIEO6nlTAGhqoVKaJuX0gMXtWPxFjeWFa0GxQIC5cSnTk_Q562zaevtTsB-Z0kasj4NQY1JXc3Qdj-mUbC9yOJFAY36XsPJ4czsV4DLHd-5Uoe433q9fSObzc6bjwUZH2pNLEewxw7hPqQzhjTVAneH4-1OI71QUyGyS86V0mBGbl5_IbmNS3v7PfIHTnoK-ZAdL_ESAK32ggdeyjSiebYADy5lifmKWd7mv5H7XEE6rbefTm4U8qsNImwORSIq-HQ4vN1Zv-pFAjAZdDpVdUB9FbFM0Kz8_2KaL1e5cy0QEmpfUac&t=AQJQc8JDiu4LyEOCWuo"
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIRS_U1qauF-PkoaGlUz6LuKyp0pX8Fxb8pLKbhg2SPZTZIjKw6fFe3Ud06x0QMgRTs2yQLF9Cv5cMAejcxLQnBJNjgPd8Uz8z7IShcWDuDVTSmr6sAlwkAN5fF_Jy2wTUBLXcMssXUf0SAixq19WrcQM8qu_FjRZOs4te7v7HxtW5Lec2uNKn5gGeXN6BEmo7qbEVkzaofKz2FVttvesmaU5lxhgHSXnpGp3VqiRuWJQFIg2Ocvbk5_42RX6A8HyRiQxfT-L2fq5NUdPnnJAJMj7cX25CCcWGgkw8MJfUiLtGz2Uafb38fjCbXQBYnJ3i-BIjCZ-ToiUstIJwWLptP0VOVS2jqbm2Piqsdfo45Y8Pfkvz8bKp9KET2_eZprppBwL-5cxHbzg8n_4VaWMmYT5lef6FGSPNC_scQUqVRYHzMFg3o-pc2sr-bht1OzZU&t=AQJhaZws6Lc4iDtaKZY"
         },
         {
           "ad_name": "June2026-MukeshDhirbassi-Zero-Pants-MB20-Video-UGC-PA-Barter-05.06.2026",
           "ad_id": "120245753089480298",
           "adset_name": "Pros-Outerwear-Zero-Pants-MB20-MB21-TSQ-Broad-Videos-08.05.2026",
-          "spend": 1343.79,
-          "roas": 1.7919,
+          "spend": 1369.46,
+          "roas": 1.7584,
           "conv_value": 2408.0,
           "purchases": 3,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
           "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLvokrZSWLjBpCpKF5cq5pUkVuGNIHx1kalx_uvnISA1KJO8ePifDrXWeHRkXXWxfewfMj2ERweAJmQpNcL5bcdJJzFacJ2PqnsfGzE-DeWQbixWUGY3esyV1HOp96mK8YJWwuaJcm8FkMuAfuQhqZbzf94OL4igV7frQJYeHGJASFx1cmh7OGFARbp8NY-LsXTSmym9hxXZ4qjSyajDPc5ijohqU_RXu5idNXG9Vo210dV1HN74dXweGd-0jPKv3CTOBy81j8BWCG2peO_-Bkp7FYSv6K91Oh7A--fCmMyjghhlAXVWF0sILki1w-xvDSQWVOswRUmCr44BXJyAfIMgCZDEXuq4WAY5tmlKm9yMM2c-1eQIFmRweAhTMRiqArZbHOElx_i0U2mi7zk4HVPkp5rKyAca4YYQWUvyYxrJ-HoHmhD_EzEbta6U8HTOOI&t=AQKlqqjEwlq4qhC2u2s"
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL2tNyXgAwctskxrQD8hEQP9UxMqY7Qqoa-r0OTcIM5RDnxJnvkzakZ49thQiejUlevny-MDRQg-S_hDah4cs1xfeESmund2t-C5_QtqB-UnNwePqROAWRCRcT2bWbl-NPDSg3ZwF32SBF3D78o8iEEP9wMJbFVHEkaYYPXJBMluNJ5qWdaCOcG0nFs_W8GNPsbC3H9AMfQGa2EtS2CqSP21VisGdA37EdEP7_9H4abuwOdKaseGAlnWSCqBwgCVn1QMiajMumQipACQ4AfddFEIHberndrpqfeP-Ki5XwjNzVfrPWcjQEUD476tVDn7ngK3Fkvs6UbuUKI1WjRkNaqXerfDRkF50ZsfIUWNfdiMGqVZzoYQ072WU853VUOSIdOi_TG5BCyZwDrde25w9dii1YZunqw5xb68Hhwp-0jdwK0G5JXHV_3BcS1hLFyugY&t=AQLaH6ogJSdc-5XE3xA"
         }
       ],
       "month": {
@@ -451,7 +458,7 @@
         "share": 0.0,
         "best": null,
         "best_all": {
-          "roas": 5.4094,
+          "roas": 4.0888,
           "label": "OCT",
           "is_view": false,
           "ad_name": "October2026-Rohan-Zero-Pants-MB20-Video-UGC-PA-Creative-Cult-05.10.2026"
@@ -461,23 +468,44 @@
         {
           "ad_name": "September2026-Sahil-Zero-Pants-MB20-Video-UGC-PA-Direct-11.09.2026",
           "adset_name": "Pros-Outerwear-Zero-Pants-MB20-MB21-TSQ-Broad-Videos-08.05.2026",
-          "spend": 1140.09,
-          "roas": 2.6103,
-          "purchases": 4
+          "spend": 1263.24,
+          "roas": 3.1855,
+          "purchases": 5
         },
         {
           "ad_name": "September2026-GRWM-Zero-Pants-MB20-Video-PLV-V2-Niti-21.09.2026",
           "adset_name": "Pros-Outerwear-Zero-Pants-MB20-MB21-TSQ-Broad-Videos-08.05.2026",
-          "spend": 1097.77,
-          "roas": 1.7978,
+          "spend": 1104.09,
+          "roas": 1.7875,
           "purchases": 3
+        },
+        {
+          "ad_name": "May2026-Sahil-Save-Wearing-Few-Days-Zero-Pants-MB20-Video-UGC-Dark-Post-V1-Creative-Cult-31s-15.05.2026",
+          "adset_name": "Pros-Outerwear-Zero-Pants-MB20-MB21-TSQ-Broad-Videos-08.05.2026",
+          "spend": 723.58,
+          "roas": 1.4484,
+          "purchases": 1
         },
         {
           "ad_name": "June2026-Deepak-Zero-Pants-MB20-Video-UGC-PA-Barter-11.06.2026",
           "adset_name": "Pros-Outerwear-Zero-Pants-MB20-MB21-TSQ-Broad-Videos-08.05.2026",
-          "spend": 661.41,
-          "roas": 1.6134,
+          "spend": 679.68,
+          "roas": 1.57,
           "purchases": 2
+        },
+        {
+          "ad_name": "June2026-Product-Shot-Zero-Pants-MB20-Video-PLV-27thParallel-12.06.2026",
+          "adset_name": "Pros-Outerwear-Zero-Pants-MB20-MB21-TSQ-Broad-Videos-08.05.2026",
+          "spend": 616.05,
+          "roas": 1.5215,
+          "purchases": 2
+        },
+        {
+          "ad_name": "August2026-Aditya-Chandra-Zero-Pants-MB20-Video-UGC-PA-Barter-24.08.2026",
+          "adset_name": "Pros-Outerwear-Zero-Pants-MB20-MB21-TSQ-Broad-Videos-08.05.2026",
+          "spend": 544.31,
+          "roas": 0.0,
+          "purchases": 0
         }
       ]
     },
@@ -486,72 +514,71 @@
       "group": "Innerwear",
       "group_emoji": "\ud83e\ude72",
       "order": 1013,
-      "total_ads": 8,
-      "total_purchases": 78,
+      "total_ads": 9,
+      "total_purchases": 128,
       "group_summary": false,
-      "total_spend": 16949.16,
-      "blended_roas": 4.711240557054155,
-      "best_roas": 9.2441,
+      "total_spend": 29993.329999999998,
+      "blended_roas": 4.343384012378753,
+      "best_roas": 4.6981,
       "top_ads": [
         {
           "ad_name": "December2026-Amol-Tactel-Underwear-TB3-Video-UGC-PA-ToTheCulture-01.12.2026",
           "ad_id": "120250760411950298",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Videos-01.07.2026",
-          "spend": 10457.35,
-          "roas": 3.6882,
-          "conv_value": 38568.31,
-          "purchases": 41,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLNmrI01iQS04uakYpgCQYomcLq4o8XkOx6ZLWATH6r_2h-F9AF89B0ic89RcrzQpxNSu2YMZhqDsX4rs_5hhyvl0IUCX4NmHN_gug45XJtav0WJgDgFMMftVGmnNFtNGMO0axCb-y-uv2seNFldrOxnG3VVLPrYg7Pz1a_Al6V7AngZGbc8hSwxAgvqPQ_a0BmqVZQ9xadbsD7vmZWFZBKHdEHtA3WqD8OxEDKx_bZe8Jzb_CowJ9yC7zL5EbhLWZguR3mOctdVJ_Si_qqKSF0BuBUQFaV0UWN_XVYGr1KbKFICLs1gy7hTB3wK-IneY89HYzHvCGJ4AEZH5Etsp9ffUTYd0fUuSUyuuj9lps835bLhn3Suhf61vnUaSJ9Mi1Yb-JzIMq7vSqVL5ykhD9VudkUsJH5qjSpp_LuDcsVhEwQ-4luut8Vzsmv_TYdHxA&t=AQJbc8m1v-6HURtZ1Yo"
+          "spend": 14114.47,
+          "roas": 4.298,
+          "conv_value": 60664.2,
+          "purchases": 64,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI8soaoTvvfcLAK_SIvOizLZhltU3W7m8dh_wYfUAw2mTnV-W653GaKhSC9pg-2H4zzzTxJkFmmS_cWxOctxusW971AzkYy2LAhWkVK6JeEcRyi9M8Dbi2jXXGrQVW5B45iYgPm9OVC_NjzdVe_4J_m6wwvuVCm-hw6hX75I4xK0VUB2JQWRnXZlwQ8-ce4OnDm_PQqNPRO2SSzv4EpJxKD52a3Ptcz2NnsBtcHFOaHFJapX2LLHSSYIv5nwREK8qOeCjadvi1GJln00r6qOxk6RVQuz1CdoqfhmRx1BMp9FC7uF-cwpwTw7Y7sjO_RuafJBxe6sqTpd8olP04RDOlSPILc0OaYFKrYURVmiyQoLsOYrXeR8fkCrv7vA0CZXRci3f7c9sgsG7akovvNEz-Vk9aRwaFWdi0R-00e_0BaaMji5mko7bG1KyZgf3D8nHI&t=AQJG6dnFSbJreEqsSAI"
         },
         {
           "ad_name": "November2026-Aradhya-Sankhe-Tactel-Underwear-TB3-Video-UGC-PA-Direct-16.11.2026",
           "ad_id": "120250504105730298",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Videos-01.07.2026",
-          "spend": 1561.65,
-          "roas": 9.2441,
-          "conv_value": 14436.1,
-          "purchases": 13,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJKGAdNUW7krsJZOa668Txximm-UQVmPgCL9mndsZh2l7Tycgixg4i4LFkxgRdHCZ9LrFA3YU9ZwTyF4qsuldipiNzZrJrFkrJc51k35Xyainms8fBp04InbTpgV7HsIZYD8s5mKZF_UMdX1Ku1vWxShg_HxJiM4TL0rxlTGYJ7OYmK7iELbvJjAfN66geJv7B2MK_UxsxZc276Ilx8wxYTau1tzKazvEDo9zsJp4caJagwcP7p_0MaQx4uyVHOibIGlssxthn7eqhnMo2nr7KodsJHt458b_vWbOp0E83dpA3hE5Wxv2sOYmTjsPOB8pXdYKokLnn2XGTodXRRK5kZg8LHyfMs-qVltK8iRkqrgZu13T6dag0-CooRiMjoydx0kGVkmS5YOjQgQRVOaQXbHU1OmsePFj4B-WwH9znqmRCWEW1-8-TJ9yl8w77KnGg&t=AQKWnUHFdrEpXVcuUGY"
+          "spend": 9764.57,
+          "roas": 3.7444,
+          "conv_value": 36562.18,
+          "purchases": 34,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK7Y63qsFZi8nW4S2yoAy4UCqfLVRP_ZXyit8dKSfG_VFOtK0J45DdyQ9FgoJ1qM2990lZkTHbXM3QlaaIyKTuRvXoePgFAunohWDtGb-PF6lVyA6IOhYhVpEPsqECoriYX7YESkVoc2NlIVZ7vLkSvU7W6b7m3GOMNZBbVnlau0sw_WrYV48NhS4IM_JanJFj7BepyoN-TM0FLpvFfgY_DQzFp-zeqMIdppUVemkUGtMfAViMrLx5woeypRu-puQLm3Y4ZTnPfO3Pr1PhJSyBiHBA5H3THV7cP-W8seunM0U2f42QGynlsGePwlssL65640Kh8Ejl22_2jq3Fvdyb5UkG04lNpXds9lXPCMHRz7dsKwfyv7WXn6_tVnaEOJcizvg98PFRiyf1uAlrJ7Cq0vTi2L6tHxWV88P07m01daUXcE7ha2mQyQEwmmFOqOhE&t=AQJoOtlcjcBwgoYFwrY"
         },
         {
           "ad_name": "December2026-Sarthak-Mahajan-Tactel-Underwear-TB3-Video-UGC-PA-Direct-03.12.2026",
           "ad_id": "120250807073320298",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Videos-01.07.2026",
-          "spend": 1431.91,
-          "roas": 4.0506,
-          "conv_value": 5800.14,
-          "purchases": 5,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
+          "spend": 1979.77,
+          "roas": 4.6981,
+          "conv_value": 9301.17,
+          "purchases": 8,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
           "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI3yaCjaK4UvgWCFPEnhEGcg-cC5y4zjMV7dPp_5Oe1CqwH1JRfuMkL0XbvpuVVED88dTVBxM9y7kKW8-YSR07tq_J7TNvYrs8udn8BBdjVWCgjYKucLQlJ7OOsHuQZ7viHIDMPDZHgOJmyqDFDDWIHZXt0-tYbzoUyEp8stph9pXRhnBL_vkFt5-9LWeaZPzjQCwQvBgouhZcwwSY5GYqA9Ol5kr9z1qrNyY0hLAb9uEY--cyhIEke062eItKWXaqMwMnBXe2OTlsaFuLZmP55DK_8A4dUBdLsoBpfev5I1mH7tmpbH0eM1x4Ey_259Ulmb7oUgo-m5a595sIbba3j0JJ0w_bIDaWMD6wzdpw2NrJNJk8lFuYrYxl0laZ1QyzGXMJNuEqEsTyH-unbIqqXbiM7AGNZy0cMQiZ7a48Afy8WVli-958YhkX5yDO824k&t=AQLhN5_J3pqA-Q03HpA"
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIgWa7Hy6yf2UP53w0tMVrL1f7lxjOSISsp9dLm_hnXmUL-7TyWcTxHMMSOKzhvMbyGyFtdM2-UktuB8rqfFxUsgYqH-DNgtN-7rc39C0TXZndQfRZVBy03Ex5PqBmrQ9V8IncOP34h3BdfDpWn2gm1HXxdMN6TAPdh_DIm5VTZXjM02pSsfeWJavGb09MO8wUUTMwTqBa5ZbLBdXdTSkjZi7WtNeaqH6EPmSWNTuzq1K1DUJrUq_usAlsvPwuLvpfRBEGkqN86mtEULXFqJ9PYytFgnENIoGQf9za0bo03NRLPG2ZKysUqLJMgiFuMePPN_s3FDXUN7b4WeyU6SzqhnG8yUsgZ98eGFqEt_rPTiF1m3qXKzq5tgNn9bgvvLEJmmPKvZYIRGiPB7OBcVeSkUl1ZpSQqPHxJ5F0pT_ZatO0fNY255MqJFBsF74Ubvk8&t=AQLcQ_lEpSXETDVvkjM"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 2,
-        "spend": 11889.26,
-        "share": 70.1,
+        "spend": 16094.24,
+        "share": 53.7,
         "best": {
           "ad_name": "December2026-Sarthak-Mahajan-Tactel-Underwear-TB3-Video-UGC-PA-Direct-03.12.2026",
           "ad_id": "120250807073320298",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Videos-01.07.2026",
-          "spend": 1431.91,
-          "roas": 4.0506,
-          "conv_value": 5800.14,
-          "purchases": 5,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI3yaCjaK4UvgWCFPEnhEGcg-cC5y4zjMV7dPp_5Oe1CqwH1JRfuMkL0XbvpuVVED88dTVBxM9y7kKW8-YSR07tq_J7TNvYrs8udn8BBdjVWCgjYKucLQlJ7OOsHuQZ7viHIDMPDZHgOJmyqDFDDWIHZXt0-tYbzoUyEp8stph9pXRhnBL_vkFt5-9LWeaZPzjQCwQvBgouhZcwwSY5GYqA9Ol5kr9z1qrNyY0hLAb9uEY--cyhIEke062eItKWXaqMwMnBXe2OTlsaFuLZmP55DK_8A4dUBdLsoBpfev5I1mH7tmpbH0eM1x4Ey_259Ulmb7oUgo-m5a595sIbba3j0JJ0w_bIDaWMD6wzdpw2NrJNJk8lFuYrYxl0laZ1QyzGXMJNuEqEsTyH-unbIqqXbiM7AGNZy0cMQiZ7a48Afy8WVli-958YhkX5yDO824k&t=AQLhN5_J3pqA-Q03HpA"
+          "spend": 1979.77,
+          "roas": 4.6981,
+          "conv_value": 9301.17,
+          "purchases": 8,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIgWa7Hy6yf2UP53w0tMVrL1f7lxjOSISsp9dLm_hnXmUL-7TyWcTxHMMSOKzhvMbyGyFtdM2-UktuB8rqfFxUsgYqH-DNgtN-7rc39C0TXZndQfRZVBy03Ex5PqBmrQ9V8IncOP34h3BdfDpWn2gm1HXxdMN6TAPdh_DIm5VTZXjM02pSsfeWJavGb09MO8wUUTMwTqBa5ZbLBdXdTSkjZi7WtNeaqH6EPmSWNTuzq1K1DUJrUq_usAlsvPwuLvpfRBEGkqN86mtEULXFqJ9PYytFgnENIoGQf9za0bo03NRLPG2ZKysUqLJMgiFuMePPN_s3FDXUN7b4WeyU6SzqhnG8yUsgZ98eGFqEt_rPTiF1m3qXKzq5tgNn9bgvvLEJmmPKvZYIRGiPB7OBcVeSkUl1ZpSQqPHxJ5F0pT_ZatO0fNY255MqJFBsF74Ubvk8&t=AQLcQ_lEpSXETDVvkjM"
         },
         "best_all": {
-          "roas": 3.6882,
+          "roas": 4.298,
           "label": "DEC",
           "is_view": true,
           "ad_name": "December2026-Amol-Tactel-Underwear-TB3-Video-UGC-PA-ToTheCulture-01.12.2026"
@@ -568,22 +595,29 @@
         {
           "ad_name": "May2026-Ravi-Tactel-Underwear-TB3-Video-UGC-PA-Barter-22.05.2026",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Videos-01.07.2026",
-          "spend": 709.68,
-          "roas": 2.8493,
+          "spend": 710.24,
+          "roas": 2.847,
           "purchases": 2
         },
         {
           "ad_name": "August2026-Karan-Dhotre-Tactel-Underwear-TB3-Video-UGC-PA-Direct-11.08.2026",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Videos-01.07.2026",
-          "spend": 686.71,
-          "roas": 8.0259,
+          "spend": 704.29,
+          "roas": 7.8256,
           "purchases": 5
         },
         {
           "ad_name": "September2026-Rahul-Rana-Tactel-Underwear-Video-UGC-PA-Tomfoolery-01.09.2026",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Videos-01.07.2026",
-          "spend": 554.41,
-          "roas": 6.3825,
+          "spend": 664.47,
+          "roas": 5.3253,
+          "purchases": 3
+        },
+        {
+          "ad_name": "September2026-Warren-Tactel-Underwear-TB3-Video-UGC-PA-Direct-24.09.2026",
+          "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Videos-01.07.2026",
+          "spend": 508.07,
+          "roas": 5.3103,
           "purchases": 3
         },
         {
@@ -601,130 +635,142 @@
       "group_emoji": "\u2744\ufe0f",
       "order": 2007,
       "total_ads": 34,
-      "total_purchases": 558,
+      "total_purchases": 504,
       "group_summary": true,
-      "total_spend": 240307.62000000008,
-      "blended_roas": 3.0873703880051737,
-      "best_roas": 5.1475,
+      "total_spend": 236603.79999999996,
+      "blended_roas": 2.8175168361623952,
+      "best_roas": 4.5711,
       "top_ads": [
         {
           "ad_name": "October2026-Dilshad-Hoodie-CRW4-Video-UGC-Dark-Post-Projekt-vibe-16.10.2026",
           "ad_id": "120250463151060298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 64497.6,
-          "roas": 2.5439,
-          "conv_value": 164072.95,
-          "purchases": 59,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJKX1iL6jd8-NbRekto0KGRnxCOGWow5VKApoyU3L9GUvKsMR4oWC9BPy-TUMEwqUujkNI4dQ2pgHYF7Z6m3SyA5Z9MDRkTVK0fba8hPuvEJr_7F_Y4CiTuzfAORjqW8CznYAgiI4-0KJYj3CixPoznRMDsIcib4W6tFrCFbYTTkWiuIIUX5KeDxp8RfnMEW76oIxjy_FKUGnwCJksuJX15nthnVbXHIQq0J2r01dHRpH9u-4De7EIU9uNvbOC21B2U0l4CRYxBhMQG1V4eKtLJkltAT_DtzhIk5RnVNFflgZqvovrcbkgU0gP9ZM9DXBUvvYQ1ffV_Ql2-puQHw9l3q9uu5z_xqPajr8ZSAI4Vy7rmagYKecVSXmT834kK9Hc42EXngI2ElnUy5Q1pu5ft-OxJVn_7e0DwOx2ZYAKwtMtTQSRM2NLA4QccHPZXH-w&t=AQKZdY8AR1Zab9JPeNM"
+          "spend": 52582.59,
+          "roas": 2.5297,
+          "conv_value": 133020.49,
+          "purchases": 44,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL4T0Riwfv7akq-kh33IfTabCGF8Zb89EEzjBrCIuw-dTS_yz8YidmZN-9snDp1xN64G4W0Xi1PPPpCd0gLHWs1qh_FkQz0WM22lFzsvx00OpWUK_KO8SsW9Mf4i2RmVc_ERuAd3AF2q8R-GNV9mmlpvmMFXaelNaYHRC8VBoZrGC_9A7vJL76vLVl0KtZxb78JJJ9D25qli_nWnZKON6wDR_vThNuEz8bXJhq7U0sv7anxsK-uccfPqVfgFwy0hV3lF80ZlrGFVbxIGmiWCvBkRUkI0jD1MNKSia_2tVDNPLIS5XirFse851IP4ISKWJOiy_zq8ElC8Y9-IgVs_FU3Gf9QGobnsMSjAwiH29v9genirI9camoXdHfTVeS_PEBkQuJPDz_9gskTuo-0PusQyWAnmSj2tYJmbHNF-Dg9y8J-azp3DdemYsAA2qOO3Hk&t=AQICvxcnICfFbdkw3XI"
         },
         {
           "ad_name": "November2026-Nirvan-Oversized-Hoodie-CRW1-Video-UGC-Dark-Post-Direct-19.11.2026",
           "ad_id": "120250560524240298",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 30182.81,
-          "roas": 2.7008,
-          "conv_value": 81516.8,
-          "purchases": 89,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL5F1UihuiT-4qD04Dl8zc4JUh0pxSRHTb1oim4-RbhzjQDpuj6K0mmrOEPEXL1Gem3IzPrv50L8ncvuKgbj7CPwX4Mso-OHytbxS8Q1oHWWq1F6dtVieP5186N_A1V0g3tz9wuUVAoWMmUA3Un4rONi3g6mGC6W8WlJJ1kKA-A_ozDuEz7bEG1OlfFWRj6Nj78oZFocMthmPlFRGJjqEw-j3yx_oA56amaDEWo0aF9sQkbRAW_spkZmfe1djEL5nliRUPlpaNcfoTAqWVE71zbwyGGr8-FjIYPzOj-WDrJUSNqkxxex8-NDzNBDVgTN5M3TjJvBGoukzXNMVbowOhsj047jBbwNkMKOERYJOySWqWET6llB7L0V2VsifQ4LluKYjpEAcLvKJ5n-zLsjf9EVoJ0938GNBIAA1O3Y2ALXL8O0DYA1bAU1Gmap8Kapbw&t=AQIi2WthUTpLPVFwPVE"
+          "spend": 32069.29,
+          "roas": 2.5553,
+          "conv_value": 81946.14,
+          "purchases": 85,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIrh0wMs3vixl6StX4zNV3UEz27hgldm7ELqc_m1Uf-WEFi9ifq3XaqX9sRbug13aDZoX88GrRKrd8OQiIiBBVmeN1U9O3AWL-dBlIarz0lvGdR3Fj-QWpyqZoMa7m6zEcOb8P3yDeFFxT_Poc04YQW8MA6HIc_z_FFXWixMoQqw8u0g_mibonyhYEXodGMkrKxbBxaYkYpgvCj3Jr4cvkY-pl-Ge0iDE4m8np4gqURmIA3Hgrc_UQV-yUl2xZBtUC6EQY7fdQW4dd3BAbzof75uA8l1v5tSqwC0RVnGgbhHEecyIgB2Izs6sz_eAGUZe6jCvwgADZXgSbUaEWy8V2e_tOKtqLjve6ax0--CiF2V4JKaN_M3j722op4UFD_bsC6YLNw2FlsazjzJ1fKfHsb0aTwi7ZPZPxT6PwB2wfg9-yvitw7-thDDdSX3iUFP2M&t=AQJ_5hDa3kmDI1tJgoM"
         },
         {
           "ad_name": "November2026-Adam-Sandler-Oversized-Hoodie-CRW4-Video-PLV-Abhay-12.11.2026",
           "ad_id": "120250449100760298",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 26768.08,
-          "roas": 2.6197,
-          "conv_value": 70123.11,
-          "purchases": 52,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI3H5RTo1sqKDKVsmx3o6WZUKLkr4FHOFRYaMOWILTxqnRJQYJGZYLVQPUfjkOojmIngS3HA8aKH6oxrdnptpcZupIWTnlcC61eHddjGfz5QIVREKXQ9SAC-16ojMWi9FLP9eHRnMXKop3RM3fO1X2GcKgEkt6dzTAcC81LZr6Q7nmwIf-sBFuR8enuXUrewqvAUYDhpOm9sVwZ7JP7jGgoZL0G0k9TYsFEsrIe4AY1FWaUEgnAk7_SxXfKbVAMJto6VQoPoPblNhBq_sUAy0rxnNpu8R1_SuB0A7djGGGhiZYe9mStCaxUQilV-ZXIC0Q-YIl4AFAplLHgsONIsxjLywaYvunQByO36U5ryoYlQrtEA4LJs5biWScnWv6XNidsPf0igRofz44oNlbRi7EEM-WhsG6DhLqnq48Df6newmX4yuOK9_dqRxA55r-nQNQ&t=AQKC6Tq7tXWL0g_Um40"
+          "spend": 30133.84,
+          "roas": 2.1526,
+          "conv_value": 64867.61,
+          "purchases": 48,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKe699oFxnbpL3oovFVPDGpG0MEEFpcMDNEcXsAMa8PYtOxvGTrBcW-GnomqvOheOADFjZKJ8yj8YPZDVZ3h4vBtfRxB69thYjoj8NztEn94254ObPwmSjCuLZ6cr9gog3MVR-69GkDlE753lgspIMoeyCSv3EeUwZwiHwOxxx2u5tSUaJf9Qm0JdWLG1fouHymKguEaOJpnk7w_uXNzVVlII8w4n7Bg-u7-b25wGtO7hixeTqYqsJbYMW3XeP9LoXxLjL3xv9CD5j48Lrs-78Vl1DM7die8vXvMIdBPwiJr7KOkbHXg5v4G2Xk3Obkq5_o9UVjAkTYOYE-xUHIjHgAvuyIxDEBlXRLEu7eaFCmEXERIVqPL3MHpPV6eVUyQEuhbIKT3_jT45VzgS7i7nDuUKcps_H5cEaUHzT3Q-4f9iTOa5O9TZDifQY5B98CgX8&t=AQIKHqBqJEpUypJkVkE"
         },
         {
           "ad_name": "October2026-Shivam-Chitte-Oversized-Hoodie-MB16-Video-UGC-PA-Direct-15.10.2026",
           "ad_id": "120249956051840298",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 22942.87,
-          "roas": 5.1475,
-          "conv_value": 118097.42,
-          "purchases": 116,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJlRZEbzWhbdFXt_nEhOXgrGAc9AEx9W0GIysJ_83qIFWpbtYp4ULY5UltvjDVWIJcNRZ-kc3y1ag869pn360oSSzoJJInrZdN3ybzPNZdJShWmI4OZpeL4ptIwAQCiJ9g1mUR4od3pMNFg8t8x41Iod9ymDl-3LY1auzLnNKNIXeNkwvC3TfnNsfkkMcvmMTdq25Brn84lDtUyUy182Reaeul9EYGjETqte0IuVZmrNLBrKqgzS2p_Ehi4h_uxqGRClStWT9K2xgfpnyOy137ago95zVufc-iuICbasIWTZOqKZiaFtlaTVkoM7krEB40c7QO0XGAR1dOcGyya8sw-Zg-Ti9ru84vkE6IEhwHAn9Mm4xvtDqRKf2Rk5tlN1EYRbR6jxuFN4l0OPQLZo276jKNiZWyPNkhGjpW1nBWRmAGvqBJQDSzh10GW7bE5Ge8&t=AQL2ZcUAdTi3rtHt-AQ"
+          "spend": 26132.72,
+          "roas": 4.5711,
+          "conv_value": 119453.98,
+          "purchases": 122,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL4slvDcUL7HO94pkhSzqMUPui9JMgN07Rip9W8ZSZXVRfGK3dogRH-6AySLo1009AqajHV5OGng94esvL8HZqRGFK4FYDSaaVwuHL41QPRqzIT6KJ0nkXR8e_qBYBBcUda9JtoJfY8Oh9Y4Bba8CsuTfO1DA9COk0IRJ-mHoo0N7CgmltCA7WicpAf-aNVbxDloyRDXjSqqpZ9vpy_KLPFoq7vo-zFNADucY-sX1oHQdefpecQKVhMqPyrLqJL3q6weec3UhMO0T7Sth4D8ucr9jrnimQlqqhfdWTQ0WlB8dtGgiEhaGLV1HCm0nJV9q-d-eg0zr1a6cJd1PkBOkEyWcTm0yR6mAf2NVi7AEkeBA0cUewmeeq5cKVjQiae_bTDNYWAb2vzDiLpAyL2UaEr2cK0n1Wvn07tMy2-8Mb63JnqkI5Ktknhx-1-QlHAMsc&t=AQIz753Tv1AGcMxhZak"
         },
         {
           "ad_name": "October2026-Kumud-Half-Zip-Sweatshirt-CRW8-Video-UGC-Dark-Post-Projekt-vibe-19.10.2026",
           "ad_id": "120250009708750298",
           "adset_name": "Pros-Outerwear-Sweatshirt-TSQ-Broad-Videos-14.10.2026",
-          "spend": 21417.64,
-          "roas": 2.6665,
-          "conv_value": 57110.67,
-          "purchases": 40,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLLvcRxcEErVeUcyBAvC-K3-JBy_aWfZ_UdITS-J8JeCi2xRzvqKc71MtQ0agRzwyDd95uhF2yMEy_rQyCzWptVk_DYCCVyDXwJSWwUmsbVpOiGaSx1HfCkChFbv0eC4uZgI8oG_KDbaAw08yhqIEeVDIqsgW3rp-BYOOJS4dR3bOY-9XiDp5KCkeQ9mS3mNNAcwe0F5aeLHNIRR2h_RDQLV2kCIVE89H0o7G9pml3fhdc-AVayAU5Ib-lLzKUdery01EiPAQGPQdGOkuhX6GwdF0fSWQ3fbUQ66UOSWhKkywCyTFmxQjfZP9HMt_fBUWHz-wJkTUc3jLaEgk2tFlsMjVYhrMhsfQFMNGSVkcHZrJt-4v_3hopis5TYICXL0QWQWrWS1c43qNBnCU9z5NmOgIWRzlMx5XRohlviONwkF9fYDoHt59_rOyxnm7RBYO8&t=AQK6Fd3QPz1DD4VA2aE"
+          "spend": 22095.58,
+          "roas": 2.3536,
+          "conv_value": 52004.4,
+          "purchases": 33,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLc2PE-Z9AmLzWE1Q1sL4zCny5FZ9j6UkkJYIJSjCGae-MAyzrwyW36HflR2c03zh5xc0R0u8icxc8OnBDM7IkdCsnpGyHqlSIzcW_zyas989YIUqL5QG9oUNVxHSGl8S8YKRqXc_pP8E0Y9zQs5sgQM-bOCb0xoWCMDKaP0j21q2tV3L4CNf5jCboL4U0XChv1W_wNfOfYteA2QyOi941_VH_yDnWY6dMtpxMTQpk4KedEpLNikNNRGisPtEd_Oc_PPes8RrzKf9_TGPxIkfZMd37wz0v_nt20e_-ljNbmsFUusNrUJHH37MPTu_Mfh4-zdRvp2059sobvCzIwuOX5TzjpsUEJ7NkvCVXVZjvuEr73tXF5ySXwgLKjZDI6ov22sbsDcL6-DR791haAIKORePwfgxPMM7QeJQMyuOfrgu_gk1U9_vLMGYE7B3OeBRg&t=AQLLkyQJ8SD5XhOiHYo"
         },
         {
           "ad_name": "October2026-CREW-Repurposed-Oversized-Hoodie-CRW2-Video-PLV-Internal-14.10.2026",
           "ad_id": "120249940268130298",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 14136.64,
-          "roas": 1.8186,
-          "conv_value": 25709.25,
-          "purchases": 15,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKquqm4ANQOxTrIoeyd9Y3FoO-Vcke_2nUQ-9Mmgw5AqRrzu5v8nInD6Vr4RHNfsTkAfhYz75_Z4z4ir_faIN87RDNtl_igAZNAbJg7K0KmTvK88lXU6CkuUt66poeRDalO-86xrcbEqx8_nH5mdNvAOOX2WQKFUC0a4EffSSAUpQr_D6Rawk9EsvsXBhfh-gA47tzUbx0SpVwci5LhQmh4EEI0d-LuO8iQSuW_9NrtiezGgnmu6T3dMiodJm6TH36BBULJxTP9rjj7n9aZOX6_lW_Qx1RXaXdin6HFNOf4lhhufPl6VkdND0B8WMsi9iUR0uat2F-Vsu-iR73v3io9MVSS2hCF7JlRDtqUHDh8FX6GAXlfO_rFXoh3NTitKGLRxerLR9RFLmuZUlA_ZTW7T1AYQWOZqwNDWOsd8AUpZwt45Y6FQTvj2qfihFKsLmM&t=AQJ1U8PWXSImhxbfCic"
+          "spend": 14499.66,
+          "roas": 1.9774,
+          "conv_value": 28671.95,
+          "purchases": 17,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIyl7F1wSaDGjn4Ifk9ZyL2CgNICGhrsThcDYrrj2SIRa-Z8MUL8dnP45rRK2xk7F1zgiOH_KKTF_YDnQ83pgCRgc6sANnNOOrlEAdsq4gbIHeCMKOaHO9a8NUk_rNptSVDriaRbo1XdEEl4ibBBqs9MSk0laXjrq2W64xMTAiMPEb8Zo62pjbl9iuoHAJmf7gxmg7CsQy0c7eElHUOHWl8NgcFfUd51dkY5goNwdSDDQhfOteOCie6x87-HO6_6oVpMDFOAjhLIEeR7KVB0aNk5ztsLaGw5Kp0cFOMNf2FvBbBENyVLSr2FXLkAaWW74GJOiR0wbCAgmmBc4mFOXvQ998dVpjlVCZwDtOXOCamWY4DmTvzeL8JPQD-Pj5J-Iz0kmyCUIHhystY7QPamEVFO7ajOGR9iVhWA4Z1fLu--g8N-5a8Q6v3Ub7p3DPFbTQ&t=AQLCgyWvNqgGUAJIzhs"
         },
         {
           "ad_name": "November2026-Ishan-Kumar-Oversized-Hoodie-CRW4-Video-UGC-PA-Direct-16.11.2026",
           "ad_id": "120250506157520298",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 11979.86,
-          "roas": 3.0063,
-          "conv_value": 36015.12,
-          "purchases": 28,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKZIUpQwnISl2t2Ahs0WTJ3zrzaI5jEdV-heHynzcxzGFjCxwRcPgCwoYUfBcmi8DF0BjWhqPsON-TV_K3as4hhDiQ0X6cki5FyjjatyfNUO-XFHIOCG4-1rpAY-3dY7q00dLcldYISZL3s-TBoouVkRoUz5hg0pzbwLGQahytLtrG3x_ChC9miP4zte3avAVSLo8vJV6fU1N0M-ixkjnt7eq6B-S_Oe23tRR77rmXhMGdw9x0vTGLbvR1o3hiuO2Ri4GrEbRbSlEvurkAeNTxDD3f2X1xLQ-ZIYUnBIlZeSEMY5lxhpKMXHpzquHJ6ee9V43wphWAUfE63w1RqALb93seT_8GjCRcrK5_iFWZCWYajxNPOSgRo8IlCSOfP849F8YERQ-0_aDJZ3T-hq9t-XIOQvveZJzJSC9q_wsuSm5BJT8tRWNILmxFE-qvupV4&t=AQIeAlM-Dy4dLq8CFyY"
+          "spend": 12304.32,
+          "roas": 3.1628,
+          "conv_value": 38915.77,
+          "purchases": 30,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK4XR3ktENmPP2sHyi_KEKDleeo8m1azRDhX2vsC8w24ayqrEkuN2EKyUrABLsyFRQT75hrAk-D1sdYPoSnMvatXE0c8uWJBVoA8z-JrhBCWfrUHx6-eTZ0GcZu4YYTcksFFFBGSfNCqFn41AaV_uCSifIaar5YpUZ8ldv4DevZIglFEISFOxaFxecTBlja2JO5aYoXXVBuwdOfU7EFa03T7AANwlMmi9SEIkRydLz-2D4WLyogAJTC2nB4IMZt3oomqw80QVdjzFaTLVlbM0-i5tvjKiwDAhCWwA50Z1EdlJertGayJkHGIxB6ODbH_oyd0UwwDmaVm_8VwvdsKIv4acxPJ8uW3NpN-1eCsFRPI7eHqNIQ5xYM9c2-OGvTP1QjRXoNlr94ra745GK5Dn9WKdBcy_HhlkzzcxEpp7oQQcMBHfwqs93JbZDUjY0k7wM&t=AQLSZJGQyHCBiwQznY8"
         },
         {
           "ad_name": "November2026-Gaurav-Paliwal-Oversized-Hoodie-CRW4-Video-UGC-PA-Direct-18.11.2026",
           "ad_id": "120250543542580298",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 8313.31,
-          "roas": 3.4384,
-          "conv_value": 28584.47,
-          "purchases": 20,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI2swTVEiPHkrFICHRJi98pQVoY8Ws9RT84w0sypHZMJRiXPoF6gQLuQn-4dwYzuD486iK_xqs0vlBIVyoa3hahubNjECsqOO84RHe3ISFLdNPaB8t7jaDXK-p6wNFQF6ayb8pBIYl4_hm8dBPUopwCgbBNTbjsUty9DnZO05QLxjmrDxaCGDfSdwl4wl5cRWEifWh4slpvTMK5IdJF9GYml3nMtpcpU_O3KOStho8AoRJQb1KKZVepd37ZizG2RrzOCSDuX6HfYv7kwlK38OW7PyyEXBecNNjlSMez-p4oiY4qSIhNPLD3fkt59WNYQE9lprdN7PdUy95PV6-NUxu-_wQ8gVk5ZmEeuVYLkdLQvoDq8Fxa6yLqsHWgqToXBKmEBbsY4IHXlouLrSdPt_IAXQzl2-t2SljtKINNvVd_V3BQPUoWxnlvkr6mbV28Mjw&t=AQL97-EPmLz9bfjD_hA"
+          "spend": 6783.0,
+          "roas": 2.4305,
+          "conv_value": 16486.15,
+          "purchases": 11,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLNTu0ge1_-9mLQnAFcCJybFEAlKzKlXcvlkLiWBw59G-oZZtoqNgWf3bGVLHdyyvsY4lhL5Iaj3CgjdRN0l4lUPrJ1wWkk8vPp4sqaKDlq3gMGq0Af-J8RhR1P5QB5I10sucrnZh1L-juieUwgy-fYoix2WUuiQ8DUeUDPJRwp1jYwDUgId5lzF1hJ84MWnAbfxipjI-VJjZr21ARHITcASMc6j8UDJK3aPaDlqHBXnNvx9FBMqHgGY8ZZfQEkyfBm6czeSjtP1HhR2oreXxd4XyxOpkJwvux3m45mGXVTBorwJJTXjqKJ5MP7HfLrSIsb3oiNSR2TWWriD_uln3lhY3snjQB_krTevrPoAvYt9Rh_2ewKmu5MU9FfBw3cRpa4N-FN4okrDTBGNWp3mZq-GZ3Ib8mhQojUz-KBfzKmCh34g3AEVbuezIUArbXGFNE&t=AQKLbB33TyNQbimmHoU"
+        },
+        {
+          "ad_name": "November2026-For-Colder-Days-Zip-Up-Hoodie-Jacket-CRW4-Video-AI-PLV-Goldmine-30.11.2026",
+          "ad_id": "120250737455030298",
+          "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
+          "spend": 5482.81,
+          "roas": 2.6157,
+          "conv_value": 14341.37,
+          "purchases": 8,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK5Xc-1D6OKu8fsEKWVNyCI8yoL_RlYZokHwu5bB-q1HFMyQrofIH9schCm-6gtobG8ZGtR2uVvhglROj4uRl0OcVW6Zl4_DmTPVCaSm9iyMmqv_aUdOg1rjpJ9Ag7b-Wlr2lrz0PwHqdY4QgIwxIx3qpUqvIkFOlOjQpLXwqnpTT6U13Py0udUmKq-wWKyqVe4-yY734_DT5HIGnwg-vvMfvFCzucjeGzLBx7DUCVNmGGDHgvYhfIgREKff81fB2NrVxrFl7jRkNX0G_qtVptuQ9imAWbkP9FELeFF77wTCa_Tgzf_qJqdgB-HcV_kC95tv4yG_jsKTtnaCVp2v5bOiGstP1E50P5biTVqlLVrvYtFPF64PRRM7YtJYFzF7zo8GexjV-wmeQkDLWP6PVYxUifJJseDmKThKDEWhE7WRjShkKGTff7jxTDsr4cYsBw&t=AQIZwyw3sFUnT1tmAMA"
         },
         {
           "ad_name": "November2026-Current-Mood-This-Jacket-Zip-Up-Hoodie-Jacket-CRW4-Video-PLV-Internal-17.11.2026",
           "ad_id": "120250528376080298",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 5443.15,
-          "roas": 2.423,
-          "conv_value": 13189.01,
-          "purchases": 5,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL-ohjmOfrARD2yhV79q8P2AqgGoj7eygDIWAEfQKijvRAPJx29Ji4J3W3uqZa8feeOmsjgP8ar41uZzfnkzRMWXT23SopTS7_SJdtAPx0LeXMXwkCn47YZcCSRLAgAdFbY-PgAqO7QffU918yfy5jhlJ7tM3rUPbh6fKuaSpd5H2zUy_LHDSL6eZ17Mis6TC_N6B50mxYbUA-KnW_-QN9VwhWgEAkkV5b3RKEgIgrwI29_9UD17Ig7mggX9RDs6hqKza23iNwQrv00ZcdKYSHqgRnAAajijw8MuibH4yX7NlDfTbBOyrfpGq_HdloFGU4hifli4QQwa17Hg-c-alhi31W6CO2v0I1XyRo8TCdQk7Hsv0dbUTont9B1iUVl6_73u8MpmDBQgb_tB1OC9bounvKXyzemarrh-DXHhhXhSRPj5FE_mD0v2dK5LOsetF4&t=AQLGnRFomai5IeSGvKk"
+          "spend": 5197.67,
+          "roas": 0.7096,
+          "conv_value": 3688.01,
+          "purchases": 2,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLfHN45UTgxNQ_BNcFmUl7nb0-8M5qWdv9TlGQAg1XdNPxXiPVxIUt_a9p2bANIAzwUkUTHTJrrye9yBInYLXZIbtjWQsb8cqKz5-AQes01foHu1QuFoPNO4CCf53ggaXSYIWFshMvhRPCxe6VeOyI8x_2KuFHFM515j9qfubwKHZQv68a4rFXyftgT15eIelPooklVMpFiVr6Ajn1miXeAvuAMS7iru1ghIBtlDN9wi73CckrhRcDJFyzqxL_ZeimuAtnZld4l05CGsi3hdS9K6Vdg40_vXTREaVvkvQhEVwKso8UvJ6liQjW8aO3OkgAAzSBtDD7JoDYoicnkNXGosc-4PJXqfSUGjAYe-eadyWTvbNJhchpx3nB2IV4a7gVQGfWtqlQOlmrC5-chKC0x8FU_XkK6nBocTIkBkqqWUcqgZzyh7_KObdePq6C4BQM&t=AQKxqrlMWH7yK1GLiBs"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
-        "ads": 0,
-        "spend": 0,
-        "share": 0.0,
+        "ads": 1,
+        "spend": 556.18,
+        "share": 0.2,
         "best": null,
         "best_all": {
-          "roas": 5.1475,
+          "roas": 4.5711,
           "label": "OCT",
           "is_view": false,
           "ad_name": "October2026-Shivam-Chitte-Oversized-Hoodie-MB16-Video-UGC-PA-Direct-15.10.2026"
@@ -734,107 +780,107 @@
         {
           "ad_name": "November2026-Keeping-It-Cool-Oversized-Hoodie-CRW4-Video-PLV-Internal-13.11.2026",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 3818.73,
-          "roas": 2.0449,
-          "purchases": 4
-        },
-        {
-          "ad_name": "November2026-Shivansh-Hoodie2-Hoodie-Video-UGC-PA-Intern-25.11.2026",
-          "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 3309.2,
-          "roas": 1.4342,
-          "purchases": 4
+          "spend": 4219.58,
+          "roas": 0.9136,
+          "purchases": 2
         },
         {
           "ad_name": "October2026-Clapboard-Repurposed-Sweatshirt-CRW9-Video-PLV-Internal-20.10.2026",
           "adset_name": "Pros-Outerwear-Sweatshirt-TSQ-Broad-Videos-14.10.2026",
-          "spend": 3115.93,
-          "roas": 5.8309,
-          "purchases": 21
-        },
-        {
-          "ad_name": "November2026-Must-Have-Hoodies-Oversized-Hoodie-MB16-Video-PLV-Internal-19.11.2026",
-          "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 2637.2,
-          "roas": 7.6847,
+          "spend": 2729.87,
+          "roas": 5.3226,
           "purchases": 18
         },
         {
           "ad_name": "October2026-Hoodie-Repurposed-Hoodie-CRW5-Video-PLV-Internal-14.10.2026",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 2371.83,
-          "roas": 2.8844,
+          "spend": 2146.72,
+          "roas": 3.1869,
           "purchases": 4
         },
         {
-          "ad_name": "November2026-For-Colder-Days-Zip-Up-Hoodie-Jacket-CRW4-Video-AI-PLV-Goldmine-30.11.2026",
+          "ad_name": "November2026-Must-Have-Hoodies-Oversized-Hoodie-MB16-Video-PLV-Internal-19.11.2026",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 1793.61,
-          "roas": 6.8936,
-          "purchases": 7
-        },
-        {
-          "ad_name": "October2026-My-Winter-Prep-Looks-Like-This-Oversized-Hoodie-MB16-Video-PLV-Internal-23.10.2026",
-          "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 1711.46,
-          "roas": 1.8429,
-          "purchases": 3
+          "spend": 2001.67,
+          "roas": 9.0756,
+          "purchases": 15
         },
         {
           "ad_name": "October2026-Hoodies-That-Your-Girl-Office-Shoot-Hoodie-CRW4-Video-PLV-Internal-14.10.2026",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 1401.6,
-          "roas": 3.7257,
+          "spend": 1978.5,
+          "roas": 2.6393,
           "purchases": 3
         },
         {
-          "ad_name": "November2026-Mehran-Shah-Oversized-Hoodie-MB16-Video-UGC-PA-Barter-19.11.2026",
+          "ad_name": "October2026-Ayush-H2-Zip-Up-Hoodie-Jacket-CRW4-Video-UGC-Dark-Post-V1-Influwize-23.10.2026",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 1311.99,
-          "roas": 5.8424,
-          "purchases": 6
+          "spend": 1669.19,
+          "roas": 2.9026,
+          "purchases": 3
         },
         {
           "ad_name": "October2026-Utkarsh-Uppal-Oversized-Hoodie-MB16-Video-UGC-PA-Direct-21.10.2026",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 1204.45,
-          "roas": 7.123,
+          "spend": 1520.12,
+          "roas": 5.6438,
           "purchases": 6
+        },
+        {
+          "ad_name": "November2026-Shivansh-Hoodie2-Hoodie-Video-UGC-PA-Intern-25.11.2026",
+          "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
+          "spend": 1318.06,
+          "roas": 2.2275,
+          "purchases": 2
+        },
+        {
+          "ad_name": "October2026-My-Winter-Prep-Looks-Like-This-Oversized-Hoodie-MB16-Video-PLV-Internal-23.10.2026",
+          "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
+          "spend": 1101.24,
+          "roas": 0.0,
+          "purchases": 0
+        },
+        {
+          "ad_name": "November2026-shivam-2-Zip-Up-Hoodie-Jacket-CRW5-Video-UGC-Dark-Post-Adley-10.11.2026",
+          "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
+          "spend": 962.65,
+          "roas": 3.292,
+          "purchases": 1
         },
         {
           "ad_name": "October2026-Clapboard-Repurposed-Half-Zip-Pullover-CRW8-Video-PLV-Abhay-20.10.2026",
           "adset_name": "Pros-Outerwear-Sweatshirt-TSQ-Broad-Videos-14.10.2026",
-          "spend": 1172.03,
-          "roas": 5.5498,
+          "spend": 892.89,
+          "roas": 3.4204,
+          "purchases": 2
+        },
+        {
+          "ad_name": "November2026-Mehran-Shah-Oversized-Hoodie-MB16-Video-UGC-PA-Barter-19.11.2026",
+          "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
+          "spend": 879.34,
+          "roas": 10.2829,
+          "purchases": 7
+        },
+        {
+          "ad_name": "November2026-Prathamesh-Mane-Oversized-Hoodie-MB16-Video-UGC-PA-Barter-16.11.2026",
+          "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
+          "spend": 869.4,
+          "roas": 6.1033,
           "purchases": 6
         },
         {
           "ad_name": "November2026-Kavish-Zip-Up-Hoodie-Jacket-CRW4-Video-UGC-PA-Direct-21.11.2026",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 1146.88,
-          "roas": 5.0324,
-          "purchases": 8
-        },
-        {
-          "ad_name": "November2026-Prathamesh-Mane-Oversized-Hoodie-MB16-Video-UGC-PA-Barter-16.11.2026",
-          "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 1004.13,
-          "roas": 6.3281,
-          "purchases": 7
-        },
-        {
-          "ad_name": "October2026-Ayush-H2-Zip-Up-Hoodie-Jacket-CRW4-Video-UGC-Dark-Post-V1-Influwize-23.10.2026",
-          "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Videos-09.10.2026",
-          "spend": 988.09,
-          "roas": 3.8327,
-          "purchases": 2
+          "spend": 847.06,
+          "roas": 3.9537,
+          "purchases": 4
         },
         {
           "ad_name": "October2026-Noush-Sweatshirt-CRW9-Video-UGC-Dark-Post-Projekt-vibe-19.10.2026",
           "adset_name": "Pros-Outerwear-Sweatshirt-TSQ-Broad-Videos-14.10.2026",
-          "spend": 957.11,
-          "roas": 5.9866,
-          "purchases": 10
+          "spend": 835.35,
+          "roas": 6.8591,
+          "purchases": 8
         }
       ]
     },
@@ -843,154 +889,154 @@
       "group": "Winter Overview",
       "group_emoji": "\u2744\ufe0f",
       "order": 2004,
-      "total_ads": 64,
-      "total_purchases": 1357,
+      "total_ads": 69,
+      "total_purchases": 1314,
       "group_summary": true,
-      "total_spend": 673815.9799999999,
-      "blended_roas": 3.148255329296288,
-      "best_roas": 3.8237,
+      "total_spend": 710094.0900000002,
+      "blended_roas": 2.9191828789900223,
+      "best_roas": 3.5673,
       "top_ads": [
-        {
-          "ad_name": "November2026-My-New-Outfit-Crush-Canvas-Jackets-MB43-Video-PLV-Internal-17.11.2026",
-          "ad_id": "120250668437020298",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 103051.88,
-          "roas": 2.5378,
-          "conv_value": 261524.89,
-          "purchases": 130,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJmJhtdO1G73ItS2PJCvcg8CRTyxJlmN5Bs_MBa6_BRWKQR5OeYf6RXIyMC7F5Qoff3-CR1MbIYk52C5HHuWj5rNCNBjrZv3YSHz5l6uVp02e4PbZb8sfHsx7e-CWQcsAGnFOrkudE9iCWvkHAYZsthXrNvcyDwjFiwyeFmTfHc000fGBR2bGl9AYxopi8Razfa13NmMG9DgxVjpIxUOPv7GqR86ooKyrNp0IjE47KxqeyaRs9EDKwWnRec5-CxFRs1pd1qSHfnbkksOUtSkfgwyKLeSS2MLyF19ofhpPp_dYNl_RWOYORkDpfH10U6Z7-h49DESShkZqSeqWbaiarqU5YGC6De9IPS2Py4lSNFNqfziq4huBlsMPg3MUfK5rr3f7A-0V2QtzWHjkA8ZxyduxNLw0-oH_UGQwhZLfRl_WK8U57k0Sc3b6c5VqcqUDY&t=AQJCubCpYNHoxm4THNA"
-        },
         {
           "ad_name": "November2026-This-Is-What-Good-Denim-Jackets-MB44-Video-PLV-Internal-17.11.2026",
           "ad_id": "120250668436910298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 99421.23,
-          "roas": 2.193,
-          "conv_value": 218032.94,
-          "purchases": 126,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJNlkbM28VyKEpkXLk88R5USkYvfkGmWYnt8HrDuKbH-Ooq5RjcjKVCTjrStrcTTI9P-ZcGRFSgn4b9qv5gv2CORHeu4nizpzYwcis6a-wfNVv720rOWC5Q405Q2kWVUIWAWdnoW11FSO5-laWK13DuHnzNHVw7oUb9Yf7UrtCTs9000eBTOAEV65lNrcRsDE2MnpMahfFbJQBWKkajQquN2d1cTneaa6DyTRx4zcrSaViJicbYFdnar1luSW867yPmFAkJaX93paXoTjnw5wMmwmZF4JCkJPC64qVXO87mYnEXrJyAC16MHtrqQT2fJ12rIDGkiQwE29o_pPldCTPZWiyQLNwgfePCr_iQyR-buKNAvvxfCQ_mC4OcdNXb9NdsNnt1w7d2IjehI75Uq70seslWI1ZLLLD6ShDaxK1UspnXcFz50v6sH6cMVBQNva0&t=AQKRjFCMH5uQ4UPWha8"
+          "spend": 110359.49,
+          "roas": 2.1592,
+          "conv_value": 238291.4,
+          "purchases": 130,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLJoVsukV3OHriSe0jVXGdO7FT8nMQtQdZzkx6THSEuE6962IbBmjxxe15LGRphoZ90I67LrUwypm9zPOTLh5_RHmOjFvUoJtykY_eTxikenN8ggtYmUzq26plJkyTySG49p8xERN7scbznHJOAgj30Wa0Y4fvHm5BIMYlmVXxDb-gTzfGkGZVYvjoyPPc-6SPSj9RpfK6l_QlsUjuP0LD2LQg9yVRVRYTzYO6mHdGn4TzLFBQKkGRKawMMH6ZuwJcrOPL5-_QDSmFFYVta6XIBpCRy7Efz9_OgooH9fymLMnH4jNELjzXBaKarHK2KHM9A6m2nU5_69xGJ8iPsDZUUcNjre9-0IIPoJcibtgiR9fQmEMm8_faaaDfNrdQaYJr4j_mWCjThO_1ajOyBjQJkNywHFhcpPSYsQticw8jOwDP05hXXNzoiflkZmsHFL20&t=AQJReQ6Drx4bMezQmhE"
+        },
+        {
+          "ad_name": "November2026-My-New-Outfit-Crush-Canvas-Jackets-MB43-Video-PLV-Internal-17.11.2026",
+          "ad_id": "120250668437020298",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 96303.82,
+          "roas": 2.5928,
+          "conv_value": 249693.34,
+          "purchases": 121,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI-sTVd5MYBa8ZOh6QLrdKiz4jDCKiRYm0OSmgKygkg-CmVpH3KeQtQogiP4BGIC2W3r1facOAPuR15PRsVkR7RdgndHMFNFYv13rGexD3HUy3kqvVdsBigStXNJer-w4YEoyPtpKGwj1rzlr0h5dFH5IZcX50LLl4jU7TLnsH42XUk66tRmeqx3N2hGI7Ni9vKP_elZ2IvH6OgwF8wUMdZTK91TwOyk5CAwgdv3LUxdu6L9zmLW_8Kxe7PbISde3RRhQcb4eUJC_PZki85WSJFiBRR-J1-u5JaiUaY7YHnEkYqs9HhGIwuFxMJBu0j7RRybrhhSkNSeVpHL6DDd74uWS2Yo3ukES7nHU1XJO8r1EdHPkebP_SZ4LpE_NNYO2zLqYvxijv-PAL0k3-GkRAxlOrseXj0ImrYOFWT6C96UknnoXT6CB-hYmFPerdV46c&t=AQLnkzLYgBK2d534wHw"
         },
         {
           "ad_name": "November2026-My-Winters-Plus-One-Puffer-Jackets-MB50-Video-PLV-Internal-17.11.2026",
           "ad_id": "120250668437010298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 91048.55,
-          "roas": 2.9433,
-          "conv_value": 267982.19,
-          "purchases": 112,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLU5FFvJ0ynzqztFlRygurjHFgSBiiBRC2ActNGD35DfZqo-wtYVs6z_NNHV0rn_FeYa95XqIqifsx8A0BFQ3a1MkXNWVjiD4RiZrva88Wbwvn2knfpviLsNkzPmLcZ5z4pxWXdCln66JpHYDrerUdWQihte9yfBZtOSKeRIb7P-71qxhbjyAZXLINfJiy0fsFEdhHWt_fZIIG3xPeeYI66nmY2ET4z2zSUoA0smULc5iHa0poC_4Dld-VveGn0yin4Lqg-t0N02CGA2kgqNJixLHIqJT9180XVF7p_PEiWT9Y0DWdGQf89jUnGGF79kgU9t8-OO1RqSNCMgj-Wjq1CvWQbm5mN7SveWlLUQGtNbS5KI0OKEZ4k9iwqt25kFbHyU54Uy6y01weSSvL3_BWWGH7sFocsRsrLmvOV48yNDy1rHC8uxD7Y8T4Diq9DiXc&t=AQIsSh2mLn7_BnlMuic"
+          "spend": 87619.16,
+          "roas": 2.7204,
+          "conv_value": 238360.81,
+          "purchases": 98,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLSJwtqDmTKW59gpOt7uaOUtnCrOlh-gpGgb1Kre87cmFp13Be98U2R3ipHOT8zmQxw7cjwBoMRyErH4zlmLD0tkks_tbfhCEicwHBKB4nKUzfUCMVzTkGSfqoUUbSgY5n_5wS6xftuaRXN7hQEvvG5qAAWcqYKltvGNMQb0zCshnlZZ1mAuWPs5g89X7uMoZDXJAD7R-tVjYv3vuCLGGBVBZNj_wy2qo3wz0ebdMhjhtr97t8est572fEhv1N7x2NSBXG645i9gW8ORS_Bpi7RWGAE0OMulW96kVmMCLYyn_bPUH2xsYQClgPpkUvhf7Z5-75hntoGI9vSI3vPebW-1LghFeuvSTU0WH5XsfUw5sHV9sfI-52dSGljxhJCqJaESDMRAU56nHHm1CZUvuIt417RklJO3c96q9NGT7EOvqpH3BG5K_ikGe_eOQWWCCA&t=AQJKjXKe3F2qcb-u2no"
         },
         {
           "ad_name": "November2026-Rajat-Nagpal-Half-Zip-Pullover-MB17-Video-UGC-PA-Barter-16.11.2026",
           "ad_id": "120250522038970298",
           "adset_name": "Pros-Outerwear-Jackets-TSQ-Broad-Videos-14.10.2026",
-          "spend": 59591.63,
-          "roas": 3.4145,
-          "conv_value": 203477.17,
-          "purchases": 111,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI1muIaCUt6L-0nZygLubaaohWc0yI0oLsXdxzXMl0h8TXUyDTKjN2uIXdtkOKyP2zCPNhAmftUhNDRGEsd7d6iiQ0BkI58U8YAgpRvzRDB-f57jkA-vSI_RMcrZG0i75LQAr9j9VI3aQxvTrn0TXoQt3kegCswmc5PjB8Ry7Qy0DOpHqZbvMcQy0s_qp7RNXliyd6dpiHWXY1sqKj3dtNEPngHLnaf-bK3ze9K3Lh2ieCvPZHvA_kbuOrR160aMc7Cft7TAJu9rO2_sK16EQLizEUN-QjXAJDcxW_estaCt_XW9v4n-B5xgnVShhO_iJNRwjXdyECKJm-EcROKknE7_RgWRu0kTWu5wnv2BloQnMAnH49LGyNKp7SNmS3qQC5Yn-N0ZkbGSGlHFPeUD3-jlKYiPui-sLvBzA8QFSpuExLHc3nM5P5nEdXZGGSVwHI&t=AQK1kLIK0KBP84fqukY"
+          "spend": 62353.69,
+          "roas": 2.9284,
+          "conv_value": 182598.54,
+          "purchases": 103,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLmppxHYPqRTQP6LO7v0n7GnddAkX5vKNA7Uaw61jo46DV-bCeKRoBG226rgwJ4JbdyjaV7STUtIF1EcNhMwrJZwbNITInrezvLJHQx1XvuF4QQ_-hXjUn3LPIVuzsbiTfu4EDc9fR4I6c8MKK810e77Jwk0jXzYZ41msQAHwqiuFdIv5zqBw6DqVjEnqSikx8dKFNzmR7l-Qg8T0BekMwAbIkbRc4zbq2lk6VKlRAeAsh0TyuahgkhrxrNUDrY5GlxQiI5EDVXwo5ubljWARir3O4OaeJOgs02llRVnL8Vc8-Fk874jyfsmGtKjmwTjqFjMPvdA398zUTjrXyz9AaiA2tpnb8oaS-8gguYYBHgxTXbyRmtLW5swVzUTbzIR9tGDp6wkHOEr6djPSHfvcifqebeWEDh9s0MbUlpUTmiZ74st8uVwQ6NjoJD4smxPgE&t=AQKwTjvDe6GWMLvTxYQ"
         },
         {
           "ad_name": "November2026-Nandish-Puffer-Jackets-MB50-Video-UGC-PA-Catalyst-19.11.2026",
           "ad_id": "120250668436870298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 27769.87,
-          "roas": 3.0884,
-          "conv_value": 85765.37,
-          "purchases": 29,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL_gUhAFxUrI4edFqJOAoTvfMYXONZKtd7GzzGB69zGajoGmlDtETDWqhY2Unt8MT-OwLaFMZZZuQJcDwpQIDkr_wvlfosHfJoZrOkYALJ8cDULrH_zgWjpDI20nT4jVfGhDaot6HYV3UtoEfmTjHUZEGQk5pUbQaE4ucOx4u_dBQQZV9LYYDifr7uJly-roJypaHw8yX37veQ497GLEf7qD5Y1JwcAadEchmobqeSbQWYbOU8mCkZildKhl71jndlHrCWHSgWqsSsMWXz5HKcnaIp2rZCUP3xV8SvRovGpXU09mMRH36b82TSXH7Mvwzke7vM0FJkdRMqN7wCR4Psio3bm-K8QKPLHt5_U9GiSnlJLNmKXXf2EjHV9emRb6Yw4E5szRE48fVxCC-xY7nszBYBrPtNZ83MgBcZukhXKnc2M9-Yi3VCb3v1Dmt2IIpk&t=AQIhEtk5s-YSp5obmv4"
+          "spend": 31138.08,
+          "roas": 3.371,
+          "conv_value": 104966.07,
+          "purchases": 34,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLwW2DzEI4OIQS4Zwm2K_77dHW4EonlpvHDmq8EIjkKDru1y6gSHGdCkRT4tjriTLdYG0lUZGcWaylIp8q1vv9eCWQms4QkHSewou9ufwRCUUVdbJDJAgFE9Heaq2XjMFO1n9mVJNfmedo7xi2jp3iy8wLmDXrsxO54dWFVQLfA6NIhtTl_K0eASYiusqA5gqoZHLQipRLarKzenedQz02TKzPQVRPeWG9K3MTksZ1H4-sM4_ihbkKI0-KKYEBe6GLg0mfV3ZxIh6e_ZMvo2ppUOO3dVTMZRWYqqmg9H6rTDVLwZ-PQNF8BjJFt8MqYhDgGDWzRnz5f3aO20IYoSvs5okW_n4auACBYNx7OOJoVTdE61LGMG1TOzgWmxUHiZu9MNST8IJwroUo6uft7Vah9GnscOaAZYv4fl99Qh6wp9LrBFB8h9DvFDz0QObV3lUE&t=AQLpGVDfElVHSP1Ix-c"
         },
         {
           "ad_name": "November2026-The-Perfect-Canvas-Canvas-Jackets-MB43-Video-PLV-Internal-17.11.2026",
           "ad_id": "120250528429800298",
           "adset_name": "Pros-Outerwear-Canvas-Jackets-TSQ-Broad-Videos-14.11.2026",
-          "spend": 20130.12,
-          "roas": 2.433,
-          "conv_value": 48977.25,
-          "purchases": 50,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQInhgSyB-Pn9gf1G68jhFZC5BTkWQkHtFZBcf6WwUhKMaQ2sKbmtju2wXeD5pLASsrCbkRG_UzdtQgfgSm4EwrCNgCLKh5TKrgM2PXzZxq5BRhr9Fpm-2filhrUvhhJ1m4dKeiooodZ_WnoC-8ZdOQimxUapGU5BKCvOlne-_40bTyDrn8_oS1B4lJNCPbDnQnwbTZJM7G3NA3aO2UIoCVCZLHrkiFmw8a-hnPbNlNAml9Qt6p1MhZ-gXVsEYjK8Mf0QpvNCXiABSsNdJgNcdSBXP4P051DErUrW96TL3YMzqiyGwSRtlEW36KbFuNiCezX7PPfvbltFXz136SVJu5oUfzgxxZfM8LH1qkyaMXVuiBLJAqs2D1BNmWLSn4IhQq3kF1iSxgYThsVfMTKIbUcBm0TgNjyjbAruplhTh05ccc9WDfwoRnrCGpneSBsxfg&t=AQJLTkkkbJlARhIwteo"
-        },
-        {
-          "ad_name": "November2026-Prithviraj-Kapani-Canvas-Jackets-MB43-Video-UGC-PA-Catalyst-17.11.2026",
-          "ad_id": "120250522579110298",
-          "adset_name": "Pros-Outerwear-Canvas-Jackets-TSQ-Broad-Videos-14.11.2026",
-          "spend": 16340.5,
-          "roas": 3.4438,
-          "conv_value": 56272.69,
-          "purchases": 40,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJlPBh8RH45i3JnhfGk1XNnuKR73IjLkG3WjjnwRfSzZdglmoBN4ERrW7SBuhmov5-VapLZLSu4PPLNyA_EwigwePpNLhwAyJ5BlbQTl3dAPHzvpI1b0HlNRb8yo8xMvvPRbt3Udz-PaMV97q4Ke9_IjuMMEdRnlVFOC4zdsbzqr1yy_Pl_0PFhOpIBmWSB4Iv4_JatMeQ3JwAgFPWPMKl6fItOGcds5mo6O-_Mn8X7vZo_BzJOjlJShcUHpkikW8PNGomDFVVaZ-zN74B_5Jp-1Dv37QukG8HP_j6Mc_6LnMiFLnzs7pKU_CKHYc74SV10L2vXMGLLX5eys6X-HiE76Z9yuvpO2JpQPpQcSmIQvafE8c1W73PFWoOyvTWkrTCqx74gn5fgOFjPQN0xRuaHapG18_U7w_B0uBblwL4N-DoS9wi89zo17PjqA9oX-aA&t=AQKuG5_cSmdZV6HBdGo"
+          "spend": 26482.01,
+          "roas": 2.5146,
+          "conv_value": 66590.6,
+          "purchases": 70,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJB0kGsHGq9RdMkKoZUDL1EGO6t-oFKKRSbOQQMDniy8Ed8GyHvUPRmAGjupo-QgbQ5XQjslbAMa5SCeY18YNRnbte7gS6rsrU6f8_2-_we_J-ue04HBBCTnuRJn0dqIgLtsLTjmWUorF4MIQ0W3_PIrgzscn4Wb-HcBjjJX4Ca6O--AGnZUg50HRSoBLIlOADToz2Hge29Cl7VXgMF5OSyUjseABf-2JYlL516b3ZcGJPkJw8_bC0ydxOvgGHVxENNMmch28Xos1vrZKXGPmTIrGqhjxhxHXcdMcq1QZ0kbQcr_w0vwbkDe-ZV900emhLLL9IbthuOS5V65PADLWBkwOQ9oBcEJPs56ym-3wgeYDR-h3eLTjXlcSfyKmmJJod3POoC2ycl-gcFapRgR-MAcEfum5RR1Om84TBIxMBxxuDmCJD3wRknHUZTciIJtrc&t=AQIgyNSW5vv9KAsDhNQ"
         },
         {
           "ad_name": "October2026-Brand-Boys-Arjan-Sahil-Puffer-Jackets-MB38-Video-PLV-ArtRadar-15.10.2026",
           "ad_id": "120250208167300298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 16107.49,
-          "roas": 2.655,
-          "conv_value": 42765.85,
-          "purchases": 12,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL8CWFzjz1orFm0VKAQ6bY5Fq3NFid74FlZRbi-bLmMWJoih-I8pVqx2G-sTxJs4jt4QYYLgb8Gch9CRVrRX5dUm9AO7GhFhSmRbsZDy93o-MHLxqPJuKEQhMnqjB3RGmiWxpiPamLHoiAbw4h5BSZScZRXOmMd-Eixfyp9zTDlv5rqA05zfqfqf4CndgkBKmN9ycHF4JjYwoZ7-TyRupuXAzlSpaSpQmZ3DpznWCcyQZ2o93VY_pSgRYZG0x671KVsyv3qwnJBnQ64xUcAjhHJLAmMd59sLDDW17YrfrPpCwP39qsXFmyIehh-uPJgiyCYzLB40Xto67ff_lhHfFy_HXyfUyftkc1FnqRae6gXOSiDF2-fQFKF4AR1Jtf4vE7yGju_lyT0cT1V1GxQXHRkDTAuRs4I5z_GpBGX7RU3-KEyJCpToHTTj7WgLbfQ9xg&t=AQJvXgnN-xGutBBjUzw"
+          "spend": 18733.97,
+          "roas": 2.8628,
+          "conv_value": 53631.23,
+          "purchases": 15,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK7jAGvBcirkKspCVM5UtBkL3pY3K9kNj-dEhXbccG8J6TnV3DEDCw_Ok1PCRVfBJxQBy8lfzFu746WwUq3DCtPs_hzfi7fmhU09oPqi_sKnUM_tJL5NHlemTIOFkNh63O937pu2oJATe60FEXWi5tshZHK5_9Ov52Mh1jHLks9bmXoist87BLpncpLCfptyGJ13Pes-bAvVkBdTn13QbIRbFX49_egB8IHfRYr3tGdbdq4dTi1gMUtd3N5DK2-31lvUTSrDumHetbUbrfzX2jh2j5ykb0LfmraQntKF62RzUKc3xHrjnnw6QuIKxs2OuF12moFIPvklHOOH8xjUeiA9XwWzohqGsjo3MxDpL7QuR-S19B9SOAMVYSR368mW8ee-FJ3fbdO60NhblTPYBt4Um0XNj4c5cwYtRixKaHdF9O4R6c8Qvd2hBGVvIUiJBA&t=AQJMfghDgeCzoOMxXNM"
+        },
+        {
+          "ad_name": "November2026-Prithviraj-Kapani-Canvas-Jackets-MB43-Video-UGC-PA-Catalyst-17.11.2026",
+          "ad_id": "120250522579110298",
+          "adset_name": "Pros-Outerwear-Canvas-Jackets-TSQ-Broad-Videos-14.11.2026",
+          "spend": 17173.98,
+          "roas": 3.0461,
+          "conv_value": 52313.04,
+          "purchases": 38,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKw4UMreC16ei2tbwy6eSoIjefjtJ_I3YnCSjjQ7cQdKy0MhHUDSoOGF2kYRCmg2k4d9KHJeTCKL1S9TS23VHOamOXzUhtAbZHkjgA7YMEqAeRf3Nzt1OvAHzPP2Fv9rcZZVn6jtbzLVteYPtOiPElKWZw_hE8fq3e9guSXABAfATo3krEMQINBrse-WzUuDVWrQhA85t6PTEA4kCi3ZVpDVus4n-nbksrW8vDrAs3AK4oMv5SGKJNx9GoHOID0qyENXPzxG4_FWOpDd1J921LdFh-2uQRMDkSncDuYkhPRL2jGTJKs5gsdooybQlz-H6Xp7azzxP05eo8wDfiSVjmISA6GqRvFeUvP7u_PDINf6xF50E5bMfHZAaxOGuWnrWJkwbsljbyHg1EDQBKkHFNnyM_a11GX6IOPJW4ExjvjPHJjZzppdFs_NUEeS7YTne4&t=AQL4GqMMnnE75jL8MWA"
         },
         {
           "ad_name": "November2026-Giriraj-Puffer-Jackets-MB50-Video-UGC-PA-V1-Closer-24.11.2026",
           "ad_id": "120250634257320298",
           "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
-          "spend": 16051.97,
-          "roas": 3.2046,
-          "conv_value": 51440.7,
-          "purchases": 55,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLi80_7Wmec2-LFqzFO3CcoR63s32PdvbCK3VGvNZ77zrT5KmKgFszCJyPBpF2-S7Cd7x-d3dwQ9bi9tyMl3yX7C7bPfxctjJIVl8KlNY3f7uB9smvvVFHdKSEbMhuMFiGLrmX1pdHQxmdzbavpkipxxPf6dxyYA5fiZuF1_UrUn7rxQCqDsrlCiXldZbolTblPtTRJNTTxIb_vYH2L89j5bMrf_OSRkapS7S5FCXh1EO4B2rvQfHCSuy1UH2SyrgCdI2l_-XdxuecZsmzlMgcaPnGAK9yME9Xg2Y-6wi0z_b1HXJ3O3R6o8UU69BLeH_NTT11dmb82NHM8p1N7TrRj1MITTQNpoBRayPegSYyCK_JIUwjnI2VhDwiks7-S8_GvQQFTNCgKGD-bnjIWd6RcjCjWyjkbFvBlkciD9kfpfe26CFLWIKZAPtSh7hA8Z4Q&t=AQJT0wjVYyt1My5UowM"
+          "spend": 14667.83,
+          "roas": 3.5397,
+          "conv_value": 51920.01,
+          "purchases": 52,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIT947dDZvfQAF3mCCUjS9UE3tB5Vnh1S5pCoYkMONBHBopQyGEp-GD6y_6C_yZk7BAFSZCLjB9L4841wo3E3HkkswnByJxF55lE9wpD4cLqOvHhVeQhT8c9HON1EuIDaDr000Tv5xYnJgKizPSM7CrMZp7muvcin6qMYD3o_u8zo-42MkhLWQC0_Hw1vRmuffAdxfFS_05zOvDEnU4Wh815nP0wsHaASv4ZRPpJ1-Dg_oW3Vz6z5qQOyV_0bDMpt8sksMLx7qaU80FlwgrJvwiQiGznBjobT2foChVJ5392JZ9pRt2o6HxrULfPmvNW4bpEUFh-Ehuarmne6GrbiWHM0BL1PNV6e5Ruq033HC_-qk1ScinmP-vCVN_G3yueRRD9bd2buY4fRtccQlxoHKHjtbOgnD3XDX7tU90k1p6mB6K4_AU6HfKDsiELm1c4xw&t=AQKKW8TYAGl8WSgp1Ds"
         },
         {
           "ad_name": "November2026-Aakansh-Jain-Puffer-Jackets-MB52-Video-UGC-PA-Closer-24.11.2026",
           "ad_id": "120250635654860298",
           "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
-          "spend": 14771.95,
-          "roas": 3.8237,
-          "conv_value": 56483.8,
-          "purchases": 65,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLRpZdVH-EyAkKkUogO9-gdpkjcmuSNm8aFbktR-XOt_13YGa6VLO0-uOlxzNBERgVdjst-3_FfatDszBZ4gmfG45KRLb4AOIndycyisQAGyaazUkKbcHmF6H5sVn5k3kw3twzRbGkTONU5TT2RG50HrLaKlV3XQCMBopUHW-uwFGIPAMjoGvrQ7xtDGDfnbWby75H-msJvAJJR6qFUGSmcCE3IdSfPI4ADD6x9rkjq04Z-CshAcaub_IuW-vm8pong8IskHIrsZXzFLJqCvmOtlMLpnAqyC06a8hWc03OZcLHLtFf3NFimjYmN0GzFOc6_WvL4Tn0AEXT7imOvZYn3eF_u4iqUBuL6-8CdEdWMA0D7eSlYZi4LlaAGrUoud_j93sGBmMil4Gj8YzgKP4IskA-BQhOxORNUqGU7ZMeDa7_18oIHDhBw4mja1_GBUSo&t=AQI2fwcaIl1q_gRcLp8"
+          "spend": 14550.1,
+          "roas": 3.5673,
+          "conv_value": 51904.4,
+          "purchases": 63,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKZncUB6U_adlqGKQdKhuw4q9bla50BP3hV9KnzEizjwUB5DQ7z_RZaZ6mbgvM_jrWwh1ZdexaLSYK9A_DMc7_Q4Y3rYRfKc-nqB4A5_-4-TyNOdCFw-YvYYLef0h1o6qM1mZgcEb4o_0DecmHDvMSYUXwqSsaFp52ZEmU6idXCk6X07nuKliLBLW_Eh8PaNlaEhboHSk-xPVOJMFKaNtkwmF2rAMzxKIcZnwm6dLcF8urn2JxneWffLm73tGYQ697itIzczSYS56_cE6VStpEZnZ8-SZCxtPq9fm7sQxJBovd8J8BB23ydIo51HdiMdypQmTIjVJcfc0U5QBx-OvgGf5u6gQcriQwG2osTrHsMlzJi9Uyhzzs0_KB7KYyIF9HRd7Z0Hw9EYgFZ5jg5SaM5eMRTxeDFUIYYC4SaaEEUKJe2lpwojhYeoiSJSqHhMRY&t=AQIXx0IMvuN1uKbfMNQ"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
-        "ads": 16,
-        "spend": 46232.73,
-        "share": 6.9,
+        "ads": 21,
+        "spend": 81590.91,
+        "share": 11.5,
         "best": {
           "ad_name": "December2026-Dhruv-MOV-Hybrid-Puffer-Jackets-MB53-Video-UGC-Dark-Post-Direct-02.12.2026",
           "ad_id": "120250778216910298",
           "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
-          "spend": 1570.27,
-          "roas": 10.5905,
-          "conv_value": 16630.0,
-          "purchases": 5,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI0-tW8LsFnH5lRrc03sfWOYoSDQC67ioM4K-ETybqAj45XBSmk-H4AOXGwp6J23DLlTAgBJq7JnmH2P-8yViSRpdiEiqvOBCFh1wsjaaJdHa_RrBNDlw7nOzpoplsg5LsOYC2w_-Rl6c3j684s0xD_tgqBbC0GY8fBth5Z-OB60hDeYq8LLLvM2JGC5_lHCzgcdY0rR5K5NUcSMFmpJ4OLVhcAHMj8q-7AJmjUkCrtp1hxzmX2aUrKOCkLRTtwqA5x6u_8qtHy6NzUlWqxV1I0m4uRihTjtZE6JlWwYbsalxjdoBtTuz_BGDkn23GbTJdw0g0JoGH7G_f5i-naXMqpY9SqbMhml9RQr7TkvlGsicUJ5Qf5bJqtQ6EjSezzH--rkpUsKoNm6MSPWMq7GTYJ57p-bDcGfDfQ9mtRqtdLT4wHqO-tg69QVUHpOT97W7I&t=AQI1njWWV9svObBJMTQ"
+          "spend": 4370.37,
+          "roas": 5.4014,
+          "conv_value": 23606.0,
+          "purchases": 8,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJs2V9fyYpfHSa6boDaxAWkSpfPG31vyW9_SPW7Hl9ZXuSsrME9lGkZcPjqpPVxvgmnM1HCGBs5Rr2ZtLPirkG6t4j3IolbkvsoLSqnP6GV0gf6PJGv2fTTLhToauTbYfp_fLvsIkJ9GT7WmicwIbdbXAiQrLMYKhu831VhYgzOmvcvvhlfA62CU2PONqqeLfTPQn3fI8g1lmkeBSWBDPLnkpjxHAXDKqXCVCgOqGkO0dbFweKBpGbbPo21SjQvzfQtOWQObFnvjmDoMJOv5TUmOr17vsapudYUoZxpHOZviFT4_iwvtPc15phD4QHMM2_7VlGyMfbFmobwFDOoAobmfqf0W_7cTptshzPEYkDTIZMHs4HuzBCPImrv0ipYYgrD1YsPaomoL01qBHGRJjZ0AdP71gMVDSpZgmGKe_Z7glVRfrPTb-X55M4K-Uz_2AU&t=AQK7qsOBYxEtYdV5g6g"
         },
         "best_all": {
-          "roas": 7.8154,
+          "roas": 6.9832,
           "label": "NOV",
           "is_view": false,
           "ad_name": "November2026-Akshay-Nagori-Polar-Fleece-Jacket-MB13-Video-UGC-Dark-Post-Direct-18.11.2026"
@@ -998,109 +1044,109 @@
       },
       "hidden_ads": [
         {
-          "ad_name": "November2026-Prabhleen-Puffer-Jackets-MB53-Video-UGC-PA-Creative-Cult-14.11.2026",
+          "ad_name": "November2026-Art-Radar-Repurposed-Canvas-Jackets-Video-PLV-ArtRadar-14.11.2026",
+          "adset_name": "Pros-Outerwear-Canvas-Jackets-TSQ-Broad-Videos-14.11.2026",
+          "spend": 4811.7,
+          "roas": 0.7219,
+          "purchases": 2
+        },
+        {
+          "ad_name": "December2026-Dhruv-MOV-Hybrid-Puffer-Jackets-MB52-Video-UGC-Dark-Post-Direct-02.12.2026",
           "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
-          "spend": 3962.3,
-          "roas": 5.027,
-          "purchases": 20
+          "spend": 4781.81,
+          "roas": 4.4598,
+          "purchases": 6
+        },
+        {
+          "ad_name": "December2026-Harshita-Bajaj-Puffer-Jackets-MB50-Video-UGC-PA-V1-Direct-03.12.2026",
+          "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
+          "spend": 4651.16,
+          "roas": 2.2384,
+          "purchases": 4
+        },
+        {
+          "ad_name": "November2026-Maaz-Suleman-Canvas-Jackets-MB43-Video-UGC-PA-Direct-14.11.2026",
+          "adset_name": "Pros-Outerwear-Canvas-Jackets-TSQ-Broad-Videos-14.11.2026",
+          "spend": 4576.99,
+          "roas": 3.0762,
+          "purchases": 7
+        },
+        {
+          "ad_name": "December2026-Dhruv-MOV-Hybrid-Puffer-Jackets-MB53-Video-UGC-Dark-Post-Direct-02.12.2026",
+          "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
+          "spend": 4370.37,
+          "roas": 5.4014,
+          "purchases": 8
         },
         {
           "ad_name": "December2026-Dhruv-MOV-Hybrid-Cold-Days-Puffer-Jackets-MB53-Video-UGC-Dark-Post-V1-Direct-02.12.2026",
           "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
-          "spend": 3822.25,
-          "roas": 1.6752,
-          "purchases": 3
+          "spend": 4188.89,
+          "roas": 1.9289,
+          "purchases": 4
         },
         {
-          "ad_name": "November2026-Not-All-Jackets-Are-Canvas-Jackets-MB43-Video-PLV-Internal-24.11.2026",
-          "adset_name": "Pros-Outerwear-Canvas-Jackets-TSQ-Broad-Videos-14.11.2026",
-          "spend": 3531.9,
-          "roas": 2.051,
-          "purchases": 3
+          "ad_name": "November2026-Prabhleen-Puffer-Jackets-MB53-Video-UGC-PA-Creative-Cult-14.11.2026",
+          "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
+          "spend": 3671.2,
+          "roas": 4.2169,
+          "purchases": 14
         },
         {
           "ad_name": "November2026-Ice-Breaking-Puffer-Jackets-MB53-Video-AI-PLV-Internal-16.11.2026",
           "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
-          "spend": 3388.13,
-          "roas": 4.6117,
-          "purchases": 9
+          "spend": 3205.72,
+          "roas": 3.7271,
+          "purchases": 8
         },
         {
-          "ad_name": "December2026-Harshita-Bajaj-Puffer-Jackets-MB50-Video-UGC-PA-V2-Direct-03.12.2026",
-          "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
-          "spend": 2958.96,
-          "roas": 0.0,
-          "purchases": 1
+          "ad_name": "November2026-Not-All-Jackets-Are-Canvas-Jackets-MB43-Video-PLV-Internal-24.11.2026",
+          "adset_name": "Pros-Outerwear-Canvas-Jackets-TSQ-Broad-Videos-14.11.2026",
+          "spend": 2924.78,
+          "roas": 2.4767,
+          "purchases": 4
         },
         {
-          "ad_name": "November2026-Yavishta-Upadhyay-Denim-Jackets-MB44-Video-UGC-PA-V1-Direct-17.11.2026",
-          "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Videos-15.11.2026",
-          "spend": 2514.73,
-          "roas": 1.7012,
-          "purchases": 5
+          "ad_name": "December2026-Atharva-Shirkhe-Short-Canvas-Jackets-MB33-Video-UGC-Dark-Post-Direct-02.12.2026",
+          "adset_name": "Pros-Outerwear-Canvas-Jackets-TSQ-Broad-Videos-14.11.2026",
+          "spend": 2830.78,
+          "roas": 3.1942,
+          "purchases": 8
         },
         {
           "ad_name": "November2026-Krizy-Kid-Denim-Jackets-MB32-Video-UGC-Dark-Post-Closer-15.11.2026",
           "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Videos-15.11.2026",
-          "spend": 2402.79,
-          "roas": 1.2302,
-          "purchases": 3
+          "spend": 2529.76,
+          "roas": 0.9005,
+          "purchases": 2
         },
         {
           "ad_name": "November2026-Manish-Puffer-Jackets-MB50-Video-UGC-PA-V1-Closer-23.11.2026",
           "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
-          "spend": 2393.95,
-          "roas": 0.9674,
+          "spend": 2374.2,
+          "roas": 0.9755,
           "purchases": 5
         },
         {
           "ad_name": "November2026-Tarun-Khurana-Puffer-Jackets-MB52-Video-UGC-PA-V1-Closer-18.11.2026",
           "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
-          "spend": 2293.58,
-          "roas": 1.3852,
+          "spend": 2096.2,
+          "roas": 1.5156,
           "purchases": 1
         },
         {
-          "ad_name": "December2026-Atharva-Shirkhe-Short-Canvas-Jackets-MB33-Video-UGC-Dark-Post-Direct-02.12.2026",
+          "ad_name": "December2026-Ayush-Jagnta-Canvas-Jackets-MB43-Video-UGC-PA-Direct-03.12.2026",
           "adset_name": "Pros-Outerwear-Canvas-Jackets-TSQ-Broad-Videos-14.11.2026",
-          "spend": 2110.57,
-          "roas": 3.8345,
-          "purchases": 6
-        },
-        {
-          "ad_name": "November2026-Vishal-Puffer-Jackets-MB52-Video-UGC-PA-V2-Closer-16.11.2026",
-          "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
-          "spend": 1670.84,
-          "roas": 5.1471,
-          "purchases": 10
-        },
-        {
-          "ad_name": "November2026-Vansh-Hemnani-Canvas-Jackets-MB43-Video-UGC-PA-Direct-15.11.2026",
-          "adset_name": "Pros-Outerwear-Canvas-Jackets-TSQ-Broad-Videos-14.11.2026",
-          "spend": 1644.13,
-          "roas": 3.6913,
-          "purchases": 3
-        },
-        {
-          "ad_name": "December2026-Dhruv-MOV-Hybrid-Puffer-Jackets-MB53-Video-UGC-Dark-Post-Direct-02.12.2026",
-          "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
-          "spend": 1570.27,
-          "roas": 10.5905,
-          "purchases": 5
+          "spend": 1911.78,
+          "roas": 1.5635,
+          "purchases": 1
         },
         {
           "ad_name": "December2026-Ozill-Canvas-Jackets-MB43-Video-UGC-PA-Influwize-01.12.2026",
           "adset_name": "Pros-Outerwear-Canvas-Jackets-TSQ-Broad-Videos-14.11.2026",
-          "spend": 1452.58,
-          "roas": 0.7628,
-          "purchases": 2
-        },
-        {
-          "ad_name": "December2026-Harshita-Bajaj-Puffer-Jackets-MB50-Video-UGC-PA-V1-Direct-03.12.2026",
-          "adset_name": "Pros-Outerwear-Puffer-Jacket-TSQ-Broad-Videos-15.10.2026",
-          "spend": 1412.25,
-          "roas": 3.2565,
-          "purchases": 1
+          "spend": 1761.49,
+          "roas": 4.6018,
+          "purchases": 4
         }
       ]
     },
@@ -1110,115 +1156,126 @@
       "group_emoji": "\u2744\ufe0f",
       "order": 2002,
       "total_ads": 9,
-      "total_purchases": 1565,
+      "total_purchases": 1620,
       "group_summary": true,
-      "total_spend": 499647.36999999994,
-      "blended_roas": 3.2737538476385857,
-      "best_roas": 3.8251,
+      "total_spend": 533906.3300000001,
+      "blended_roas": 3.156078464175541,
+      "best_roas": 3.3843,
       "top_ads": [
         {
           "ad_name": "November2026-HeatTech-AI-VO-Thermal-R68-Video-AI-PLV-Goldmine-09.11.2026",
           "ad_id": "120250389506360298",
           "adset_name": "Pros-Thermal-TSQ-Broad-Videos-16.10.2026",
-          "spend": 130778.9,
-          "roas": 3.8251,
-          "conv_value": 500241.19,
-          "purchases": 507,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK-ajmnoeBWULA0W97jJLajR0tBLRDotFS0UiGCH1i7rIsZrzarzklKUEoC_UefISgoyn2xFpd6u5uYOv0EBHGKxOFBNplSSDDt9HWOurcSCyn9Q9zo9N85o8BBiu_Uz6PjzZkoVJKp01kwmhncZ6t4z14rhnU41iAcrzX20RcZKuuoS2Qr_HnD8Mwz__FQLlmvGNeWL2QbnaloJOhcnjrjgXQ6xH62ywmM0pzlZ1LCfsop2WwmBexKdWJcJ7wHjWSxjy10t2JprwA5jboL3ikklZ2P6okCE9S1ORnFF8ekszr1bf-MQUczbohxNizz-sr-CiZeFOuEhh3X_atvaut-ZNISaolUGG8xlqoPYktUQFRn8oX8qLwsYkKqTMsrM_8GUcuTT7OeY2c5pCC4TKfiSVC0YFPcuFDXsSvE7FOesVujIzWzZUA01BNYhBZdKgg&t=AQKHe2hsM9lMUdi2AnU"
-        },
-        {
-          "ad_name": "November2026-HeatTech-AI-VO-3-Thermal-R68-Video-AI-PLV-Goldmine-09.11.2026",
-          "ad_id": "120250389630760298",
-          "adset_name": "Pros-Thermal-TSQ-Broad-Videos-16.10.2026",
-          "spend": 128128.05,
-          "roas": 3.4232,
-          "conv_value": 438609.09,
-          "purchases": 454,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJaf3E3AWjzoRxYRJ7X0aGL_3pnqWAvxYGNmy6zeYncinT9KFCJs3n5kndsuN261f0gezTVVAlR-a0LWV3hDUZMFmRrZBHOs5eCDVh2wno_AryMk3o23EDjR9Rk7DmOnr0Exf5T5CxYNSwmCRZjBPGk-6B4oCzJIa2_KEnWUV6Vk9GC-A8QI_Q6R8_M2qMC-wKnfU1KmJV1A6gWra_o_dJu8xQmDzZ9ruWI4nozmfi7IbGBnW_WFl2O9Mr55QcW7ZG5kq2O5lptIJMqxPNPrNYSyinvpXnbkxzbXLTYj3qgK-wNXJ0wlungNqGc0pp_VpjR2roRQk8udwgM9qH4YXNNeXtMMBAUJtYSdotB2v2gGA-99rR4Z7LpoF53wimNJlPT76KSVrKgbhNaeufDALzPNVN6y8j3uBiO0WQgPM_t9xWZE3jkxpPb8WN3d8pR16E&t=AQLbiNq39GcY8en_ofg"
+          "spend": 142529.45,
+          "roas": 3.3704,
+          "conv_value": 480383.11,
+          "purchases": 498,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKAGSx0x_BqIrBjg1zziyRVG1sMCZ2ppuUqeJW0Q72TwXTwYCXUx8DQPOni-9myGM2vx0hWan97Ybukc6CDP0zZhY0q0Wa-xfYtYmZxtt7sKuYwkBgqCbykddXeN9kn8yWO2KBC2XjM0DdPWoOI0mnnmszlSQm7J2zbzvNLcV9fqbYa2H4jIIZiIZrskdbUWRjEuWz_pPQbVcdDGNJ_WCXQ-8g_DWYRAbQNLK7JrNx6KrCdH2cdX0sYwKqJXZeyOBCB_H8EXQXj1HPg45QY_BdvcWwWKNITh6fxL2a8-hHJU19DW5N7rkzt7xOZsEhxUCPsPWRHIB45KkHgFke0ap-Z7mCcVsmPcsvSyYlCW05O0YvCNsaytbRB0E9_aOFaqZIqo2Ngo15azKsHs3QGHC0nfEQgXpfQdMUzR0fUswMUm-1IbZGpXdypDEIxvVxAYZQ&t=AQK8aodXiUqtc2pUHWw"
         },
         {
           "ad_name": "November2026-HeatTech-AI-VO-4-Thermal-R68-Video-AI-PLV-Goldmine-09.11.2026",
           "ad_id": "120250389658490298",
           "adset_name": "Pros-Thermal-TSQ-Broad-Videos-16.10.2026",
-          "spend": 123983.43,
-          "roas": 3.3564,
-          "conv_value": 416132.28,
-          "purchases": 421,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJaltTQ8_3rmWhpMEp945uq36TCX7adZTKqEvNYqaLlDSZxsChGmkhueBTogp_0FSr452xHphoaBf6J66gU2vKDwrbjTVLoQlj3fjqSTPvvOHWMWxI6Zk8gYnuXm0BHplVqwegrVSyiCM60iD69W_3UpqvCZ185p7KZV-pQ1PmwkrambKDKTzB-P_6bnhPYMTuDWHAam8jIh7xUZgNd2I5lnwC-lI4a0MksLRhX4QRenqgp3YKFW5OC__jTKLS6ZK5wunPKaokUZGz9UR-tytP-QIHXXe5AlCU4Xa1jZEAUlNr4e8jInOtPg1yMSz3A-bXWtJNXXupfEXvhXCZ6dmBftyaJP2NHWghv2p4huK7jBEM9ru4hIxui6NL0o7w35C-HtPFUOguteODhjsf4dyNhUJwl5--AQA4d5_znNyLx_yay3qFeP7_q_KnRwqalRNo&t=AQKPf96tqkiF6EoKzjg"
+          "spend": 138422.25,
+          "roas": 3.3833,
+          "conv_value": 468328.01,
+          "purchases": 472,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJYwG20H4o-IvfZorgjefa6Bbpo-uYH_gTdM6801uUZXfnFAfmqlfRXMCop1YL6toDZ_qr4fHXfM9q5i-iRg6diydbSXjDHZvnJevR_78xlEkDWcSskNXcXhQDGnlbzduBD9UEvXiyMiyfNZFxN43MzDVD4ALQ0kqm-pYqaTr9khG0hCdGvs7cgk2aL3qj3_rFF9K-WBiJ2VYsCv8_YJ6mN1L8jjOl7pSHXv8aMw4QXTd_6hslcyXvCq0cBpcuKubEQUL3p-DKD6W4t-amXexiuaUQQ6u-wTAw70JOoyirB-WVH2o_PvjBapKA_GgP3p_OWEZ-6Uj41kO29rHYJr4gtowE1HZ09tuUX45w2R1kLoy60C9ihUBArFAZQjibCwSoyuBAApqLHUlE-2FrYzdUqIayJOlEhE9idZu3LEvAuCsuidogAa_L57g4bS89YzH4&t=AQIrQt-YIV-eJyNXnnQ"
+        },
+        {
+          "ad_name": "November2026-HeatTech-AI-VO-3-Thermal-R68-Video-AI-PLV-Goldmine-09.11.2026",
+          "ad_id": "120250389630760298",
+          "adset_name": "Pros-Thermal-TSQ-Broad-Videos-16.10.2026",
+          "spend": 125693.48,
+          "roas": 3.321,
+          "conv_value": 417430.81,
+          "purchases": 437,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIpzKn6GOSPdaRtRvdgatEpYwzG9Ad5Y9IzOWxWbtqlWRENiB6DAkSfV7bOVLBk828PIYJUDIJAVqusVBf2tcS6pGbUuNX_A2dhiKvY1G5yIPQ5vhECY_FHuuIfvdDaQcbTqQbnUE2fF-bDZwCK_5qXmS2ULuurTEDUD6U32-ND262hHwMS6_3_dhReoYDUXWA8SLmFYQ8GSzT11mIDSCZF7hwYEMHoC_ghbqzlv6_KYSkMibpBQgMqvrqQmB14uLViTa68UyRsNjDKoR52cHg460KwWQU_3AnP2OSwz8Ye0n9J6Dc33lWs_JR7d5rlD4zX6PydQ8qtQlFi8qmQJAaLs-T2eAuTTg-DY1rBmEIfw1R2_ocYP30FrF6Yi2RGiFKcoVjAr5U9uGgkuDAP3wI9Imk1ZcSEFZ-pPEdJJTanmSUuF8BB6hY02-j3zeabKS4&t=AQJATKZcQx-CeRPGkjo"
         },
         {
           "ad_name": "October2026-Survive-10-Degrees-Like-A-Pro-Thermal-Video-PLV-Internal-21.10.2026",
           "ad_id": "120250208198610298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 75315.5,
-          "roas": 1.7915,
-          "conv_value": 134928.4,
-          "purchases": 58,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJjRg74RY-5yin3gOyNuTwk1J-9-HgZg8qxBer0NmYF03JrVQ6Be7_aRqx6DGkGZ88-XTi2DUPCevRq5-GQJWiSIhCFQ1gE407LRtdc5BTnd2vTJPbB1akgFnW0rS2RQQeTDhqhayLG97kw0rIwE6phDMJUh-f-LsuE1cxUjmfGp7huaejgJIBypBqI4Rptok0WmPvkrirgzCOehAxkN6aewyxz8dj_-yvUgTvKZ_42Xuk5yBpugASNCBdio_iQCMOrtU_1cW-E6l-jkwsQfEH-3LqdX5uuIHuwyBcdMBr1EsP-YPxKmQ-wYQILlaO5lx_Ygz2aLAnkOpVoLqecAF_L7NL8TPv10yL_RBTx9AmtRwcqrvUC627H1SUnxm5NF5gJ18gbN1d_BUEdfTw4uw719Km4UuAQuTiaRBtq1_rjDcWObEf2QeboSnxSYEOEGqM&t=AQLnpMmD0r_xbXtxvec"
+          "spend": 75655.41,
+          "roas": 1.8623,
+          "conv_value": 140893.68,
+          "purchases": 59,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLs3nOeYB3wxpOa0YfKHFvUaAFLurnk5VBeGOrrqpCivhOW44d3MS9gqTZ_ETd_kYjUmTjfvyAKXIxaNbSx3VrtO27EeG9VBX6pvJ-wSFKqeVum2Ut2PxzBHUg2fm0y-k_AXEkn_1HVoi7_ugvOe-f7rps-CdVwchZxcV1TDWjtciG9HmA_kxUI0Y1RBqJ0mjN6gr5BkCOT0EQWIpM3NwRRXZrd6rhlPZ_hUNZwLLTonIQ3gVL7BNABMbIa-p3tnBzLhNsDjeiJ38q-oI3RohC1kn2U_uacxzr5IF9CZlaFc8iYcm-oCEbmmi8g55b03gH484EnsANbbIIKJV16KGWJheb6aoZVcVoyi5zI_Wz8htPiIlqk7tL4403fEYyp16tVIt_bqGAPmPt6MbOQ3sPFj2oiqZGNhvZsmxiCuc5oKugcDoZj1axVRioi0wcIRk4&t=AQKjHDaSyGCOxH072Yo"
         },
         {
           "ad_name": "November2026-Shubhajeet-Thermal-R68-Video-UGC-Dark-Post-V2-CoreSmart-28.11.2026",
           "ad_id": "120250705946580298",
           "adset_name": "Pros-Thermal-TSQ-Broad-Videos-16.10.2026",
-          "spend": 34427.37,
-          "roas": 3.4378,
-          "conv_value": 118353.69,
-          "purchases": 106,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIPbGJhFX0vO8Pg3FiFtqX1rjPhhxoRaVqL9txXYN4NEggNAQir5Dilh5oce6wibKGqfEGitSsIP2SNi3hjw6RMnKH6kbwJRe3NT5dgMhKWJMhJgSmo3qXelslt2OY_InaUOdxdAe1f1Um61UD_rPetGs595sRRmNaSLV9qevLPURWvP0Y3Ta52fNbj2Ez5VsmtCBPhQAVy4oaeoFnEsKosbMzDEawdcJJcCMQE3X5uVeSWi6_QwcnWT8Gs2351hJ7jBCkjlmHCoUk07csRh6QNjGBxufwyWeRWLqbuAz6prfkDl8ZclftMm_AD7hoh7LP6zJYAV01KbcAy_GgwuV2rv3BTtH3pfE5BkA2ymce5gBE8Ow5Ri8-prVwkUNjSSXzYZjOUp8Z0sNQ9ID4InK1EpWG3yfvqErcCIUnlsySTODYTy1tuZFSiRedI_Tprob0&t=AQKzgMzklRsAi94b3M4"
+          "spend": 42125.11,
+          "roas": 3.3843,
+          "conv_value": 142563.46,
+          "purchases": 134,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKvm4iuDZlyJXxlouVQ3VEIEr2a2AxRJ_xTCUuBCJ5GdHSd4rQWBRwqy81yQnrV9ir7kroQKU5Amsr404R5fUSwrr_BK9PyamRNEVQUQKdMf6qo_fZ2fmqT-PWyu3ouK8eQRpWym-H6l8A2thDQ2eev8AUUZnpVXPa7vk5zU-5J_GoG4qVSnr8OVUw9BU6z6Vj1rIaLBmF867xRLfYZeIqcId5VUqyGMW3pHspMKP6ETM2JUfRTI381RGV8jSCgPyyUxZ-6_W14pfOEQ56LZPIhREYyTUgs7PPVUhys84duTEXXkQFqFE4jrBAjGvHwCjkxqyDSJv75REyU63uiQFdh5HOapiwpx6UKCTxdw5VXWoz0Ag5qiiOiEVnm_cehsm01N0JLyyQaB4EEuv3Mj4ofqQl3mX_XVCJ7s7DCPs5CQ5hhEXjDs44cGVCLObNHpkU&t=AQL3kBg6UqN-f_v6qZE"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 1,
-        "spend": 656.74,
-        "share": 0.1,
-        "best": null,
+        "spend": 3256.93,
+        "share": 0.6,
+        "best": {
+          "ad_name": "December2026-Nirmit-Thermal-R68-Video-UGC-Dark-Post-V1-Auropiixel-03.12.2026",
+          "ad_id": "120250800297950298",
+          "adset_name": "Pros-Thermal-TSQ-Broad-Videos-16.10.2026",
+          "spend": 3256.93,
+          "roas": 0.7627,
+          "conv_value": 2484.0,
+          "purchases": 4,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLmHuE6201LWzHgId7LWUB48Pg0pLXNfAhIbb2TpRg4KL0z9dYjUPAkt6tcui1AGt7nl3fMpPV2VSebbJna1eD1ndcCjRulSEM7iMDlCvo-0PKXdl7VySioxDDN2dt5wc3e1HHp0CB_cmNC4QYE-LpX3_JGgT0ugLstvcWTGdct78yWjAsiMGhsvOUZtEivLPhl_EomjGe4jExDNx_fa_nN6qFDHLoH59dcdqi1usbIP1tmSCTTncG3tGjSrj2y5Yrt6F9rQB0Wn3l_pcxYV4m-igpNhnDqKDHlrgVp3NkhSWhL_E5ISEJyxrBf0R8zW9P3C1beOm6rCxFFSQwHZxDmIDevWrJF4BaAVv9bu0bOi7Pt6UDGvVqnoY89luoSOeBiryV7fKG9kU6UrUVTx1dexuHKwZ5Ge8rhj4aC_DYNY6TdTWdasP0UynGGVeErdWA&t=AQL9_amvXXJoTIBwaMk"
+        },
         "best_all": {
-          "roas": 3.8251,
+          "roas": 3.3843,
           "label": "NOV",
           "is_view": false,
-          "ad_name": "November2026-HeatTech-AI-VO-Thermal-R68-Video-AI-PLV-Goldmine-09.11.2026"
+          "ad_name": "November2026-Shubhajeet-Thermal-R68-Video-UGC-Dark-Post-V2-CoreSmart-28.11.2026"
         }
       },
       "hidden_ads": [
         {
+          "ad_name": "December2026-Nirmit-Thermal-R68-Video-UGC-Dark-Post-V1-Auropiixel-03.12.2026",
+          "adset_name": "Pros-Thermal-TSQ-Broad-Videos-16.10.2026",
+          "spend": 3256.93,
+          "roas": 0.7627,
+          "purchases": 4
+        },
+        {
           "ad_name": "November2026-Chandrashekhar-Rajput-Thermal-R68-Video-UGC-PA-Direct-02.11.2026",
           "adset_name": "Pros-Thermal-TSQ-Broad-Videos-16.10.2026",
-          "spend": 2971.2,
-          "roas": 4.1034,
-          "purchases": 8
+          "spend": 2993.62,
+          "roas": 7.6877,
+          "purchases": 9
         },
         {
           "ad_name": "November2026-Survive-Minus-Ten-Degrees-Thermal-R68-Video-AI-PLV-Goldmine-18.11.2026",
           "adset_name": "Pros-Thermal-TSQ-Broad-Videos-16.10.2026",
-          "spend": 1752.62,
-          "roas": 2.1483,
-          "purchases": 4
+          "spend": 1695.37,
+          "roas": 1.7319,
+          "purchases": 3
         },
         {
           "ad_name": "November2026-Shubhajeet-Thermal-R68-Video-UGC-PA-V1-CoreSmart-11.11.2026",
           "adset_name": "Pros-Thermal-TSQ-Broad-Videos-16.10.2026",
-          "spend": 1633.56,
-          "roas": 6.5334,
-          "purchases": 6
-        },
-        {
-          "ad_name": "December2026-Nirmit-Thermal-R68-Video-UGC-Dark-Post-V1-Auropiixel-03.12.2026",
-          "adset_name": "Pros-Thermal-TSQ-Broad-Videos-16.10.2026",
-          "spend": 656.74,
-          "roas": 1.2608,
-          "purchases": 1
+          "spend": 1534.71,
+          "roas": 4.5722,
+          "purchases": 4
         }
       ]
     },
@@ -1227,59 +1284,70 @@
       "group": "Winter Overview",
       "group_emoji": "\u2744\ufe0f",
       "order": 2008,
-      "total_ads": 14,
-      "total_purchases": 63,
+      "total_ads": 15,
+      "total_purchases": 59,
       "group_summary": true,
-      "total_spend": 34125.99,
-      "blended_roas": 3.048793016700761,
-      "best_roas": 4.935,
+      "total_spend": 35656.24000000001,
+      "blended_roas": 2.975448897584265,
+      "best_roas": 4.136,
       "top_ads": [
         {
-          "ad_name": "November2026-Meet-The-Henley-Henley-Tee-MB47-Video-PLV-Internal-05.11.2026",
-          "ad_id": "120250321359730298",
-          "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
-          "spend": 7606.0,
-          "roas": 2.044,
-          "conv_value": 15546.98,
-          "purchases": 11,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIrPzzrrIQnpNtA-tlEEDQXiopwpJX_Ow7QMeuXmsfczMjlAcvkhn_GbmZGUvx4OjJt7KO0S03BesX8Ueg5A_hUNGmRowposWfgwfQYvxuMCJ82chKKg5fLIh0pW0BKQfJkOVEZ6T2iB4p-EekTOLL7zmnRblMWu7jC8QE9P_9kbgokKRy3hkp3Ek9jiUXH8g5mbSXDpGC-hib35X4ceHbvavet8dqqymV0YeazYD4I6mMSjmIw0sbJqBLYusFjg546oc04s2wkxIvqZoqs7PTQmqduZuRd3c_o_aFRzbDF0Ajt1AFHbxjl-Sz5q60cAok6XOkdm1GpPTWV64GKXAbhTZ1NCC250vLIeYrRKy69xXGBNQVG4HaBke7WSSbuQb_mqmHdT0n4vHYSZYK32N3MKVJd8OFxABcAq3vliUcduK-MWjxcG08_BFFt7nrBYnk&t=AQIDBZ_OnZC5TR5xAkw"
+          "ad_name": "October2026-Ayush-Arora-Henley-Tee-MB47-Video-UGC-Dark-Post-Direct-29.10.2026",
+          "ad_id": "120250463175140298",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 8147.31,
+          "roas": 2.2596,
+          "conv_value": 18409.67,
+          "purchases": 9,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI4mZ9lWzmWi2OV2awsHdTHED-zAuu69os4Dd1gcq58rNRNCZYpKrWSZt4_q1j0fccssc6vOCqE-zWWpYx9RsjBmf9ARdGXwDo9Yv-bEWFaxD4BuPOIapb_mhKAbn4UnFlGdwQUOCBq6R5jv7cVxzHQ184uM-TQy1kfIwji34CNkdURJH8YNXVcAEO6vLPcTJtDfssYZsBI7Elyp10YcNTVXstbSlAxGCKZ4Ashr9wloXON46GE-TjUzAm4CDwa0DrrGK7cl0e5uUfSbN1chK8Sgi1IyzIYYZttvAEwJwrwo8_zcDRWuGyATyyz0kDcJCzfPZ_ar2a_iPRmnISOMy4tXrbuIFZzB__rsQm0uYl-tOqixqTAwaLGYHLwa-W6wOam9H82Y43Lg91zYG--h4HNUzqnmuNoZUlDQB3GA6ZQDcX5KBRJGsycuFygWcrtYBk&t=AQLjZXXM1FmmsmYoJUs"
         },
         {
           "ad_name": "November2026-Anurag-Sonkar-Henley-Tee-MB47-Video-UGC-PA-Direct-16.11.2026",
           "ad_id": "120250668436790298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 6960.62,
-          "roas": 4.935,
-          "conv_value": 34350.32,
-          "purchases": 19,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKwcQRvUHkN8ATbssRiOziCnjv16FNrkXXUC9EpWtnmHetu4naB8ScsD_sHjWjpWAH28wZ5SY_95hKQWMo6SacoLLZCmF5_bikVRhQ9b4Fq_blesDEwQCIJ50dNtgPiZUlmOtyooiNJHT8l_2n2Pp5W4_kcCuMlZZt3r1-Me0nTbRyuW9fySGyPFO9IXEyI3bPjo0YczN2hIaVLldbQp6HExYeA5Zz23B0JExhSBVhAG3LLohOEaS2xQo2ge32ci-NsNKUMkwtOLrHy9niAgP2ek5vKmxgYLOM_QN74dIWNA95NQQxUl-7WgDUJ9XafFumZ2Vggt6u_aAAagricuXAvYcNZcBlEXL__gibT7rXYM-JBQP--gfveoMO1d1axprvL13A8akmrOacl10Hn5FvNIWH1eRet2S1GhD0dVo1irj0iCil-wavlmc0tpLR2FTA&t=AQLh7df-vLQ0-RU-Ekc"
+          "spend": 7222.89,
+          "roas": 4.136,
+          "conv_value": 29873.8,
+          "purchases": 15,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLlBxKHumY_E2tYL8Pko1ZczpnuKsC-puTMWFnIAJZ_qwopt1dugGJO_7jZgA5yRMH4Vm3WiWZhStsIST2NooU-fOT2S9rcphx1q02-hB2RVQR659Aq-dT2vc4xCt3BLFLm1cpaHL6tOCvhxJQmi9gqWCcUGfaiuMmb14U0GE-GYA2cziKJy3DsH-UhGetTjbGCZuOcmVrFqtBfijy8ZHL3QhHecfquvb7jl2N66uwVuBnyEHur7g_V4hVwSQMeLkU46HHNUkOJpqlJ1f5Je-_4EFJxLzWCUCZNu5ioBOYY9qLh2l2oj5-mysI0ERIFFm4Uu5pdeA_Zn-_Z_kcVCwSY1j8pc5nPg5AATu1sBNTHEHvpcycRJK4kTF8cPyr6mCWnQu0dsG6iY6MVXecUKdo6kHTIkVV3hr-jQTKGsLmySyavytMahs7_jitTelk91hA&t=AQKa6zlYZwSIYlHpOg0"
         },
         {
-          "ad_name": "October2026-Ayush-Arora-Henley-Tee-MB47-Video-UGC-Dark-Post-Direct-29.10.2026",
-          "ad_id": "120250463175140298",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 6872.6,
-          "roas": 2.4582,
-          "conv_value": 16893.9,
-          "purchases": 8,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIig47CwHJRAM4dUgjsm1kKv2tXp6bF68lt90buSNHI_oJ-GbQCh9ojfqy_BvGCwOzR_YEZGaoOSd3MjKz6Mmccjm3k3Zg39qC3ZKa0i_LHCvvmr6ZRGW_ZHxGjBK_ZmwFmn0aCGqnIY54DDMx4_Js3c4ec2vTNthvvFbIrQmBQOK4yd7FfABlpU1Bo0gwgcsX0d1WNIrxrF9t8wrvdr1rbw6QHDMGRdhO2EJVJxAZ1TjX_pKdZpaCHUUv98RG6EsT0GbHclBzY-n-7zaDy8OX56SibGUe2zJSQ3mhOsn6K-gtlTo1OH3zaPYiuDbwK3N0M6eDwanBNhFHezOkj1mS4NNaOOfZPcSDeCj9c6uzKXNYrSgu4ugFksAHOkR-vqCK15oytI58Z3SWYDlbQaWc9UMuMvPO4Z9CVKUYyComsNyhJGFM1BzwvEPT7vFHJEyM&t=AQIjXxETj-rq5fta3Sw"
+          "ad_name": "November2026-Meet-The-Henley-Henley-Tee-MB47-Video-PLV-Internal-05.11.2026",
+          "ad_id": "120250321359730298",
+          "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
+          "spend": 6776.56,
+          "roas": 2.2942,
+          "conv_value": 15546.98,
+          "purchases": 11,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ2QDwv43Kl25OHJzIrg1hQnCklBWBMayU7FT5eul99oxZyLYS7Sj4Fh8BtlJZy6Ob2XKf9fRWrA9angIbLWSaYKxmVgVjH5xKp2ngngCNYQwx-yxf9rLRpmv-A1-qnQHUG6BzCf8zTWKKcT9rPaLUS9TK_UGS_ey45f8vZ-bwJRBx-LOVLjaI1Q0HJqYrWMvJYC_42QXq_OBY2YChR0v3tdptUFztjTnY6gKYdu_z8JTsNT3YaAq0B7wVWuREEDkZm9NHcUXeF6V-JIjdWEQFVVUdzmjRdqoipHu2rdKUANCEt9zKsevISgWyhKIWXKmc5agTtsktDLlOR1kg1HLK84e9Q01i3yvK0xNOZobv6UfcT7NxCmC7GxmW3tTdK5gwhxBJM6flwcfmvsYBRKvz7a-PMLZCDkakEKB8gcHd5d2ZwOyB4UCQqv6E4KqnNWZU&t=AQJ83hTF4UK7x-DgHuw"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
-        "ads": 0,
-        "spend": 0,
-        "share": 0.0,
-        "best": null,
+        "ads": 1,
+        "spend": 1118.12,
+        "share": 3.1,
+        "best": {
+          "ad_name": "December2026-Ishan-Kumar-Henley-Tee-MB47-Video-UGC-PA-Direct-04.12.2026",
+          "ad_id": "120250822070970298",
+          "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
+          "spend": 1118.12,
+          "roas": 7.1576,
+          "conv_value": 8003.0,
+          "purchases": 3,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI2rscFT77x9NFg1LVQUpgXy7naN_H_7OjaXKtei8So8XKkeJ8NiNdzPj5OKW9x6GoTw8glR4ZPylq2yvqkJoL8Y3gIKNWUR91Oa8N5kCXj60vTk-c6hnetf5rKtc4H3ECAhmYj2kPO6eGJGtu64q_zu_V-xx_JlSL3ZuFpc48PIlrKCJvJOOpnJRZMfNGJdV5OEALXc1bgYWYyYkLiRLJYEksj7aGregnTqMooA5yX4KhRinVdfsCVfyCQJKEASIfrDD0vUqpIMCCG3aqGVEpTA07FlS-h2ylCGNLnHYuFnmP7uHZVstrYoxA6r4KPJsbwCFILpjoYhuXHTg1bVgWcpat76xybZb0rPL-lc2hbG6KDqv9oUF8_B1jPh42Dq_sUR68C3a3-TTKLd3NoA9MpdTe8jHCBOBzdVZy6llz_E7WHyTLf-GEM_72VaVZbTmI&t=AQLDPrWtZj4reyOPDn8"
+        },
         "best_all": {
-          "roas": 4.935,
+          "roas": 4.136,
           "label": "NOV",
           "is_view": false,
           "ad_name": "November2026-Anurag-Sonkar-Henley-Tee-MB47-Video-UGC-PA-Direct-16.11.2026"
@@ -1289,78 +1357,85 @@
         {
           "ad_name": "November2026-No-Copy-Version-Henley-Tee-MB47-Video-PLV-V2-Internal-05.11.2026",
           "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
-          "spend": 3458.31,
-          "roas": 2.2369,
-          "purchases": 7
+          "spend": 3549.69,
+          "roas": 1.6486,
+          "purchases": 4
         },
         {
           "ad_name": "November2026-Ayush-Arora-Henley-Tee-MB47-Video-UGC-PA-Direct-04.11.2026",
           "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
-          "spend": 1976.52,
-          "roas": 1.1394,
+          "spend": 1833.78,
+          "roas": 1.2281,
           "purchases": 2
         },
         {
           "ad_name": "October2026-Its-Always-A-Good-Day-Henley-Tee-MB47-Video-PLV-Internal-21.10.2026",
           "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
-          "spend": 1493.09,
-          "roas": 3.7855,
+          "spend": 1789.07,
+          "roas": 3.1592,
           "purchases": 4
+        },
+        {
+          "ad_name": "December2026-Ishan-Kumar-Henley-Tee-MB47-Video-UGC-PA-Direct-04.12.2026",
+          "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
+          "spend": 1118.12,
+          "roas": 7.1576,
+          "purchases": 3
         },
         {
           "ad_name": "October2026-Ayush-Jaghta-Henley-Tee-MB47-Video-UGC-PA-Direct-23.10.2026",
           "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
-          "spend": 914.86,
-          "roas": 2.5613,
+          "spend": 914.76,
+          "roas": 2.5616,
           "purchases": 1
         },
         {
           "ad_name": "November2026-USPs-Henley-Tee-MB47-Video-AI-PLV-Goldmine-27.11.2026",
           "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
-          "spend": 899.6,
+          "spend": 819.08,
           "roas": 0.0,
           "purchases": 0
         },
         {
           "ad_name": "November2026-New-Season-New-Fav-Henley-Tee-MB47-Video-PLV-Internal-05.11.2026",
           "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
-          "spend": 709.02,
-          "roas": 10.0925,
+          "spend": 694.49,
+          "roas": 10.3036,
           "purchases": 3
-        },
-        {
-          "ad_name": "November2026-Hanger-Drop-2-Henley-Tee-MB47-Video-PLV-Intern-27.11.2026",
-          "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
-          "spend": 706.48,
-          "roas": 5.8728,
-          "purchases": 4
-        },
-        {
-          "ad_name": "November2026-Deepanshu-Floor-Shot-Obession-Henley-Tee-MB47-Video-UGC-Dark-Post-Direct-26.11.2026",
-          "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
-          "spend": 706.37,
-          "roas": 1.5686,
-          "purchases": 1
         },
         {
           "ad_name": "October2026-Yavistha-Upadhyay-Henley-Tee-MB47-Video-UGC-PA-V1-Direct-31.10.2026",
           "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
-          "spend": 642.93,
-          "roas": 1.6456,
-          "purchases": 1
-        },
-        {
-          "ad_name": "October2026-Henley-Season-Officially-Henley-Tee-MB47-Video-PLV-Internal-21.10.2026",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 606.17,
-          "roas": 4.7426,
+          "spend": 608.94,
+          "roas": 1.7374,
           "purchases": 1
         },
         {
           "ad_name": "October2026-Mandar-Dichwalkar-Henley-Tee-MB47-Video-UGC-PA-Direct-23.10.2026",
           "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
-          "spend": 573.42,
-          "roas": 5.0975,
+          "spend": 600.89,
+          "roas": 4.8645,
+          "purchases": 1
+        },
+        {
+          "ad_name": "November2026-Deepanshu-Floor-Shot-Obession-Henley-Tee-MB47-Video-UGC-Dark-Post-Direct-26.11.2026",
+          "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
+          "spend": 539.82,
+          "roas": 0.0,
+          "purchases": 0
+        },
+        {
+          "ad_name": "November2026-Hanger-Drop-2-Henley-Tee-MB47-Video-PLV-Intern-27.11.2026",
+          "adset_name": "Pros-Henley-TSQ-Broad-Videos-22.10.2026",
+          "spend": 538.12,
+          "roas": 7.7102,
+          "purchases": 4
+        },
+        {
+          "ad_name": "October2026-Henley-Season-Officially-Henley-Tee-MB47-Video-PLV-Internal-21.10.2026",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 502.72,
+          "roas": 5.7186,
           "purchases": 1
         }
       ]
@@ -1370,193 +1445,193 @@
       "group": "Outerwear \u00b7 Topwear",
       "group_emoji": "\ud83d\udc55",
       "order": 3015,
-      "total_ads": 23,
-      "total_purchases": 254,
+      "total_ads": 24,
+      "total_purchases": 247,
       "group_summary": false,
-      "total_spend": 137035.25000000003,
-      "blended_roas": 2.8458349220364827,
-      "best_roas": 3.6866,
+      "total_spend": 138562.28,
+      "blended_roas": 2.839875181037726,
+      "best_roas": 3.7398,
       "top_ads": [
         {
           "ad_name": "November2026-Deepanshu-Rugby-Polo-TShirt-CRW12-Video-UGC-Dark-Post-Direct-26.11.2026",
           "ad_id": "120250668341330298",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 62589.89,
-          "roas": 2.7376,
-          "conv_value": 171343.02,
-          "purchases": 110,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLn6Pdae_f0lnqFZzJoBzQTMsur9DLPSPPHuA1Zk-zSANXSNnnDwEhKVtEWZ-bsbte1YmPIMddM11v8UWkQAXu1fIIoZAPZNa63ECwr9It4J6tgJ7-nSTOfOd6ONPgSBOV5IjBoSXYIVjGVNjGBQcZJ2x5c9jHqur53XtRB_bzPLAbFVvIX_Ue7eygLdmFMsQQKNULtdlg0n1HToTifFQMC35RxmnESaxPBwPsTMB_JPmM9F64UHfsWFBN55ahhl0zX4zmYYSER5z2psvittkIElsBJa0q6QryqAeniFwqft91eQmKCMgTxQo0RIBckWp00myU94DXiCTBTR1bIDexcwBUbCLexo8vXME8ot_VvcYP9iwDuvb7fFTa3QIBrSbRI68JDRw8nz7Md7DGVetgumM7uaCJ7lASx2T7dZGUjrA-pAiCsP4kgc5hoa98hNuI&t=AQKYYXc3yN7dg6rEg1U"
+          "spend": 59564.42,
+          "roas": 2.8734,
+          "conv_value": 171154.25,
+          "purchases": 108,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJcrA4itEHohAOaJR4Wqw_jh1qNgxZNuIYeXdgbNVrdJ7L55zqUSJ2Z6Kp7Ce2dtXuGFDEf4hRQc8jdxc1BMXWX11LiUrCz97LjkHCMJoact2rNnvC9cLZ20FTGiqnK4fr3ArMlUDceeVJpUzWIOWllt1bR-rqKYaOwpgN_JnvvaJDGGtv312s8szR8ZOWeJB9cuCDdWgp9qJY6Een2jo2MwNhR1xa7NnmZ0AU7yKdCbv7WupE90iyl3rKUyYXFGCtBuSCmN35bL41ZT6CTUD5uM1qWNk5WMk8uT8-zsRrAsXzGnl0qCcRLbl8IGnAybl84GE19GX2kuJU8wc2pA8EAScZupRP557y24alY-YcpBHPlV-huHvqvdfLLd9cWA0B6YBErRzNMVluFdlbL2og1PPEBMnnSJ3IiWhLoVai0C80b_K7sz8tmLh44gLuXstE&t=AQJ0WjdeBpo7klXQ7Vo"
         },
         {
           "ad_name": "November2026-Deepanshu-Floor-Shot-Rugby-Polo-TShirt-CRW12-Video-UGC-Dark-Post-Direct-26.11.2026",
           "ad_id": "120250668386990298",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 18826.49,
-          "roas": 2.2626,
-          "conv_value": 42596.85,
+          "spend": 18422.86,
+          "roas": 2.4935,
+          "conv_value": 45936.87,
           "purchases": 25,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJXKbMcVJRJLXfHWH0uu3eThm3WCd5HPcAjq1GhT6ZBaumB8OtEupeP5ReQo_6QpQJ6i3E_SgzpqAM6PQDEWaGvn67GiZ7p68NVnBZieNEX-cKidckcptBm6GlMFyl4S0-KNw_warSprJjnDKAnh40PoYpUreGhvctqR83RSPdgThWxWwBTkdjxexJRYNQElDn3sHz9mMjHl4tc8ozrAiQz-GnJtZpeK6D63q1EYvMNpB_q5dG9a3875pvSnMuoThPN5kOHRoNrhmfGNaSNPDnMqU7jJNMSpBAkJiAplV8lHQ4QuIp-uRIZbzI02nZoegH0RucG1xd2QYeuqjSdCIfKtc2QAo6_xr13lCdaNQpL_xUEVfD7H93mvO8Zrrp37lNud1R0vgNF8apu66Wmu56KtvFjHazufE_f-xbszPKIrL0R586OTI_Uq1lOM8m5SXM&t=AQJ4OZ1WSm4XFHY4tTU"
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL5lzG_MLkVANzJ7RFEo4eK18NyuPMrp3PvWstFJWkSe2rFyBd5BXWSA4D0FCB846k1b4fFgLduwAPeE4HCKlYd2nEMuVkmIa_Dh1lmQt8iVRyM9bc3v4l4CGgAv31Sl0Zv9rENnn_kVJLL8kzbC7DLRvTMNOeL_YLvxx_AvffxV6NVAFk55fFA_FYk5qQvd00HnLaX1T4HV0WWbiejYjo62u-Q30iVlkC-xyGrPZd1snKgM-M-6ZCfvHPccc6PqzEYFHbZ7bjhuC6jJZK8cEJ3XH1-wtB50pv5mpFUlu-Wz4yLyvQ-YKmW3lfPLYvx8oDB5tgaTXV_lsvtj0P6990Rahhbc2683XMfw1KRQ3mGnrFo49e7pP8pDuNucTFfO0A1t4JvAO3bitSS_lN0yvO7E70N0r1rtI7e4y-9nd1BhlSZJ2zQV18ctMOU5DSypjg&t=AQLy3FGFJXp3xrV84mE"
         },
         {
           "ad_name": "November2026-Polo-That-Makes-An-Impression-Full-Sleeve-Polo-TShirt-MB28-Video-PLV-Internal-13.11.2026",
           "ad_id": "120250467063000298",
           "adset_name": "Pros-Outerwear-MB28-Full-Sleeve-Polo-Tshirts-TSQ-Broad-Videos-27.10.2026",
-          "spend": 13682.54,
-          "roas": 3.6866,
-          "conv_value": 50441.61,
-          "purchases": 24,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJvBUbSRkg9ob9eMLiaXSDlQRZQxtCh9RWRB3xLC9wQWIi8QHbs4bXvJLU9IRqBVZnAQ-YAtHvGnkakhAFz1WefTNd6PqCeCzveJNMesB_CRBE-X_Og_gk2-XW9wYXJWb3Zo-xoL7x6jVLLrN8b4or-h4fGTauNizvfMPfGmP6oMZWZoLbf5m77Z--XV8c3lw7gVd50DxrNP-p1ienS3kW5kbebpQeuBLwq6rDCryYshv17NCcTpOoFJfG-aTqnoslk8L3xn7pPs1_2KZbVDY_woRLwmCZHPuBA7i7PDuNmD384mrlhIGvfCkI7u6QucCX9u3P6RfjbiMI0SlkOCtq_xLR1LW5OG16tQQVFYyi1oJXqTK8qEyTIJdeupcp0gVZxwfU1bkgWkPntDRm1Bwr230ZG7yZxGW4eqpj5yLj7YxzKYeBA_2tv3Gy6O7j_HTA&t=AQJvmsmu6P8vqI1Zusc"
+          "spend": 13573.14,
+          "roas": 3.3957,
+          "conv_value": 46090.12,
+          "purchases": 22,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIDF3crVns3xkXsXpLI5mXZIlxgpPCw4_A0-XYmJHCJXXxhsOPmICVwQPNMrWl_bFlXiJ8FjlYTVWU9LO6XUAMEPlOLetfvqGwJK4FmW9HVtR2nZoDXbfCDqEBq48_5ebEQEGc_LfnLVrEAJMDMoBZTzxNHu_-_9LN_1txotS_VIYsnoYsE2qze1sqwpm0mUpr1QFJWNj1je91goWM9QlsyhbsSwNOKzuv_InRWLX49D6nZKrMq3pIGvFO7SJiqz2GM3WhDg3uqLSjlpg5rK9D17Cs6WabkXg9SirFTwEAqAEkYXUhgqEvccpq4MeVvSH6a7_D0bnGCftI3hFefluqC-ILnlYd5-oPYAZAsfw5XtQ-K6ofWxh-VjExFvRvT1B3t24Sy-n1xWMGgpM65WqObzPHIEvQuyc0sjUrbwK1whFwNWN2f4tHBA2NqiBmAhdo&t=AQK9kMajgc5GYkEyz5g"
         },
         {
           "ad_name": "October2026-AI-Model-Full-Sleeve-Polo-TShirt-MB28-Video-AI-PLV-ARM-29.10.2026",
           "ad_id": "120250189820340298",
           "adset_name": "Pros-Outerwear-MB28-Full-Sleeve-Polo-Tshirts-TSQ-Broad-Videos-27.10.2026",
-          "spend": 10329.9,
-          "roas": 1.6549,
-          "conv_value": 17095.25,
+          "spend": 11415.22,
+          "roas": 1.4928,
+          "conv_value": 17040.24,
           "purchases": 11,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIthmjd2TKt6p4OVGI3xmjrgwjQsHtgUSPzPsl-icDw_zZQVBv5k6E89eflpeqLG7UQEC5RaOxY3uHXKjGrw7e6Gl6vEipDJ_voy7o6sFZ7pCD88TtmUGmWKNq3iAc9iq8DplETqbq-BxoeS45Bxqdxxs5yZ8QVOanzuwhRw61lFrqbTGhsDnSCb9z4T4gU2RJXpYO7LRujQmFMAvJrxcahMauI_eyQKadQs3k_-PM-JJA2F3UlId8I9eMy9a_3xX-jjklVoUUda5HNYrOQC0DUM8ibT6Go_DYfvCEDODtYOYNV_V60X88-IR07n_10RdtJ5LMgknOuayaUFPURICJMMGYZyL3Nl3rEVmYlglF8umnHrRpiEQ_dJyyreI8FFmQCURh_Gj74tRMRpsBKGo61hfYNg4KNMd5Spa752QkYdREW0_NwGjSc7Ul_Sd4vEFA&t=AQJGP_anvL9jrl0NmXs"
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKUMccDwctfYZEnaKDvr4Y5YYjEFrlbtm-aHE8PLnh6RBNnNmqCsOr_0ZajrPY7wlAonQQAhJRhJm7X9Z2jx0Ix4ylj10luG4Rzj5y5SbUu6TOueWaiUkOw0JZ_zI-3M5bLN_FzOxEIqGeQWB2JIqsJgkVoCV4FTWJYWh7MOAI51M2G2w-oN0n-KNQ3RChWqIgwyZp5qZ_fuU9amDNATujjQcd8IuKeP0qA_LpHDQr-bmzGMPSZupXyZHDxElIv4JGPlkYDAf8oH0n_hD5xEDf__UuuNQwC2JBqiqWXj799su68sJgp8EoCZ6YZjsBZgx0NTPrL1Hs6rjgWKyFyc86_7j1sP-mk_uomU8liM48uzBhiTd71bPk3J5mdg_e06_kk-tjuLJDl3J_RxlDtAxi7bnFirj_r8IuL_beG5NDT2jSe31OcSADEHk4PXDoSeew&t=AQK5nKIMTPREcIz8u8w"
         },
         {
           "ad_name": "November2026-Sachin-Wadhva-Full-Sleeve-Polo-TShirt-MB28-Video-UGC-PA-Direct-09.11.2026",
           "ad_id": "120250390149060298",
           "adset_name": "Pros-Outerwear-MB28-Full-Sleeve-Polo-Tshirts-TSQ-Broad-Videos-27.10.2026",
-          "spend": 8370.69,
-          "roas": 3.6011,
-          "conv_value": 30143.83,
-          "purchases": 24,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIHYao6jz_dDESLivmze9cgizas6Gy0TPzoXuvy_WmItbpe3-kNRwCZYHalzb58h59RnBPtZUOJKQURz19fE2NqkwYJlgELjJ9CvxTfdYUqZyTGm1sI6wnpBhDAMa8_699N-KhUJyS64xh403iAEL2pd4gNTCz7rg3VcYI86eZk40xt1EUny8vFhUOaR495l9PkEgdoV0vWILDRGtXxWeUzUPQ9JnOLWuxwP-Oli5LG7I155MVCcoqP7goInsQ4MlRnYzn5cDkbqIlXUcJ4-kNUbKVz26WAs9WD_i4c85NDgmIk9a1Mmqg6Znj6Wra7v3Rx1VQct7uScueTkWIwBHt2C-ObEx4bTAD-bcsCr6DOisxJtueHgWdr12quuQrsWHzXikSM-zwMNQ2vYszqHtSBqqXYawwr7kB5AHvl01HIymJgiqoB-j_5qECPHYMVL7g&t=AQJq938adtWp90Sqzp4"
+          "spend": 9783.67,
+          "roas": 3.7398,
+          "conv_value": 36588.48,
+          "purchases": 28,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIgizAFg6a7UaiyTaKVEUyBshqDyZ4MMExuISuj6xPTg52lvayp5RU9_9dyufruK633cgVNfkg_g_MppXJ-NETtyRCSD-dzN4mY9NGgjZW4njnswnP6Al2kNQ8tUeeArHCF78i8t02Hzl-F5hnrwbeM8yiKSq8R_dXVqkJumaVh5gPqBSFcZVF_t4cVDDFFPSTF9L2JSKxfXNEIWdbhnAYLsc1VZmguWG9NPt-0zOYcW3UEFs-HZvAG9DtxxDzgekiYg8TWtfnSsNTXaeCKJVQr4i-G_LC6WLwutY29XbDJLOrzSiEo90BBn_S4flClDEaDrLFMl39x1tu31fAWGmS7H3AJxWveTzLhfWGgATlU170B1s_Tx1xV1_FX7zcNDKlaM6JnHVDA3iBnMVNAYRFR8Bsdri3SBWDwcER3mDgJegw-x-ymNt5YmkxhOzSXP98&t=AQIGmjMavLugEvxbG0s"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 1,
-        "spend": 615.3,
-        "share": 0.4,
+        "spend": 1014.54,
+        "share": 0.7,
         "best": null,
         "best_all": {
-          "roas": 3.6866,
+          "roas": 3.7398,
           "label": "NOV",
           "is_view": false,
-          "ad_name": "November2026-Polo-That-Makes-An-Impression-Full-Sleeve-Polo-TShirt-MB28-Video-PLV-Internal-13.11.2026"
+          "ad_name": "November2026-Sachin-Wadhva-Full-Sleeve-Polo-TShirt-MB28-Video-UGC-PA-Direct-09.11.2026"
         }
       },
       "hidden_ads": [
         {
           "ad_name": "October2026-In-Office-Shoot-No-Copy-Rugby-Polo-TShirt-CRW12-Video-PLV-V2-Internal-14.10.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 3980.53,
-          "roas": 6.0975,
-          "purchases": 18
+          "spend": 3883.29,
+          "roas": 4.7685,
+          "purchases": 12
         },
         {
           "ad_name": "October2026-GRWM-Hardik-Rugby-Polo-TShirt-CRW12-Video-PLV-Internal-15.10.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 2497.96,
-          "roas": 4.2034,
+          "spend": 3046.5,
+          "roas": 3.4466,
           "purchases": 6
         },
         {
           "ad_name": "November2026-Use-Case-Rugby-Polo-TShirt-CRW12-Video-AI-PLV-Goldmine-17.11.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 2386.33,
-          "roas": 1.3397,
+          "spend": 2596.85,
+          "roas": 1.2311,
           "purchases": 1
         },
         {
           "ad_name": "November2026-Varun-Rugby-Polo-TShirt-CRW12-Video-UGC-PA-Discovr-26.11.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 2359.01,
-          "roas": 1.4646,
+          "spend": 2408.29,
+          "roas": 1.4346,
           "purchases": 3
         },
         {
           "ad_name": "November2026-Deepanshu-Hanger-Drop-7-Rugby-Polo-TShirt-CRW12-Video-PLV-Direct-21.11.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 1405.91,
-          "roas": 8.5059,
-          "purchases": 8
+          "spend": 1600.29,
+          "roas": 7.4727,
+          "purchases": 7
         },
         {
           "ad_name": "November2026-Pushpendra-Rugby-Polo-TShirt-CRW12-Video-UGC-PA-Direct-27.11.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 1382.7,
-          "roas": 2.3259,
-          "purchases": 3
-        },
-        {
-          "ad_name": "October2026-Bringing-It-Back-On-Popular-Demand-Rugby-Polo-TShirt-CRW12-Video-PLV-V1-Internal-14.10.2026",
-          "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 1334.68,
-          "roas": 1.2557,
-          "purchases": 3
+          "spend": 1534.9,
+          "roas": 0.7113,
+          "purchases": 2
         },
         {
           "ad_name": "June2026-Abhijeet-Shetty-Full-Sleeve-Polo-TShirt-MB28-Video-UGC-PA-Barter-09.06.2026",
           "adset_name": "Pros-Outerwear-MB28-Full-Sleeve-Polo-Tshirts-TSQ-Broad-Videos-27.10.2026",
-          "spend": 1265.56,
-          "roas": 3.0458,
-          "purchases": 6
+          "spend": 1383.73,
+          "roas": 3.64,
+          "purchases": 7
         },
         {
-          "ad_name": "November2026-Akansh-Rugby-Polo-TShirt-CRW12-Video-UGC-PA-Direct-18.11.2026",
+          "ad_name": "October2026-Bringing-It-Back-On-Popular-Demand-Rugby-Polo-TShirt-CRW12-Video-PLV-V1-Internal-14.10.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 924.98,
-          "roas": 1.1979,
-          "purchases": 1
+          "spend": 1377.46,
+          "roas": 1.2167,
+          "purchases": 3
+        },
+        {
+          "ad_name": "December2026-Harsh-Rugby-Polo-TShirt-CRW12-Video-UGC-PA-Discovr-03.12.2026",
+          "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
+          "spend": 1014.54,
+          "roas": 0.0,
+          "purchases": 0
         },
         {
           "ad_name": "October2026-Bringing-Back-The-Vintage-Mayank-Rugby-Polo-TShirt-CRW12-Video-PLV-V2-Internal-14.10.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 850.46,
+          "spend": 879.14,
+          "roas": 0.0,
+          "purchases": 0
+        },
+        {
+          "ad_name": "November2026-Akansh-Rugby-Polo-TShirt-CRW12-Video-UGC-PA-Direct-18.11.2026",
+          "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
+          "spend": 839.3,
           "roas": 0.0,
           "purchases": 0
         },
         {
           "ad_name": "November2026-Raghu-Rugby-Polo-TShirt-CRW12-Video-UGC-PA-Direct-26.11.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 736.73,
-          "roas": 1.2388,
-          "purchases": 1
-        },
-        {
-          "ad_name": "November2026-Perfect-Rugby-Polo-TShirt-CRW12-Video-PLV-Goldmine-17.11.2026",
-          "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 690.64,
-          "roas": 2.5744,
-          "purchases": 1
-        },
-        {
-          "ad_name": "November2026-Not-Me-Obsessing-Full-Sleeve-Polo-TShirt-MB28-Video-PLV-Internal-13.11.2026",
-          "adset_name": "Pros-Outerwear-MB28-Full-Sleeve-Polo-Tshirts-TSQ-Broad-Videos-27.10.2026",
-          "spend": 615.63,
-          "roas": 1.9436,
-          "purchases": 1
-        },
-        {
-          "ad_name": "December2026-Harsh-Rugby-Polo-TShirt-CRW12-Video-UGC-PA-Discovr-03.12.2026",
-          "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 615.3,
+          "spend": 759.25,
           "roas": 0.0,
           "purchases": 0
         },
         {
+          "ad_name": "November2026-Deepanshu-Hanger-Drop-2-Rugby-Polo-TShirt-CRW12-Video-PLV-Direct-23.11.2026",
+          "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
+          "spend": 741.32,
+          "roas": 6.2177,
+          "purchases": 2
+        },
+        {
           "ad_name": "October2026-Clapboard-Pictures-Edit-3-Rugby-Polo-TShirt-CRW12-Video-PLV-Internal-29.10.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
-          "spend": 579.57,
-          "roas": 6.02,
+          "spend": 696.95,
+          "roas": 5.0061,
           "purchases": 2
+        },
+        {
+          "ad_name": "October2026-Crew-Trap-Pool-Table-Rugby-Polo-TShirt-CRW12-Video-PLV-V3-Internal-16.10.2026",
+          "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Videos-28.10.2026",
+          "spend": 660.78,
+          "roas": 3.1616,
+          "purchases": 3
         }
       ]
     },
@@ -1565,72 +1640,72 @@
       "group": "Winter Overview",
       "group_emoji": "\u2744\ufe0f",
       "order": 2009,
-      "total_ads": 9,
-      "total_purchases": 605,
+      "total_ads": 10,
+      "total_purchases": 621,
       "group_summary": true,
-      "total_spend": 318475.04000000004,
-      "blended_roas": 2.886425165375597,
-      "best_roas": 4.6123,
+      "total_spend": 339070.25,
+      "blended_roas": 2.717437728612286,
+      "best_roas": 4.3406,
       "top_ads": [
         {
           "ad_name": "November2026-Sweater-Weather-In-XYXX-Half-Zip-Sweater-MB48-Video-PLV-Abhay-16.11.2026",
           "ad_id": "120250668437040298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 167343.26,
-          "roas": 2.6821,
-          "conv_value": 448827.98,
-          "purchases": 209,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKgTDMhZKkARoAuBzb5k0xo-9AtYmkUXbuNefik-7qZRCFXSCqaNfty6m9ofcSgpfjD4kNsBh_k51rTawpCOnRN7Eb6li0gjJL8VxYtmphe3rs42zFeWAIk9UccE9FsAAa4D37bPAO_gnQt_7H8VIQLLalDzqxhHLF6tziUykhair6oiA3e_tLVctO5582VDQhDVWVQDeQWWiH9RPodN0dhJKiPFEiy04gsmvJuCcct1tjTgki-AMR6e0DoItvIzfNjHqoUqrGxH8vAUF_eeFwQCqjyCKMZw3e-UwH6zc3wxQVv8OsG4NirhPaVpCftkg_9CILjMwO5Shma_tIMZnLjNWtEEkQoWm16UnRXn2m6EXR4JH_VMaC6O6UgkxlrIVwovbXjCun2IcBy24QeUN0ObYYS2d2pUKuvEDroBKpJI7KYpxi7A8uCscycapNlyhc&t=AQJfKxVOMATf93zZWfc"
+          "spend": 176794.37,
+          "roas": 2.489,
+          "conv_value": 440037.63,
+          "purchases": 204,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJVCE9Cb3HofdAwC4kMqjB_RKmqHoPaxzQEEQcBVR9ID8h5Z0eCXbXt_uSlDF6L-hIGTtkjy9kGcYQi1fNodd-VnP_JTPqBZFPfURVOBaTT0DkfTwpQXlq9yNf9KY0_Gh93yxPnUNkNTspYv-UfV_P5Zx_FXmbo34pSuecIvsH5DCqD0VY_cq8kyzbTwMjx_l43nhE3H_GHusxvHrt4Zp0R-NYPLq4cKMN_aWiGA2fvPiYT28No5LqwDe-PnToTMdjFdrVPH1FVAu2DnpC3LHgsATg0KJRcT9hcNSVYWHqi1UM4xu3FWbgvdhJqR_D7PB6QBKbQie94RRVjMYCSQglza4w0am3wQ00RBqLS-Jmr7v4U6AYqmbRvJb23AVbehl5BxGX-rIx9FHOgJWig5d3p-avSKJGJy4u_2usMAoYOoHaZT0RHpRNKvFOcJccSXmg&t=AQKnlFM56OSe323GoTc"
         },
         {
           "ad_name": "November2026-sweater-4-Crewneck-Sweater-MB51-Video-UGC-Dark-Post-Goldmine-21.11.2026",
           "ad_id": "120250668436840298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 57799.82,
-          "roas": 2.4042,
-          "conv_value": 138959.69,
-          "purchases": 82,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK1kNp4ub41dxg5ofq3SBzUpkV01MEzdyVKO6Y31yZftT0Zbq4Emvc7TnBsJJ4dhSOpZ3WDQ97e-xvtVZq8ypE6xJ24o4ThuvN1uDyljVKzMAHD1umLy_hkvGk81u6YsLRUMSDj9sGXbpjtiPJ88FwbV5rWQe1FSiLw_0qkJkiOayH7geo6d9zIyb4dzfJ3XwZ4L8AN-XCSzbd0Yg3ItE6Zyv8AzgrHiPQNLqAMQho_-ZWk0oHd1ICsFO7tLN0PhixV3AVw9YgfaIyWcqE7AlZ7WN_6BllRoRbz2vdIG6oxwj50P864dUVj1CXAyB0sfyHmL63fIvMdP5VbBq-YdZI3aEcTEVcBz8LeQ9HkbfY-VqEKT4iY-ZlNZ_-i_Tr3fMHZi6dKdDZj-KS9PpX72eR1R8_-CdrHO2sss1wX-LNFPfTIh1JsMqLdYBOF2BBOfPI&t=AQJZAbcL4pc4T6tIgN8"
+          "spend": 57828.74,
+          "roas": 2.2347,
+          "conv_value": 129228.62,
+          "purchases": 77,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIwW8F71Lra0f_RXsuiw2iUdDhJfIzEZKnXmSlDE7QCWxLGpDQN-3-4sOCem6jMYaBoj_WsDOVXhe6pXwj-TM-0WXfwKSZSXdZwreLLrSbkXSNT6FbLJ8p7nTecxtWXyMPWwUWcQFs8kcT-7hKf7O5Frv5c4qb4kY7M_HdfUqOdmot6fqdVtOMcS1f8sd30xPZEeBdu7HjVDLPr6rjm3UttE0UMzBhhs5nbh_j4suiMiMDSz_Xkr0-AA9byxc2vhJlxO9sahwcJ0NwUMkzlTFIBQ1KidAj-nwcvrSVio0ZGS7HyDa8FLE7VJdreaJaGtLfj2T1eGsWfROFsx3skdqZOPf9LK1fcsTSIwzXIMSroD_RX3SRBIPkfSryR02Wvl4NQj7seWKQOhSOXnzPWhg5rZ62n9mOydL8BQJQyvYEjcCPkBBRCdeWEkeVQblnwyBU&t=AQJq24niUR69dq-dbC4"
         },
         {
           "ad_name": "November2026-Run-Your-Hand-Over-This-Crewneck-Sweater-MB51-Video-PLV-Internal-06.11.2026",
           "ad_id": "120250340904760298",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Videos-02.11.2026",
-          "spend": 47367.07,
-          "roas": 3.5334,
-          "conv_value": 167367.37,
-          "purchases": 180,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLcYwLGiNOLYNYoCfZF6qeNywbv6VFiDkIsbWtZ7L99kL_KsTRIXNS4mL4PsWE12hyvpjBjjo5RHm-vXlphQz2jA8AXuriFUp-iAyAN5-OC1R75YgPVvIuuoDKatuhQ0WC4JkUoFaDfnYOKhJFmx5rC_ze-mFBHUtM6Wsgz1TrRiC1VxfA8aoNl-tGpMNnMkdFCh1LG0U5DDxYafSKFWIlPJc45Oxw5LQnsroHCxNHt7xCav_LHfeMOuhkRbbJdpHBNcGPQl82wrduaOEfW2kPSAYvScFXWrMtTGAUT2smUH1Rq2GYu_H13osFa9JefWJ_mZW94h_sKlWRFHGsXcLpta9l0WAgqQ01AalhVUqX3CSFZSJtlaRj33Joi6FLhXw0YPBnGSzf8vhb2i0fEc3xTWYno0PUzfqUKFhKbiv9BvkHWtTQshhMorEl-k-pZFis&t=AQIbyIdYullxuYeNzRQ"
+          "spend": 54924.81,
+          "roas": 3.4213,
+          "conv_value": 187911.51,
+          "purchases": 198,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIxD13maEzbbHJEu_3p7yM8vAAUa4za0K6oRWrhTw6qVESXto8nSLJQ0XxCAOLvdL6c6udut2UTwg-7ehZ8_JBqfKTXugLuZAuMPZqKN71NctSVIhIhwWrf9WLMfumeFxlPhAc2Sd9ZX0swB914UjxbwwwgObiskHU2oHzNk4NJ1lEiuyz6SiJQxOCHThCb3AUJaMyABGyGzmepFsBf-YS2n4Fj5JYCd2glaafrC1wZmEbe809icBdn05a_73EBesHw7uZRoTT-qtMH9X68fSPebo_J1zn9oIgZqROVQ9aE0haJLUEAvktGshGC4mLmk5LGR9oq1w-DKN8WjZGTV3Zhnjn-4dsG04pUpHZ2t1GeTInPjn-ZwAsEr7EcT3R24Kk-my_aWtRmwnpwFFnwz2Dhb-fZIu6gVhOv6Y-bvoP8sXf_V2atCb40UTfIU1L4SwI&t=AQL8x9zijAoPbAnF7p8"
         },
         {
           "ad_name": "November2026-Just-In-Crewneck-Sweater-MB51-Video-PLV-Internal-06.11.2026",
           "ad_id": "120250340856780298",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Videos-02.11.2026",
-          "spend": 31693.58,
-          "roas": 2.8065,
-          "conv_value": 88946.76,
-          "purchases": 93,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJFSQWiIJYiSlIKYxf1b0uighAnN1WSSUChGLXHNwgwicBF1sszLTAUqaI153U9QwwJu1ml5h-z3CpAYh_H00N46pm-6SGZwkgBDmfCfXfzOzUII4MRR0JVUO5s0EevZU4bQqtigQ5KOvNBfDJKe-ZiuDUMeuv0GkxWJ2gCPaxBpqUVyxCQ46_hNKQe6dbY5QRpEALCw-AyXIzxvZSC-1bYaeXJwwWxYLR6Sb1Qv3mLDQTyO4ZXPqBbQY3TGZCuQNCIPMCLwcV0ml4UhyYPnfaCVhOKG2N07u5Ro0GUl7PvSECNbOcWsraYry_-ytb-wccisQ1vmzH3epl6jv2aHJsPz32KoU-jEofpR64MPwCYCsTTDwhJ_N20A_KnFBNuykTtzkT5o6esJMywBzfKzDgjcbLMQcsqEv75x4zz5dYuJgkMQrExymcBzp5IoW4kKIg&t=AQIm9mntHMLz76YWTZY"
+          "spend": 34933.19,
+          "roas": 2.7918,
+          "conv_value": 97526.97,
+          "purchases": 103,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKhb1Erp3zwCg7v7pSkC7PpprtSUjKRqrH2ACIkEAo0WRIzwOK_OnXqrxnWGYRNxV_D9tih3QUz5zI3OQ_l6pzNRyhABRwncWT4v2hHsuFkLsl8xXI8TSzVvnX6OT6EFVz3e_OdWVBMUJEFXuy--MBxNN7x58vsZVFWoNoPBlXgdUVbul5WFHdwslFfhwPXZlOUGz7ySOUyVhdG4Mn3QhlqVD_fimlUiCiAuGrKuwK3pOlRIjQQvLqixVjdmksZTPLLUGuyAhyDVq9VrTJ20uGhpETuJokTRBvV-9QlBO_De6Nb_GqctQR_C4g714qKlcZJhkbp4zWccKIpKFY5gH27OcsVzV-FlaXUjpzvinZfO4eJsYWFY2iTQBcAwh5swCrYFcNSAtQos9H1Dw3Cnra3nb8uM9yYQbjZlHJCl48UOwiiVtQtFULkVwC0OlnV11Y&t=AQIRTAXNc2qHoBpMErI"
         },
         {
           "ad_name": "November2026-Siddharth-Nhardwaj-Sweaters-MB51-Video-UGC-PA-Catalyst-23.11.2026",
           "ad_id": "120250618150550298",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Videos-02.11.2026",
-          "spend": 10020.64,
-          "roas": 4.6123,
-          "conv_value": 46217.71,
-          "purchases": 26,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKmnyDuDSjh2XT9KmafbRGLP_smhXxLQnul-Ih3NPqnXGQinZtGKmorLwHlpEeB8Xn_WNRmw8ssHu--xmS4Cm3exl_p3Z9w1eRBColJ-5LBQgKdWDRR_UVywn4cQK4lWLcSm9j9yvwiF-0xrGcxLP86QpQgqVsDEF6wzhu9jFdERUd9nWdpB-hbKDE2ZLH-cmOpHGpC8f91FMwFPZMNv1kpWyIROAFRXRy_pxJ8ws6gxldxLtw6fWb95IMnHOnMBjQ6tGKJVxmoN9JZsHU1xLaiCehGRypUNtxts10N1NoW7CscMyqpcCqPqt04okVjvgzXg3NwnY6G5hkS26mP5PL-iiGZ32rSES2U-akPua41OiOr-sjtfqfwSVmhvJOXPRx5RkCPoZFw-c7ofmkeXzRKw7qBaVS08ymXQN2vGYTrg1NXG6iW8uYP-eDSgSby154&t=AQIRcwLVSh0E92x14l0"
+          "spend": 9950.66,
+          "roas": 4.3406,
+          "conv_value": 43191.71,
+          "purchases": 25,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL8Jtqe4qpDQnbVj24LIH2NLH1LRfvPsd2HKn2NKhJ4noQ0Cam63miYKrOyyMIwJXr4GYU6BK-f0uzt2lveec6B7lWB1lkBbc0G3f9LnzjDPwYyLQlbQfH7H_VHa12pk7kQXXMyorXUIues1E1Vo_qNlXhT6MF100m5S1Do9ByhhR7WfknmJfZ1TaGkaj5OUUIHGgpukSMO09Hm78650lwFD_0pj9mKeeJ36MKYMYe9nPFAFDejcR5rR8tg-badfsHxAaqyaZsOZabTPn02gF2TURrluraLx6Nk9A_ydEqzFWkwknLe-Zh77BZ4usA31B6k0rxP5fwNaWZT2Q8ninJtMTXAcwXa0TZFvh3FJrgnGr7ah7uWIUyV68bUOdQZfNyyUs-j6Y5k3MTg2Y2_H6r578I_GjmBq1bxG2ABNBWsJ4hRL4lEKBOA-rFNMrTYGCU&t=AQLB4nlxu79YjrC23cI"
         }
       ],
       "month": {
@@ -1641,7 +1716,7 @@
         "share": 0.0,
         "best": null,
         "best_all": {
-          "roas": 4.6123,
+          "roas": 4.3406,
           "label": "NOV",
           "is_view": false,
           "ad_name": "November2026-Siddharth-Nhardwaj-Sweaters-MB51-Video-UGC-PA-Catalyst-23.11.2026"
@@ -1651,28 +1726,35 @@
         {
           "ad_name": "November2026-Warren-Half-Zip-Sweater-MB48-Video-UGC-PA-Direct-16.11.2026",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Videos-02.11.2026",
-          "spend": 2230.94,
-          "roas": 9.2123,
-          "purchases": 9
+          "spend": 2115.17,
+          "roas": 6.4038,
+          "purchases": 7
         },
         {
           "ad_name": "November2026-Ishan-Kumar-Crewneck-Sweater-MB51-Video-UGC-PA-Direct-02.11.2026",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Videos-02.11.2026",
-          "spend": 936.79,
-          "roas": 2.9099,
-          "purchases": 2
-        },
-        {
-          "ad_name": "November2026-Harshita-Bajaj-Half-Zip-Sweater-MB48-Video-UGC-PA-Direct-13.11.2026",
-          "adset_name": "Pros-Sweaters-TSQ-Broad-Videos-02.11.2026",
-          "spend": 581.46,
-          "roas": 9.7286,
-          "purchases": 4
+          "spend": 881.27,
+          "roas": 4.8839,
+          "purchases": 3
         },
         {
           "ad_name": "November2026-thetrendmaniac-Half-Zip-Pullover-MB40-Video-UGC-Dark-Post-Direct-19.11.2026",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 501.48,
+          "spend": 560.77,
+          "roas": 0.0,
+          "purchases": 0
+        },
+        {
+          "ad_name": "November2026-Harshita-Bajaj-Half-Zip-Sweater-MB48-Video-UGC-PA-Direct-13.11.2026",
+          "adset_name": "Pros-Sweaters-TSQ-Broad-Videos-02.11.2026",
+          "spend": 551.99,
+          "roas": 10.248,
+          "purchases": 4
+        },
+        {
+          "ad_name": "October2026-Heist-Half-Half-Zip-Pullover-MB17-Video-Lofi-Direct-14.10.2026",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 529.28,
           "roas": 0.0,
           "purchases": 0
         }
@@ -1683,60 +1765,59 @@
       "group": "Winter Overview",
       "group_emoji": "\u2744\ufe0f",
       "order": 2005,
-      "total_ads": 10,
-      "total_purchases": 145,
+      "total_ads": 11,
+      "total_purchases": 141,
       "group_summary": true,
-      "total_spend": 46350.2,
-      "blended_roas": 4.19738943952777,
-      "best_roas": 4.8334,
+      "total_spend": 53874.22,
+      "blended_roas": 3.555865309975717,
+      "best_roas": 4.2951,
       "top_ads": [
         {
           "ad_name": "November2026-Utkarsh-Uppal-Flannel-Shirt-MB46-Video-UGC-PA-Direct-16.11.2026",
           "ad_id": "120250505708230298",
           "adset_name": "Pros-Outerwear-Flannel-Shirt-TSQ-Broad-Videos-04.11.2026",
-          "spend": 21387.27,
-          "roas": 4.8334,
-          "conv_value": 103373.83,
-          "purchases": 85,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ_aOP_dzlDr5rBWc-9yZUeFZuAJrtW9v1WcWILsNOkFcL1UmMBGvJsRNKH0hzdPNg0OGE0A3Y2C3yhsd8qSsPPxaGo0ossNh9IBgR-aDK65rkv8qbuUilElCb-1sVpWK1E-1kbrzCUCNb9Bk_ro5AY3jcCtYGHKz7PbOPlq-IXoF-SpqSs-5Tyb51T9Nu5zJpP3GtFbzRnKezCn5uNtaZwtqLzrV0V5NkmKpMMu5LmFO-KW9jQwYH6hffa2B2mqmqHetED-2r14-gIWNxxjg2SvgyrJVH7cnDNANC4bD0X_NZJQcY-FZx9ISHwkAfegqqFA51WOPpuAjC_yFl--E4w_LdpfZ-0oNH0Y5F8QeogU-K0p1mP5y-q2w4fRCumSd4_17Cvcz0TME-LBPTfj3r_rNIwuXxaV2vCaKB4XmH-TCbON8b9Lkfhw4Dre0By4j4&t=AQLTGGPVO1G8C5P3Dko"
+          "spend": 21612.32,
+          "roas": 4.2951,
+          "conv_value": 92827.68,
+          "purchases": 79,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIaOx9w9qv9XykcCNoibzeSqgBtfx_43lrc1lPWyxq3aTUQ_RDYLidOV1gof_Jj5cWcg4ZcjKa4ug7ToIwPVZ28CgrKfhZGIQKMdPDBEts-UnMlXC4oyquN2I48vlvfZ33GP_LevwgYNBrmplAIUjgEbbk-gTKJpzj6O6lvKawEz65Mqc3oaQ3nGNf7tASdG3HpDdrxzAVOcJMntNTROLm0cAWgMhX6USS4IN5WdzjXVnYpnVKSB4zbF5E3rk6n3x6AtftXzcyeBYTelzQw78zC3tVgRRd9VrWrd2CotSH0hay2g_d75CQQ2Us3G0jsb49UD657Ax7GJQg_tV6TuBM0ACmBZ4pfwnC6UIWaSaiG2agpnarhUmXT-qfPBATQL7-3LD9Z0ET_GLJBeWUGopN3QWZ4oiQeA6vUmjWtPIFOwQJeZ8DLL2sYAaJGDEqQNMQ&t=AQJWv_V3rcQ637MSzQY"
         },
         {
           "ad_name": "October2026-Ishan-Kumar-Crewneck-Sweater-MB46-Video-UGC-Dark-Post-Direct-29.10.2026",
           "ad_id": "120250463176300298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 14117.49,
-          "roas": 2.5318,
-          "conv_value": 35743.31,
-          "purchases": 22,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ1DDL5lDrEfmOzhq-LsOeQMAG-k59lq4Nj0ZlMzA7opWB1X7UKoACsgbGrIAfIKhe-8PthLkIZ0xiRvBfALO780p_sI2emY4S9EyEO8fNtVbyHAKYn91eGplBV6srmO8Vq-4BO_b_uxpM3ON1pbkcaIrjeDMx4Z6KnrotHp1aGhGwZHeSuir78hUMRfKGwqpi6PkmUf_n5NlZ08kF_YtG3LNP28D8_yu4uYnUghkr_AWrDKJt1tb-ZZPz_eC80ZgWEy8TRlkLHl8Jslkp3ILgY210WsO-7LFk0FYofBl_YTkSDAxuDx680gMn9CQ-6GFew5XBzlpPpTZsNHr4LrsHewrG0WE1dq9jxUdCVNZAD6Hu8RwXyEgvKCZORJagvDBI2XsD48LrTEuM_HBJzyjBwlBPzs0r6WrZuh9bUB4YdokmlMHaFWE8QOTQkhSrKpIE&t=AQJ2PvuuaEmRaYm28uw"
+          "spend": 16833.61,
+          "roas": 2.1865,
+          "conv_value": 36806.6,
+          "purchases": 23,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIe6ThFIHPXswy83AZTwaAYJcQFdut_VcERtzv0V-EOaBke5PdOijE0foVeHGhoPkYWH3KxQFkALhWPZAu9XUzhPVDdgmJmLWvD3mRqFVFuGqhs8_n4Xtv94VgLGXYy5GDEjuOjDS7rgylskEiz62EpO5eKq0MSuQQZxIky2CxiirfqBlNHR-oBHBuPWI9dm7t7aDocSvIClfamGQbE6f1bcgCnMiuUl52KHt2dV6FjGmIx-FaBdUxUCJAB0MuE1ub2Ts2EEr6hzqkLQmGyUwLYhvXqHnf5yyUNyIFxvbec1INNoEXbgYUvqobaTbsSdGCzdXU7s-DQgw_-D_dejtl3iKh9LGdTUFOtG8A9lABIGERxsL0FrIFEu4NDFpfX4_JAcvoIBAoBFTMh0sWCH0jkmtM0KynOzjzMcfd_XIj6_q7z2xK4xKmJf6hKk3YMMGk&t=AQLjM-r88Tbq__fgxTc"
         },
         {
           "ad_name": "November2026-The-Kind-Of-Shirt-Flannel-Shirt-MB46-Video-PLV-Internal-05.11.2026",
           "ad_id": "120250321815710298",
           "adset_name": "Pros-Outerwear-Flannel-Shirt-TSQ-Broad-Videos-04.11.2026",
-          "spend": 2858.29,
-          "roas": 3.3267,
-          "conv_value": 9508.72,
-          "purchases": 6,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJSUYmVrVn7qbGPEqQm6jUxXGpZKvPJ7dTlG-FIgOS9gJ1EH7ZhbGwAW-EQ8baqLJG5lR-UdWPRXlT0sPf8KBRRFw4M9wRJuL_jO_oGyifuiLEkNoU8H3AJuzODJ-F991yHfTt7IJV9RMHWk4TCBwyZQtlLPX7MgwBg5e6PZ2RAMqUlfB1EbTBap_KUH3CXFALD7yu1K5CD1KM6Nd5iqel_cFW_qJ9Nk4Wgg45XOt-_angXf-ovq_uYaDFjuEgGBuM9DXyE9dXh5ocqpa4wX_l2bK_AlQvhKLavOdAZ-Ar8taschuRCXO117VW4EhkhdMIS1_FDjJ47ANyAwrB8X0CvM05_LJt2vJjnsvLVObr8PBxv0rwecdGiFHxDnxd1gCvzd8PyP9SWfBvpFAWpDGOGijkVqZd1kUXlISGrW19CdEhZmWO5IjMibxIfuEpTGQA&t=AQLfL1mSPKM5aR1Y_o4"
+          "spend": 5796.15,
+          "roas": 3.1899,
+          "conv_value": 18489.03,
+          "purchases": 12,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLehcpWZFbN1rYbYEYnh8OBsLmzhNu2XZw4yqFQgGeSTgD6yRsjtH-7ntF0LdgWk3NTWbQMXEdOOzHo3ucpEeDWM-hn2PRvTTl8944A-DYDVSKZWTuepVlJMym7-r55VsB0KbL7v618zKlO4Uy2oV-5Q8SP4KMsrv9QJ0kpYiiRtNUwUrttaspwTaoa8PHY-gObHa8ftyBxZ1mDLRSG1YPqzaIBGRhinnA7m2q994h2DilXQs6cz49BXMzS2wCXFhYvXMUFHunA2Nwu8E62F83UDMLtWUAXHNp_JTsfekW38N-WcYkIfDhbRJTDbdzu7D3w-cQkSscWgmuvPuFqis_5QtLQrPdsAOEGjO4n9Lk2ByJ0y9wF4MwEFARHEtSdEDHjU8zHPhUt4WEBR3IiBATDwdtX5DbRACGUaM9oFoUl-1glexRDwjv9IJhVnGHMXQ0&t=AQLj5nAQGBayQe0ZN6E"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 1,
-        "spend": 613.77,
-        "share": 1.3,
+        "spend": 660.48,
+        "share": 1.2,
         "best": null,
         "best_all": {
-          "roas": 4.8334,
+          "roas": 4.2951,
           "label": "NOV",
           "is_view": false,
           "ad_name": "November2026-Utkarsh-Uppal-Flannel-Shirt-MB46-Video-UGC-PA-Direct-16.11.2026"
@@ -1744,53 +1825,60 @@
       },
       "hidden_ads": [
         {
-          "ad_name": "November2026-Abhijeet-Singh-Rajput-Flannel-Shirt-MB46-Video-UGC-PA-Adley-23.11.2026",
-          "adset_name": "Pros-Outerwear-Flannel-Shirt-TSQ-Broad-Videos-04.11.2026",
-          "spend": 2372.27,
-          "roas": 7.579,
-          "purchases": 13
-        },
-        {
           "ad_name": "November2026-Flannel-Hanger-Drop-3-Flannel-Shirt-MB46-Video-PLV-Intern-17.11.2026",
           "adset_name": "Pros-Outerwear-Flannel-Shirt-TSQ-Broad-Videos-04.11.2026",
-          "spend": 2238.89,
-          "roas": 5.0525,
-          "purchases": 7
+          "spend": 3720.84,
+          "roas": 2.7623,
+          "purchases": 5
+        },
+        {
+          "ad_name": "November2026-Abhijeet-Singh-Rajput-Flannel-Shirt-MB46-Video-UGC-PA-Adley-23.11.2026",
+          "adset_name": "Pros-Outerwear-Flannel-Shirt-TSQ-Broad-Videos-04.11.2026",
+          "spend": 1549.95,
+          "roas": 8.4558,
+          "purchases": 8
         },
         {
           "ad_name": "November2026-Utkarsh-Uppal-V1-Flannel-Shirt-MB46-Video-UGC-PA-Direct-13.11.2026",
           "adset_name": "Pros-Outerwear-Flannel-Shirt-TSQ-Broad-Videos-04.11.2026",
-          "spend": 945.8,
-          "roas": 1.264,
+          "spend": 1093.17,
+          "roas": 1.0936,
           "purchases": 1
         },
         {
           "ad_name": "November2026-Hanger-Drop2-Flannel-Shirt-MB46-Video-PLV-Intern-04.11.2026",
           "adset_name": "Pros-Outerwear-Flannel-Shirt-TSQ-Broad-Videos-04.11.2026",
-          "spend": 621.8,
-          "roas": 3.8968,
-          "purchases": 2
-        },
-        {
-          "ad_name": "November2026-Ayush-Arora-Flannel-Shirt-MB46-Video-UGC-PA-Direct-18.11.2026",
-          "adset_name": "Pros-Outerwear-Flannel-Shirt-TSQ-Broad-Videos-04.11.2026",
-          "spend": 619.32,
-          "roas": 5.8871,
+          "spend": 908.12,
+          "roas": 2.6681,
           "purchases": 2
         },
         {
           "ad_name": "December2026-Atharva-Shirkhe-Short-Flannel-Shirt-MB46-Video-UGC-Dark-Post-Direct-02.12.2026",
           "adset_name": "Pros-Outerwear-Flannel-Shirt-TSQ-Broad-Videos-04.11.2026",
-          "spend": 613.77,
-          "roas": 8.9513,
-          "purchases": 4
+          "spend": 660.48,
+          "roas": 9.9049,
+          "purchases": 5
         },
         {
-          "ad_name": "November2026-Shivansh-Flannel-Shirt-MB46-Video-UGC-PA-Intern-18.11.2026",
+          "ad_name": "November2026-Ayush-Arora-Flannel-Shirt-MB46-Video-UGC-PA-Direct-18.11.2026",
           "adset_name": "Pros-Outerwear-Flannel-Shirt-TSQ-Broad-Videos-04.11.2026",
-          "spend": 575.3,
-          "roas": 6.7339,
-          "purchases": 3
+          "spend": 641.52,
+          "roas": 5.6834,
+          "purchases": 2
+        },
+        {
+          "ad_name": "November2026-Hanger-Drop1-Flannel-Shirt-MB46-Video-PLV-Intern-04.11.2026",
+          "adset_name": "Pros-Outerwear-Flannel-Shirt-TSQ-Broad-Videos-04.11.2026",
+          "spend": 557.31,
+          "roas": 6.1035,
+          "purchases": 2
+        },
+        {
+          "ad_name": "November2026-Flannel-Hanger-Drop-8-Flannel-Shirt-MB46-Video-PLV-Intern-21.11.2026",
+          "adset_name": "Pros-Outerwear-Flannel-Shirt-TSQ-Broad-Videos-04.11.2026",
+          "spend": 500.75,
+          "roas": 5.6996,
+          "purchases": 2
         }
       ]
     },
@@ -1799,70 +1887,70 @@
       "group": "Winter Overview",
       "group_emoji": "\u2744\ufe0f",
       "order": 2006,
-      "total_ads": 8,
-      "total_purchases": 228,
+      "total_ads": 7,
+      "total_purchases": 213,
       "group_summary": true,
-      "total_spend": 85562.73,
-      "blended_roas": 2.946910880473309,
-      "best_roas": 3.7582,
+      "total_spend": 83843.6,
+      "blended_roas": 2.894139922426995,
+      "best_roas": 4.1756,
       "top_ads": [
         {
           "ad_name": "November2026-Perfect-Layer-Overshirt-MB49-Video-AI-PLV-Goldmine-18.11.2026",
           "ad_id": "120250544104610298",
           "adset_name": "Pros-Overshirt-MB49-TSQ-Broad-Videos-05.11.2026",
-          "spend": 51360.83,
-          "roas": 2.5402,
-          "conv_value": 130467.01,
-          "purchases": 108,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKxbXyHUhTSfrgnnQISzCsyJxYUSx197oxnXz_5gWA-VS9T7te76nC8l_9KIAvVcnCv0LkM9-ZtvM4fFBstvDfh5X1jRK2fLFgVzCJxJgFJbKbuJBkr5r76jOJqi_Q3g8iFtkjYi2AjzRtXN-2cDz4RXgFQTq496BoKAccG2Bial_ieRTjeBc8Qczf7zHdcEUEqvSkD7vH5UMoIs9WxdcP24EDP-mjOrnM1V_7gfF0HPmQ-JGQwRhcjxnzoyfIK3Z3GPu7KO80qf05vy0xfFC5TCQZFKoUm_n6uvUVdE527Hgr3oF9Z5x0_ZeW7hghJGUsURUFF5Tq_CXLWkW-NR7F8IERgazIfFDX_XqeClD1DR_49H3imtVNGw3VtgzgpxuxNRWRxnG96_oBcsY899R0nMEkmIHrvasXZNkfWW7ZxDnnX-A7NgK3uxCYPqRZZeF8&t=AQJO2DdIweHIzlobx8E"
+          "spend": 56206.71,
+          "roas": 2.4528,
+          "conv_value": 137865.74,
+          "purchases": 107,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLeLQvE77ecDMkozfCPIbu8qDyFJmA1zso9QCLCHvzFbXsb4MoEhJjnS5F24w2nl7JnvTrwLK558MSp79BNJJcbvXzOQLMxyM-_02s8vHz4y8FO7rBsXX_lgeElPJFt5BOEj5nWCEPsBHzoBu0jwn0lCbkkrRPeS5xS-uPk_UMzSKvE1Nj19NbDrw0TmM8U7Tl_-qZKOPwz0CYTVay91ecvdVLiEyHJWhczgww3a8wxafccLclkQu0WuZGqCHX7ekO-9xF8E6L2ZPjAjvaXLT-rZM5aEX5HRO2u78miLb61qw9-ZdLPa6gD_sTjbVQbkTM47fZxz4la3RYCZBHz_EKEjwhmTLbmSqRIhVw11hOEGkpvMa8bOoXqYEqeL_n30MY3QBfm551B2praG_6UNcuJzRZqqTLXwDLn_y4tyYMg8LbjW3COC8EhR-yMjVp7lGA&t=AQJlGNW-VEnX5jond38"
         },
         {
           "ad_name": "November2026-Running-Late-Layer-Overshirt-MB49-Video-PLV-Abhinab-17.11.2026",
           "ad_id": "120250527862960298",
           "adset_name": "Pros-Overshirt-MB49-TSQ-Broad-Videos-05.11.2026",
-          "spend": 18829.13,
-          "roas": 3.7582,
-          "conv_value": 70763.95,
-          "purchases": 65,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK4X7_4PRpkGnRwX-PgQBdREbKJRIyS8s4zGounQmyRyPhQ6x_dnvoXWTS4267_NoHHIsl0x6VO5O9nSnpIf2WLZaNZG2cdvBHP-LD0YGPIZaKFK1NooSYOoDcZgTIYPWrat7oUUmrGjFbRCINEXuNPkhRaBanTAjKZe6-50qZBJTs_oi3ZUIsqn_C7oQXnLskiAhxCdgB58jxf4knqI7CGMNeMHMkoWJ4KkXcPtTi9sDJtX6IoZTn9WGlmgjRJyV1B2hDuNUZUi6T3864kelA0h_bTBEGr0sKZNJjNbQObNjxbGbwXW2oLhdT24I3I-7LvqFTWkw8MsQNLJYuyTfnqUNS4oTaRXe2jCMebHWL2IagmcXY5OPB8QgGonhchbKVwaEzraOEUhU26nJcubvihrSGvf_0JgmWcgFuB1RnXsKQBGasTfF7yfwzo8aOIgac&t=AQIwJTj7oN0dk-Lvy80"
+          "spend": 14513.84,
+          "roas": 4.1756,
+          "conv_value": 60603.71,
+          "purchases": 56,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLJ7gaiR-bZMR8p7gnktgVbYH370M68cJG7XkTw3ZlmdfQgLE_JzHcJlw36Gj0Qba2mhp7o1Ho6gmMVV5ncfp4k0UW3JsQhx0P4DzmXOOjImR9205gJc2_raVPkMnq0tTgLdGcm4LGBhUJGz31hj6x6XHeYe3T9YfiWqYmGt1BGUjOt2KvMXnbVPkHcP-hu4Ag22Z6Qsyn4JIIaW0eKDd-XM7GGdrNWxpDxL6D6Jez3p6jGQ7RSoVRaggCFkEpeU8zSlog0Ho1ljRObknoGvc1hyJISRuxSNKprQr3En_skZU8Ior7XiPr7PIIeTshwCadXaTnxnBXWHbAR58P6Ls1ycf_cs4dQ1FMiUlXO967L4Ew_jPGUZLoHw5_Ys3gDeM133hS_iaTdUZs6OCoLpG-3x18y-uPnvTKi0VB7QwvZuSjaGEfu4Rgazue9eFXEW8k&t=AQLDT4PJI5sB2wUiKVw"
         },
         {
           "ad_name": "November2026-Harsh-Gulati-Overshirt-MB49-Video-UGC-Dark-Post-V2-Closer-06.11.2026",
           "ad_id": "120250339264580298",
           "adset_name": "Pros-Overshirt-MB49-TSQ-Broad-Videos-05.11.2026",
-          "spend": 6635.52,
-          "roas": 2.5909,
-          "conv_value": 17192.29,
-          "purchases": 16,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLSs4N8DCRBypi_mbAHT4BzrvwXqrh0to5KbzZREZyJk514z21enwUpmMnGpWNlFu769dAQWpk5xg-1olUMYjSFWB2RsDPUkJBaVHZ3I0bSOJ__Y4t5K2PidVqh8ixCgifPCpYHUc9HH-S-ApXfDLE34er8_DRrUGGN3_2tKq-evlvG-a94EBEPCteXg0N3if6Qqy11D2neG4SNOyA1WkiDZIFHMApmNlkfZCxAXS4uSj46EyeDDMq3HG1sYAJoEKP8nd3D3swHMp3aZ9Sh9Tlx27U8YGNjUH0wJcoaiMWxJeHwkPzbz-u91s88Rq3bzoVU-LgHUt4zaEA-cRjU_oesTZa1kqwg3n67LIoHW1KdSHUhPXwr2eF1IQE1HSG43AVuPpZzKx6SU7PNdxeU1or2-_uvsMdKHhcaCBhY_D6gfKcmOtGmshMCpxYlCjCoPow&t=AQLXzY4XF3T-5xSRAuw"
+          "spend": 6507.53,
+          "roas": 3.2819,
+          "conv_value": 21356.9,
+          "purchases": 19,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI7WnvahpRi3q1nPZcQMWnL6j1wbFWvBDxWiCuO0hRkggg9iGzEiN9_uRhFJuVScIqhn6525uCS33QkFsE218ySlvSeDR8NkMM-B8fIuN7XyWoRVEVDwHVLiq68wLSkAAXCkBz7XQD9wa-Gn8fkfNhQxRk1olUN1_K4Fm0IDtFmT9fJW_RLa0EB2v0lHMg6RPVd6hK61PTwmVyXcrQPLe9sUC-mA0pKVvBF8H9WdSLBZcBqNPDfoXl8VKUCQflHwvDq7G9QDOEJ9b-F2XVSYFCFmQeTPJh7j4CjwoGhR5mBXkuw0XTd1qcQx2ETRIQGRiO8PmNkr2Q5xaemfTpYiN9c2erLeK48OUqUBDb_TRgJ1d49OGiCV3gbuzZ00-y0ixi5vAnFph9nRfbP20qlbdS0hAzguSDn0ft4afbWNuDnGFvvON4-rmMsF0mdnJ1QCbQ&t=AQL64ZsdHlCvHOx3514"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 1,
-        "spend": 1369.03,
-        "share": 1.6,
+        "spend": 2057.83,
+        "share": 2.5,
         "best": {
           "ad_name": "December2026-Tejas-Aher-Overshirt-MB49-Video-UGC-PA-Direct-02.12.2026",
           "ad_id": "120250777832220298",
           "adset_name": "Pros-Overshirt-MB49-TSQ-Broad-Videos-05.11.2026",
-          "spend": 1369.03,
-          "roas": 0.3776,
-          "conv_value": 517.0,
-          "purchases": 5,
-          "date_since": "2026-11-27",
-          "date_until": "2026-12-03",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLr7JZFXeG0QNSSIBlHHpbHDPLd0ChA3GlYXoyJfo6Xz7vq7QLfjWReGf6cWoJbWOgAo49Wvsjlt7v-40LcW1AIZt0hHgLmbb_0voLdyqPNBs3u2eRvj5YeKeBL_9ThHgnCYk5GtX2hCREen0hERw1MjGT4IvA-xF6HGWq10h0NiPAdKOl1LUW14Zeu1lbDwmvMYkcusFL7RfMy7SPTv-FTorsgC8QDBatvgxYkOGjbYo0vVGzzC-r4wB-k2u_Lc7s0KVBqnibjbhQgP6t-viQvoeZaH2gD_fsVotuTn-wQk6x1UMRnqkDZZO-G4ZFDqmOMQSBLCqh0qAPfNG5vwN0A31mBJMFv8Ff2HS66XRNiGrGnL860gi0MlLYo2kmFQfhMHou4boqGqn5hsD7o8O5S7V-IhONCwtG4haK6sKNhf0EQlevyl0Dzbc9eREpemEU&t=AQJkuhZavvljnrZD500"
+          "spend": 2057.83,
+          "roas": 1.1656,
+          "conv_value": 2398.61,
+          "purchases": 8,
+          "date_since": "2026-11-28",
+          "date_until": "2026-12-04",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLYIa4999aWgcey_z0zb0sI2K03A8leFUKp2o0se0qYRmQjpiuE9SyKqzUvkODVwEtSlXlDKm_yxWZpTxfmlUBULfU-PmY3KUXeiYGhPcbWmkAuAM1yIPk0XkNannuoITLZw97MZTVnNGtC7KwGy9MlhGz7IEloe0MHV0fDR2Tl4wdPjmakyV34y96emL7x0fpjQFCMQeLdKa8e65QHZQUA7EZgyrDcw2EBjueqhzeKnv8eFERg-z_HJnga5e5x9Fv6XERHdB9eai5HMPOP4WN5eVV8XKtP_p2Q7jWCEpoZ7kzUzEva_74merea8k1x60N9tAKfbDYomI3LAPqyXq-AhY5THrowC9NLp7XbjhGWBUw42iWtZLnQ14RG_dOcvwLWF9jwNl8N2pmmXhZGSW9o9XBrVgrgA_8FSdZUtsA_BuAEcqqIzk_KYE7_RSAL4so&t=AQJwvrVHMb3Z1NfGj9A"
         },
         "best_all": {
-          "roas": 3.7582,
+          "roas": 4.1756,
           "label": "NOV",
           "is_view": false,
           "ad_name": "November2026-Running-Late-Layer-Overshirt-MB49-Video-PLV-Abhinab-17.11.2026"
@@ -1872,37 +1960,30 @@
         {
           "ad_name": "November2026-Harsh-Gulati-Overshirt-MB49-Video-UGC-PA-V1-Closer-06.11.2026",
           "adset_name": "Pros-Overshirt-MB49-TSQ-Broad-Videos-05.11.2026",
-          "spend": 4839.89,
-          "roas": 5.0108,
-          "purchases": 26
+          "spend": 3169.81,
+          "roas": 4.8403,
+          "purchases": 18
         },
         {
           "ad_name": "December2026-Tejas-Aher-Overshirt-MB49-Video-UGC-PA-Direct-02.12.2026",
           "adset_name": "Pros-Overshirt-MB49-TSQ-Broad-Videos-05.11.2026",
-          "spend": 1369.03,
-          "roas": 0.3776,
-          "purchases": 5
+          "spend": 2057.83,
+          "roas": 1.1656,
+          "purchases": 8
         },
         {
           "ad_name": "November2026-Ram-Sharma-Overshirt-MB49-Video-UGC-PA-Catalyst-23.11.2026",
           "adset_name": "Pros-Overshirt-MB49-TSQ-Broad-Videos-05.11.2026",
-          "spend": 1022.23,
-          "roas": 2.8038,
-          "purchases": 5
+          "spend": 712.86,
+          "roas": 1.538,
+          "purchases": 3
         },
         {
           "ad_name": "November2026-Harsh-Gulati-Overshirt-MB49-Video-UGC-Dark-Post-V3-Closer-09.11.2026",
           "adset_name": "Pros-Overshirt-MB49-TSQ-Broad-Videos-05.11.2026",
-          "spend": 877.31,
-          "roas": 4.5489,
+          "spend": 675.02,
+          "roas": 5.9121,
           "purchases": 2
-        },
-        {
-          "ad_name": "November2026-Bheirojit-Overshirt-MB49-Video-UGC-PA-V2-Creative-Cult-15.11.2026",
-          "adset_name": "Pros-Overshirt-MB49-TSQ-Broad-Videos-05.11.2026",
-          "spend": 628.79,
-          "roas": 3.335,
-          "purchases": 1
         }
       ]
     }
@@ -1916,29 +1997,29 @@
     "name": "December",
     "ym": "2026-12",
     "summary": {
-      "spending": 23,
-      "spend": 68242.21,
-      "share": 2.3,
-      "roas": 2.8673,
-      "older_roas": 3.1424,
-      "units": 136
+      "spending": 30,
+      "spend": 116091.7,
+      "share": 3.7,
+      "roas": 2.7956,
+      "older_roas": 2.9398,
+      "units": 219
     },
     "tiers": {
       "scaling": {
-        "count": 1,
-        "spend": 10457.35
+        "count": 2,
+        "spend": 26726.6
       },
       "early": {
-        "count": 9,
-        "spend": 41551.01
+        "count": 10,
+        "spend": 49280.9
       },
       "proving": {
-        "count": 13,
-        "spend": 16233.85
+        "count": 16,
+        "spend": 29412.5
       },
       "notworking": {
-        "count": 0,
-        "spend": 0.0
+        "count": 2,
+        "spend": 10671.7
       }
     }
   },
@@ -1946,16 +2027,16 @@
   "card_min_spend": 5000,
   "card_min_cards": 3,
   "hidden_by_card_floor": {
-    "ads": 155,
-    "spend": 225122.05
+    "ads": 167,
+    "spend": 244869.77
   },
   "audit": {
-    "rows_fetched": 1888,
-    "rows_this_format": 1125,
-    "creatives_counted": 255,
+    "rows_fetched": 1974,
+    "rows_this_format": 1175,
+    "creatives_counted": 270,
     "below_min_spend": {
-      "ads": 832,
-      "spend": 67710.26
+      "ads": 867,
+      "spend": 70241.69
     },
     "ignored": {
       "ad_rows": 0,
