@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:48:37.345166",
+  "generated_at": "2026-12-11T20:01:20.073121",
   "lookback_days": 7,
   "categories": {
     "5@999 Cotton UW": {
@@ -8,130 +8,130 @@
       "group_emoji": "\ud83c\udff7\ufe0f",
       "order": 11,
       "total_ads": 31,
-      "total_purchases": 1419,
+      "total_purchases": 1718,
       "group_summary": false,
-      "total_spend": 432015.9600000001,
-      "blended_roas": 3.158458682869031,
+      "total_spend": 514714.74,
+      "blended_roas": 3.1478944045783495,
       "top_ads": [
         {
           "ad_name": "August2026-Good-Luck-Finding-These-Later-Cotton-Underwear-5-at-999-Static-Creative-Flatlay-Internal-11.08.2026",
           "ad_id": "120248790863740298",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 111815.39,
-          "roas": 3.7772,
-          "conv_value": 422343.61,
-          "purchases": 435,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIzHHdwuA1uy50bup2HhxYfQI2K6RutRLluz0lGYe9CYk6rgG3IaK3DIppWewShGSobWeBcxns3nkD7FRnv3uFeXZbldge67DqRakXWnOO6NmHZOwjvCjo-oRmvYCfrQPxqZM9d-8qTm3kwxTdF_QEMLdKwSF67sAo94QfX98H24payVj72XrIT8xbu-LzyYGxxeAtQc7iClAz4yS2pKdEHupwF1HgaDpjhj-MEF6r21UQMAwlIE3HYUxqPhVotB1XZtkEzvtWehi-1NVIDUS6anxcjGyvgvcNW95uj6buSgU0v7gOXCNuQc9Lju84PUKRncV-1ub0whmOK2pOI1n7F0hD2IMZ2yinQeYZJi3H8S5Pi5h89I-GUV92WIjp77jM7H7OmIR5mnaajvOaZQh5Bl-78Bk_LDF-OA3ra3MDKRjPriWdGO8A-b7nfJMR4_Co&t=AQKvu_HmVvc1IF3Vo7s"
+          "spend": 132941.58,
+          "roas": 3.7297,
+          "conv_value": 495835.8,
+          "purchases": 525,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIb2drynisBkfa8L0Ha7BLo1hD0xcd6j3fU0O2H1-gQfgxSorOIJeZnkcWoPpgwnuiaO5u1ukGG3kiwrk7J19bJqX97ZDC7ZA1G11Ie7oWTOcNzr104PBVCG5Xow7APGBogvaAI8mLHtJz3NZ8RRpPtE53MODBkq2g640Mum8fHkadFJ_7Gtv2lS0XqO-zgjF65bnjCHOyiFYulrX1grLWb_IepMYUHa1l_hVAXEon-JMizGRk-Ma3aAdSNV7nxPCRvWzdmcm9j6Enq8BKQwllAsS2oVZUlr3F31VvqMobIFXZKrRLCFTbxH4zPcQ8yZmmdIq1xT5DM3wS1tclYc_5BNt6lUM5uujKz1uh1eVDCN47J_oWmNy1OJQa1Z5q_04fCl4EO-igbtTzI0MkOihPJ8LYhnfmx9Ri_52Kb_xADOF2dQAPGkxFbyfjP7BTI4yc&t=AQIoTkqtzGwteeAlI6o"
         },
         {
           "ad_name": "November2026-Stocking-Up-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-24.11.2026",
           "ad_id": "120250636783950298",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 66318.27,
-          "roas": 2.9692,
-          "conv_value": 196913.8,
-          "purchases": 203,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKFtazaOKx6cxv-PhjW-yfA53gl46vi6-jzvwelHNgiBOaDPV30TSLfDxGl60SomolUmUEwgjMcLSiy7voBemU_kxYQbR8Vqg_ndam4aylOKV4YOAK8UNw-GjOS_JAtFLyLl06CpAmKYJJ0OXr-IwcCdwtbvSGMxomI4nDOOKTz7ejmwz2EU45iKXI4beuhwer89KDMWa-lU2_FuEE37P4RFeGGtUAf9Mr-mF9E8DF3Yk0OoO69sq6rwp-L7fGoYLJNaTE7ggo8UXVkkhkOuxS0K8O78t1dQVqNuMNAsxgCdrFzq-yO-SM_MnRVpAUgJ9Ntaqj_Ex39asJBja39CmVvym6jHX3g-Gjg2_VJxuFAZiHEwUI6pp4weMzU3KHX_gyJJ-ElK-9ABvcSuR6v5JcAkeAYIAA6peSxQQV3fAx4CcH9kxNnSXvWqWp3hBMPYUM&t=AQLs6XoJG72UiqByOt4"
+          "spend": 83689.09,
+          "roas": 3.0285,
+          "conv_value": 253449.23,
+          "purchases": 268,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKtukPjmOrpSrM_atqpdv_tIyouuCNBTgqc3sQ2qLrCUadRKuu4YQ0-4OUisC8KGCt3aL-fkmLImjrP_I-Ao2MvGRpUNAe2PCr_yzWZUPUFDA0Lvx26lc12_MhDa3WQ36uWeIS_FblDh5h90Uw86JzD6lYjL_Nhu-XR_yIdXvZZKymv0_BQViIvhQWxHFSkPVVsYxDOT0F8T-cnxuaAYchQ9Oz1O6sDFJRQnIGw0i8KGfpBJSAus56TS2A_UBLG6BvJbfHaUcIaavuz0bCvfbi_VJspI8mXdAKybf6yYC3GjYES5YZpsc7g4GpfxxyBCel2NUKvCteN9C7dNJZH_mzdOpnAaK-pVfPfjoHUVnnixbkTAUU0MYcLHTMi72HFaMprpuQbxJbtrEylpURWpDkK_n4FhVTgZEwXaVqOkiEgm2yq9Wx7QfgIjkUPMMayZH8&t=AQJ-fvWWoT7zfYtNEyo"
         },
         {
           "ad_name": "October2026-Your-Week-AI-Cotton-Underwear-5-at-999-Static-Creative-Flatlay-Internal-07.10.2026",
           "ad_id": "120249830799930298",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 34497.16,
-          "roas": 2.3813,
-          "conv_value": 82149.71,
-          "purchases": 84,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLjm4Ei_VqD9E0KMmW8Co2XNeht9IR90Ck25HVOgDHwXRGQrnPPIwWtn9NOgx2sYefe6h4mztt19083_rCbiXdDedCOQ4dIP0_n9_PG2hivPZ2cQ5PB53xQbcYYX6VolefQ0hH-4Z3yS0yFH7qHLpqLLHM2NvlhOM-xLUMieXy0CWW8DUWAqoG_2Q1dMeQZAIUX0gYJlYveY7AYsuS6KUrgUUbZjUsxCNwlFHI-eHUvZFh3QkW4tzhoqUca3oWThvxBRO3MAlKM9uzdn4BDuFyGYfuprwAibMa6KLGQlg2uSMLkstadCVy6YnASvPqjv92ieRCuDZXuNHUA5Mea6X7GGTllxcRnhQpxO6H1Wa3buGauQ4nb5nOMzoAgv0Df5qMbojOiZ9qUBT4aExRDaZT0n87Mp4X_D1seYf7r-PrbmGOCDNKvbBcQNVX8EwKytKI&t=AQJdBa6ObXblZBvL2Rg"
+          "spend": 41949.34,
+          "roas": 2.6041,
+          "conv_value": 109238.77,
+          "purchases": 115,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ1SeKzx2L0qcnnqBLR8oZf4NWMHqIyuGF793iXizfPVrRlfTNWbzyaaVC5xw97mbjvRG2UbEBZUIDYMtaAtH62byaGpdBrL92ntBl7KxIR0uf18RQ3seTnMbno2Pwu2PruGYOgBuHmG_wujkDZ8_Eqsy_fAKvQJaDe19Nd3Gnu5I4k7LBeKaMB5kF3QtryjfYqPxe21rO41mg_rQaiJ5Sy-jQPZlGgtuWkh3QnPl3df2xQHybXD-HTEXRiJ4xEFynlKjD2HsuU_mr_Be8WmWDFWxE-a3D8Lohr2nqBkh5HMkAGSgWBY3_WB4vp1QCitJQB6QPrKxr82YmfUYlgw8uZr6fOimLCUmr3vec5GSxmZuUuXjWgKpiIcA1UdXHkkFsxfrIehruRIC1rUltXq48bsFxnQ1-KUmXbRGwpuyBKLB5JkTarudoGc7F2t9meQtE&t=AQJFqhVfpq4HC2J7Njo"
         },
         {
           "ad_name": "November2026-Dont-Let-This-One-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-16.11.2026",
           "ad_id": "120250507304080298",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 33475.31,
-          "roas": 3.0997,
-          "conv_value": 103763.65,
-          "purchases": 119,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI4GB75o63T5-AM8uTQFCVmswglMX2x3eMqS3dxzyAsdV0yKUYpozgiQ0JKCFePXc54EQM5FiNG_6wZVVmvLp5MDicLMMQumilv7YQxAMnVq43nEekx-Q0VhW7gebswLtppn7v929Jl0JPoQEiVPGmEgMX99_MWHk2JZao-OFLbVqPki6ln_1uC5n_I1Vw3fiYTvnwQ0qmULe5TQ_90AR1UXegdiJQHHzVQQ49U3VgNty_kIELlgLEuxQbZKHfoFPnu3k7nbIU255VmfKTKMR5tSxQBQC0BdXMJjgsClfdG486u-bGKL2DY0tn5AM2ThtkPRtr8M83rQHE0D0KQ9m2uQaXf4Rrpxy95KMOBqcKQSnE6soPq4uw3FB5Hgrh2OCBcobyYs9097dPJGU6dx3W7JMBAWdR-TUvQemGzHpWv7jS6gKqu3_LQgKZsu4HYa98&t=AQJrysvMU_PaIozWFwY"
+          "spend": 37607.11,
+          "roas": 3.1417,
+          "conv_value": 118149.96,
+          "purchases": 134,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKJF1YPsrSf0XpcsqNYatVHYHAI1SkT1sXjO3Rj6_UdHrRDRkezEkuZTLHrCSrhBjdAdNlKKejJo2ZvwmO-NLwE6h58RGRvKxRkZy10DyA8Hn6hSKzFSP5GiqiobMhN687QmQ2pf0rJF4vpz5AZiA1IDuYVJyrJHISPupM3j2LcZyiu8xYjsqhpLM8UtbrDnAXX6JkOCkIP_oD92a93lFi2_uKUjDDWU7Odab1T9ANNGhjdoZQ6QuBbh_KAkbDxGqSY1XyYe8j7b2GGZnn7k-xQ3iova1TKyDgBPa1rBwVXj0-xDN9nIIA7huBapV6OjH-QAfx806e32ZV5eRd9DLzjPbrnz76vnsiAr2xCbtb7j1SCVFs-E2rIsMuhzUtN2vNWXG_eyiIJpn2StWRjYDK13CqhUnhJtKeqkOEq2D6XUyHNH9JU3vwfY_j9mrFVgfI&t=AQIX10btWg16w9z5dUw"
         },
         {
           "ad_name": "October2026-Almost-Too-Late-AI-Cotton-Underwear-5-at-999-Static-Creative-Flatlay-Internal-01.10.2026",
           "ad_id": "120249746563230298",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 24114.81,
-          "roas": 3.3867,
-          "conv_value": 81668.95,
-          "purchases": 76,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJVuR4sp8KR3PM_smji5-PlYXsM88fyMBj_bYnQzEoNX-XPLYcf2-JdLdiAWeajfJ-S-wY90ohwXdIAITT_fjM5MzQ2a_UvA64OHcb7t4hUB7GAL0kfdQ8qTKZmSc15Pk91MAd-yxGgADuWwQFLQly_miHZBeiSW2wKZAPq4oIissJhgKzt3iziLQK8n79xgzSHkUeI6zzFHTH1Phszl76mZALnL5f_YkLtMzp1G7PTa_7sUy_tp9r1M3LaWOQZGpXYNnLVOWVv3QBoW2LlXYUV8Du4rUstI-xi0bIM6-Qce86KoOaM_-v3P1i2iIG-801Fwxi_UmQjzQ6O3xyCQ6Pxlh1Z5SPW26yBujkuZZpMSWotYJ7mK1nVm1uzXt1ZE4ih-uk3tmi-fq8IyEPctsFgVOAT2_IHLu-mT4fr2CUYo60gjN8yqWGhtUjt8x-8rGQ&t=AQIePo8QAJx17t0HkBo"
+          "spend": 31537.06,
+          "roas": 2.891,
+          "conv_value": 91173.04,
+          "purchases": 88,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLIqbe5TW1dkh9JuAw7Nto3qVRcaUPLY7PjkACUBCn_KaJKIuue79JImM48o5uK_KTL6w8VlpvENgBujtnwufKSi6KvgRpVogZOmhMxEHwUgGsu9Fl2kWWN7Zd_IT5SFlqT4WbFHOVxwnxRMuInmP_jEpNreg80HSm3gzqEpYOlYPqVWoYA22OrQLoy5MrNU5mshJSQr64tGCRJLJxodwhUia0oAXEUThx1OkWhN2sqmAYrRxlNr9VdTYLB336l2TU5pGB_gpC_EwECgDNmNXgC8-bsHoU9D4JIu4fbG8cm32SsAs4mMD07QR5zVasQylQ_nIndzDwQ_slJmG2w_9eM30ju9BOpCiu7_x6no3nrEQA3rA0RmsZBUkZpjrHFKM0zZGpOi2v-ImE0-M2vMOfAjX0Gkmw1_JW6UAUliTtIhpjfHN6VaLbIHbDk9l7EK_A&t=AQItA9oyV3ByjGqdQYY"
         },
         {
           "ad_name": "October2026-Sorry-But-This-AI-Cotton-Underwear-5-at-999-Static-Creative-Flatlay-Internal-12.10.2026",
           "ad_id": "120249897380390298",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 24108.52,
-          "roas": 2.0966,
-          "conv_value": 50545.85,
-          "purchases": 54,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIJlHohut5N42kkTHEwqcNb_osmOTatiAvXSy_sd3UUAHOTpXi17l5vHEzS-U7_tMJSYsLyaYLBz2DpXF2OdwhLG829IDNPMp-73ufyCqHrhyry5eFpsIQTALdTjRdyEYAzUgoMxxrJwn-RJS50vNMxz55sZ523aIpjLmJD8Y8Ps3IXKqDBKmoaRdf-_j7cZOYdaGQuvPPH3fIuDYxlvr7TYlFa0YxIsGXZRczvx-NP8kEDBANmc2ldOBE_DRbh4k4S_yX3R40PZZWEkM_yLxQOZ0SbbychtuxyYjGYfWRUDLZmY2sfJY49cCdYMG87_0eHn1Wq0pS8RBs-Sj-8e3KQ2xkesaXrJw6aXl1gT9O2xayX8Ze-RlNCm5n-PUmntQSpEiw8_WOd7NOO4BvtEwrkkgq_xcvFGGz2AMU81VUlWTMIGen9Zlra6ywCYG0-3X4&t=AQIf6l5N9XQc-WhDW38"
+          "spend": 25166.46,
+          "roas": 2.174,
+          "conv_value": 54711.86,
+          "purchases": 58,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIZJQlUWwTgHO7g5Bj70N-fmdLrJFKlysGmzSeWQM8YwNyvRB15gDdWI4piGPi5Ef4i4MlHu24477CtvkoT8b6ZPDwaZX_ApI6lCs8g4yr4jA-0UFEatpAeSceaivX5e202UDAgJEsRcIPzMf885tFKffykD-dibYHrU9rHOB-Ly5NgZWqY1OoWjRqxhs7HB1qs61zA34PhtRPjTO2yHyFZgySffsBw7UT8-g0EDJJeHETUJj-zhP8vSmX1zzPddO-0R1q_czsur8wyCSfDma-WpibfmRekMM3KNv968UqsJ4GtEgdK_dZLk15wfK9XymjyWc2sncjlj2n8lHcQwKAO8lIV8sUE9mfASLQkm-KSRnaEiAz-kZ_OLYftjP-6Iwv8VjeQrNHSxFPGLm89qqPXEfQQUMnPEPKNK2z1TtHwfJw8wguwXERKfFT2uoEEmRg&t=AQLOv70jlFi-I_5iP9I"
         },
         {
           "ad_name": "July2026-A-Box-Full-Of-Comfort-Cotton-Underwear-5-at-999-Static-Creative-Flatlay-Internal-07.07.2026",
           "ad_id": "120247740860840298",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 22025.78,
-          "roas": 3.3651,
-          "conv_value": 74119.57,
-          "purchases": 83,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKngxfYo1KYX6ZqpGyuUis0AUXyMNM_Uq3kWgAAlQPNa5BwEpaJxnEUdjDptvS3xO4ljOWiuOBIhqEmcUBZ0DCahgREzZSHn-CEjb6PKAZNmLdLDNPEYB7O0TE6q8zX3iBjhwVH7lwOzYD78H7erawnEdbLwzlv5asqpprINJj8Xai3hl_5pq5clDFQTD52kNgetlecotMwQE354pA1e5vXFNNzlgEQbGHu7cxrwXVWyWbxCjkBzzPtPGPZW7zPuiAzEa7EJ86RAvfWOZqNVPsOeKmCW69mc8tM4103foGVEcCr6c_jqoE3B79GvR6zE90_oBqK50vL6vBdCYsCaDyIGhw6U0PIBFjZHTCeFBkSK4b5UjgLvvm-WSckwiS14vCpKcDAC1VvuzgujCpOpqmPnm3OIDv9TxhHrnKNOQlu6rc6Lv-BXfFXJHGemOS6bw4&t=AQIZ8zDjBphYwUjJ91w"
+          "spend": 24933.71,
+          "roas": 3.5076,
+          "conv_value": 87458.38,
+          "purchases": 100,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKfxiTGNODT6cEh2mqW_vgXK5GYScSSCEkDR8Sx06JcZwH1a9-nLeBfvFLHbP61_sknXYmCDE8yK7I5_bZGPrYtjKX1vbdHlQh37wQyeACwjHzqpwtxGbQ1fpSCUJfip2t8c78flhirLdXddNaQVI1RAtWTrm7RcegJ-BZ5f52TjTRIvY3j60xQViRNfJad2dCKdcmlLZAHYW95sPS1dNFEn0npgxOvuPz_a0uExj2ZDBg2TyrFsuD4dixHcmKCdoceM143HphzvMBjYMQcW3gpDC0npag2gya-lsYeJ-sDIknDxeY-ty5-t_2ij416QxaPvJ4Zx6SxMl6cSXktQ3fOPXddKqT_3yLQ698W5475NThF7uULzscnwYzczcfN1g6sY8YcTD3aMt30enGZQGxLnyWOB8UN5rBCpNGg0NFOqDNKG4-VOHzWzhtr79p1jfA&t=AQJFkJ6SABmhi1LHWIE"
         },
         {
           "ad_name": "Pros-TSQ-DPA-Undies-Buy-5-at-999-Carousel-10.03.2026",
           "ad_id": "120240473005380298",
           "adset_name": "Pros-TSQ-DPA-Undies-Buy-5-at-999-10.03.2026",
-          "spend": 20455.06,
-          "roas": 3.1516,
-          "conv_value": 64466.33,
-          "purchases": 70,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK78_paiJE5KrRVh3DgWCYBzr3BaNx7lLGRU1JVQrvkVwF8a4WhzEAn3Bine5yybdTEVJzzz_SZ6GCCL5exU1lv0wCkNVWVe1sHghprnzzPRNOUXpREjaBXLyP4WzP7xTeJEZ-OgjNHMKYJ2DNdCsrPPuwy_PoubHIWUGFrKIqx2ywtSRA2YFKKJVYOb34qmHCh6kuGpoja8V_sLB-4D56l_51exvz4nsg_KJ86Z8TrGWvsCGCp0Zvvx9NkbUUV6go9jCRZwyNBVNRqUm1rjBNqkIMO8i3OGchQmcL3QBeh8jKx7LQXrRa_y96VdTd1sWLSVpXgd_OWSgJE3F7AQ84k8TFdMAs-4PBgc69BmW1UUSaWomcy7pzQShb2w3FgXKRnxfOYQTqOyH23XvGXyoJEXWU18SbQQRL5y13uTAbFISpMKHpRQY2YLGmETVKRlHc&t=AQIsylocfUD6DeBfRaA"
+          "spend": 23023.13,
+          "roas": 3.0657,
+          "conv_value": 70581.27,
+          "purchases": 79,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLCPTZl3vLYu19ngl9PLUpYZm2KoIAJyXjWwWw-8oUN4g0gg_rJhwq4B0DkdA1sk-vsmhLwUgNSgoe_fTPKyVdh2WVTHb05yjnnr6K6zDwcIQOnylGxa_zzVy-RDy3udBOzxkw-UTHZPIV-R1bG4Jp6YgNQ-JAfc2mgzhOLEKk_2hlXmvhlsDM9MC9N1r9tsBmn1m37Aee3iXhgfbAesE74bT7Wzui9OnDfYxi5DYVlY-CLZC1arN3r7vtwUMtM7Mp4nKdQsbQ01js-8NXCPWN8vdhuqImIaW75W-VXZ-GGGOfbIwmn4WkTbJhw6e3abI7jrvC5DRRyAvBQB1SHnVEhWzCB0S-euKh189V-zhHra2Jo3KUgf-kybfduvwvhHa97H3XA0Ah0WH-1NCMn8YGfrxjHpM_hIdEUeMf_6TeZZYC-Oubobt0yTmdblRoMrhw&t=AQL-AvtYndWfjpb1QWc"
         },
         {
           "ad_name": "September2026-Last-Chance-AI-Cotton-Underwear-5-at-999-Static-Creative-Flatlay-Internal-18.09.2026",
           "ad_id": "120249533311620298",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 14228.22,
-          "roas": 3.0819,
-          "conv_value": 43850.05,
-          "purchases": 43,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK8Ab2k69etrfau22NJjB2MzQL30XyJLapN6FhHCkOKybsZ5iie80Bk9HJem6PCj4CuhekVI-utyO5vNF4QbAQGgHbC6Q4rmV8lnE8R6DtNmkw3sXMIoMdd8VT_COELto3XItTwZnSXZPLbc7Wqq6he9VnVpUr5-geqSzQnyJb_NWHCUEdL1dORVLm35SdLebTiqmlUuTQsP7VatpQp7KQqavEP36AxxEYrrGHJ02zmIaWVAg_AotW1J6hOS2TgiAw9fZFIW6ZOj5z1RuMWsr3wBhnQsthDOQlWfPRkscey595bn9m6e-rhWxZAxsT-CVYnDZc5plxxSSgTiUyN6nZNpvkbM1LjkSRnXppQOHzRToI41zBWlCWbcGpEO3JjkdUJEHGKKkHDYYlHRgXeuuxtg1DS3YN4KDjDycF_anuvu1TW2IFjB9TTk3MDW3lhyqk&t=AQKMLuiAndeuv4GkJYE"
+          "spend": 18676.95,
+          "roas": 3.1987,
+          "conv_value": 59742.09,
+          "purchases": 59,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJmaugPt2yfg28J5rjcTIva4h1-nBnVWsUR1ID7PY2-zkSMWXYKEI07aSJMytlFi6rbJFiroqZTqjJjLMF4TsqKjTkpsNNyi20r1MsCiS3iXxmEtvD_aW9AHs9yIK6lAXV60wqyqBgEPa-Gm3v2x8OqIoU4r56pfv85JgZgDoBuwqGndcFdARjTxcysls6LNUaSmz01rKnq_xO3PX2v8VTK0sHNu-oQXutgT5gSgVxiU7rdR5uuIA8DJR_HxmnWz0tD-0dx4pups7-1b6Z4Pw917uXoylT8_WnmvI-EPelq_eVXd0XVP-DvXSP0gEdWFVkImDRyeRIgohTxohdSD4mwLPLmR4wqQtY7_IwdQhZ7VigWVJlPA9flK1-D49O8Yax1GO5T87WLhRl8D5WQuJdCZtgguwKUIC5aqBp6wvAGNX0MJ_EdgiHJOy5ry8yZTLA&t=AQLA3nQRbpgoL-RZr9Q"
         },
         {
           "ad_name": "November2026-Box-Full-Of-Good-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-25.11.2026",
           "ad_id": "120250650403160298",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 11489.12,
-          "roas": 3.6244,
-          "conv_value": 41641.16,
-          "purchases": 44,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLhICzBklNVME_cgwz5s5wU2GVJEHW8UbdHHUZKJaGEOuPQV0QBCXdi4mTkuFA5mRxahLRfjhwm7UtkZmbXBwyX1Apl6qTv7foRN8vWT6lQMqriYAIjQUhmezTv4zm8xTANMu-S1fpFn-CKcKEY0mJ3_SE2UTIR-kbjWy22tzKo0KO5XO_11QJybVNDgG-A26ft1kBv9iq0brwgNhBUSQz7ULDyLJyC7rRYfCemRsYD83EZ9BExuRHt_yVF7TqMdDNnBnNcvBDLK2xFB7dbn8Ec273pv0rKugeDkP30eCuK25Ph6jE8-SJNUUZrMxJEvWbOhlo_0J18FCkWFJBhLiAVc-pOt2LsBq9Wk6t1Lai34Guef6sgsA4_cJUhOerwZv1wsGkyN-EfHPvTNh1XaR4_jZvUR5CyKC4pHbeTCczJnCk3C3gjyvGioqnzXQSQPdg&t=AQJFa8dQOndbRgd_1is"
+          "spend": 12852.55,
+          "roas": 3.6809,
+          "conv_value": 47308.84,
+          "purchases": 50,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLUk1MkRbWSbtsSXPWiVl27k63rNZdwf3Xq3kIRY4njF70bH6aPLZZM2voxMdtl5GiPA0FU-244a34Byo4GdZpuRWu_aNJeexw4nT2VvNCYkJsKYZivVXOOVhhTE8Th1goMnKdyhwW8NKyTQhVmwCdF9313vTf1tFQ_IuCTrewd-Sqe7kkYSwWnY9Hh_2lrOT4VdbS2xbHL2UbZWbWlDC65YUKt_GGTcDTgfFHX4RUXVB26i1BZylFvQWIA8l4JIWA6maCDCrE-tvlE9olBoSx02VN3fNs3ODfEeQcVL6a7gSe68eJVlGPB3_zmvNn3RVy0lICNJUIy9hH8HjMenc9K9BEXc-cfkefgNH9e3jLKTMFhryjxPJr1yNvsuUYkV1IAkr8pdYE6ddCsfR-nRvWQoiix-gHN_X6eGZX8gkObBXr1qn4PfsnMM1x03Uqf57w&t=AQJafVGtYySGTEFybgc"
         }
       ],
       "month": {
@@ -142,7 +142,7 @@
         "share": 0.0,
         "best": null,
         "best_all": {
-          "roas": 3.7772,
+          "roas": 3.7297,
           "label": "AUG",
           "is_view": false,
           "ad_name": "August2026-Good-Luck-Finding-These-Later-Cotton-Underwear-5-at-999-Static-Creative-Flatlay-Internal-11.08.2026"
@@ -152,100 +152,100 @@
         {
           "ad_name": "November2026-Skip-Now-Regret-AI-Cotton-Underwear-Static-Product-Romance-Internal-24.11.2026",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 3542.08,
-          "roas": 3.6697,
+          "spend": 3933.07,
+          "roas": 3.3049,
           "purchases": 13
         },
         {
           "ad_name": "November2026-This-Deal-Wont-AI-Cotton-Underwear-Static-Product-Romance-Internal-24.11.2026",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 3469.24,
-          "roas": 3.4333,
+          "spend": 3894.34,
+          "roas": 3.0586,
           "purchases": 10
         },
         {
           "ad_name": "November2026-Youd-Have-To-Be-Crazy-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-06.11.2026",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 2534.71,
-          "roas": 2.0949,
-          "purchases": 6
-        },
-        {
-          "ad_name": "May2026-Text-Cotton-Underwear-5-at-999-Static-Plain-Text-Only-V2-Internal-09.05.2026",
-          "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 2130.21,
-          "roas": 0.8292,
-          "purchases": 3
-        },
-        {
-          "ad_name": "November2026-This-Is-Not-A-Deal-AI-Cotton-Underwear-5-at-999-Static-Creative-Flatlay-Internal-23.11.2026",
-          "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 2125.38,
-          "roas": 4.3071,
-          "purchases": 8
-        },
-        {
-          "ad_name": "November2026-Salary-Credited-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-03.11.2026",
-          "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 1678.99,
-          "roas": 3.1569,
-          "purchases": 5
+          "spend": 3012.26,
+          "roas": 2.4918,
+          "purchases": 9
         },
         {
           "ad_name": "October2026-Dont-Miss-The-Brief-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-27.10.2026",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 1548.53,
-          "roas": 4.3004,
-          "purchases": 7
+          "spend": 2728.09,
+          "roas": 3.6994,
+          "purchases": 10
         },
         {
-          "ad_name": "November2026-No-Brainer-Decision-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-06.11.2026",
+          "ad_name": "November2026-This-Is-Not-A-Deal-AI-Cotton-Underwear-5-at-999-Static-Creative-Flatlay-Internal-23.11.2026",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 1490.53,
-          "roas": 3.5893,
+          "spend": 2436.97,
+          "roas": 3.7564,
+          "purchases": 8
+        },
+        {
+          "ad_name": "May2026-Text-Cotton-Underwear-5-at-999-Static-Plain-Text-Only-V2-Internal-09.05.2026",
+          "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
+          "spend": 2224.81,
+          "roas": 1.2632,
+          "purchases": 4
+        },
+        {
+          "ad_name": "November2026-Salary-Credited-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-03.11.2026",
+          "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
+          "spend": 2036.27,
+          "roas": 2.603,
           "purchases": 5
         },
         {
           "ad_name": "November2026-Full-Paisa-Vasool-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-16.11.2026",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 1473.14,
-          "roas": 3.1503,
-          "purchases": 4
+          "spend": 1734.66,
+          "roas": 3.2612,
+          "purchases": 5
+        },
+        {
+          "ad_name": "November2026-No-Brainer-Decision-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-06.11.2026",
+          "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
+          "spend": 1696.56,
+          "roas": 3.1535,
+          "purchases": 5
         },
         {
           "ad_name": "October2026-Your-Wardrobe-Needs-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-27.10.2026",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 1184.7,
-          "roas": 0.8846,
+          "spend": 1470.98,
+          "roas": 2.1849,
+          "purchases": 5
+        },
+        {
+          "ad_name": "November2026-Your-Wardrobes-Newest-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-25.11.2026",
+          "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
+          "spend": 1190.88,
+          "roas": 2.6745,
           "purchases": 3
         },
         {
           "ad_name": "November2026-Its-Time-To-Make-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-16.11.2026",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 957.98,
-          "roas": 3.1162,
+          "spend": 1008.32,
+          "roas": 2.9606,
           "purchases": 6
         },
         {
-          "ad_name": "November2026-Your-Wardrobes-Newest-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-25.11.2026",
+          "ad_name": "July2026-Start-The-Week-Right-Cotton-Underwear-5-at-999-Static-Creative-Flatlay-Internal-07.07.2026",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 936.64,
-          "roas": 1.183,
+          "spend": 693.11,
+          "roas": 0.4299,
           "purchases": 1
         },
         {
           "ad_name": "November2026-Your-Week-Your-Colors-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-25.11.2026",
           "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 553.97,
-          "roas": 4.5382,
+          "spend": 616.98,
+          "roas": 4.0747,
           "purchases": 3
-        },
-        {
-          "ad_name": "July2026-Start-The-Week-Right-Cotton-Underwear-5-at-999-Static-Creative-Flatlay-Internal-07.07.2026",
-          "adset_name": "Pros-Innerwear-Buy-5-at-999-TSQ-Broad-Statics-09.03.2026",
-          "spend": 520.82,
-          "roas": 0.5722,
-          "purchases": 1
         }
       ]
     },
@@ -254,124 +254,154 @@
       "group": "Innerwear",
       "group_emoji": "\ud83e\ude72",
       "order": 1012,
-      "total_ads": 11,
-      "total_purchases": 172,
+      "total_ads": 13,
+      "total_purchases": 187,
       "group_summary": false,
-      "total_spend": 101678.83999999998,
-      "blended_roas": 2.1723943742867253,
+      "total_spend": 109435.17000000001,
+      "blended_roas": 2.1365655118002738,
       "top_ads": [
         {
           "ad_name": "September2026-No-Lines-No-Show-AI-Invisible-Vest-MB23-Static-Model-Internal-18.09.2026",
           "ad_id": "120249537775310298",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
-          "spend": 36891.54,
-          "roas": 2.3621,
-          "conv_value": 87141.88,
-          "purchases": 66,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL4RO3vda0Z90pFyg7GLkdYcbTlr0e7be3M16vxoTmVcysVP4Il995qBQFOoX3qOblOjFJJ-_mj-IiSygkAqLE8XhcX2iib-g9fK3ishcCSXKuiYKCJAbhJWS6dC9tDZP65d_g9-ZVwHEh1Oj0y-teEho1U1_glz7cbch8EfPwFwLrzYviYuxeNiRhnW1x-YoskNlK8uzJoKCBiV2HMtuvw2dxHD2MrsgFClC-Tth8Gm1mGXyuNmk1-Od0cvlLj0JBa0XqPrNUVqUbaxZ17gxHQe78Cnm4RhM06Uihss7_wKxOEbiTarv_9VANbBNv_zeebhC6QhQwTXaodXfj9Hxkf5If-LohVfX15qrq0z8jstjkRIru9qf0AhVQcUlmcd8qskPFK50jcv-K3CsCNRKCSJqPWC6iWswERCF6-88c7qxaQbdxh25cXNNStKwe01Mc&t=AQK5Gf-kbRj9KHDa3Bw"
+          "spend": 36806.05,
+          "roas": 2.164,
+          "conv_value": 79649.73,
+          "purchases": 67,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLBhgj3RrzyqDkWYg5Cjq9nequpxAgn10733ObEVftMs0Jg5wSK1W_ShaTIqUq0ce8kEtYuwiuohwII4KfU52mdO-qxhRSx-ETsJvWewl0i6ZG3WWwAQsHYosajhmllrVRz7tUqDFfD6e1JMXOgaYU5YipB9C4vbGsre7HDcEa8LL233amhbpPl-TtJpcFvIfz6WKgXeosh0hzr1UDoTCNZX1miUtSITNBEQNtH-u8s1FzYJgUMAvEK4qjy13K1Xii5wLiylKidIOE_SQYbn3kbvxrFPKL8l67hphzyiaxdJ4xJ_GOxEJhGeK-kiey0Fj3Cd1ENzNrD3pfJ8t2IvOroUez8TfqsBC2DLmuwh44hfkd9VBoOsRzXcc8w5xD3cPLyaSadXuUK1cDxDIZI-SnCR9qb--RHB2yeBjs3WO2OetnRPnOUKbV4dx7gqv2Hf88&t=AQKQfhlTwMaDxT4bCz0"
         },
         {
           "ad_name": "June2026-Every-GreaTShirt-Deserves-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-20.06.2026",
           "ad_id": "120246726413020298",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
-          "spend": 20258.01,
-          "roas": 2.2387,
-          "conv_value": 45352.11,
-          "purchases": 30,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLQyTzcFt0FuWijdnI46UINm3gD5-FpP1h8IH6ypKislcstn9iWHIHJNKe4uadkfFrnPbD_HqrhNDYQjLCkGB2VBqkHPnz-XXQVzvHztEH6MRCy9DVWzxQEOGKAs8TU93vpwCjksMBcdDSI6C7foJyFxvZO68khBSERScMX6t-wafQJyK7cgWyTEbLHtGJz5CRRFpBniZpg6cyY2q1KIgU36YEiSJVZq5yI4QXdTLjOpeezU9v8pxg-UNsGUL9wnUSCEXthY_vI1a7daK8FM-gRPOt8NjrwBSOYmLXV8WOm_frAiAllgbmq8h7mgP7SLgZMGMSED3uiT2Ihr5mjxNPbQFLo3g4LghQXjpvjFXlsUDePW32-xnEi_tf7AcSfwcDfQeOs6cgv1jdUNYbW9WF5hmlv_T1pGyjQWE9auVOCrbBU9WDZIjyVRqC36-iYThI&t=AQKfySR-OKz_PErEOVM"
-        },
-        {
-          "ad_name": "June2026-Invisible-Mode-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-16.06.2026",
-          "ad_id": "120246453915280298",
-          "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
-          "spend": 16314.21,
-          "roas": 2.3545,
-          "conv_value": 38412.04,
-          "purchases": 33,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKI-lrkf_bAOAD_d06hZfidfL3u-daAx0bUZKsbMA8xCVdhRnNvf-2O93oq985aEhYuwnvSAD9WNbY1EBUeu3Uxd8icEGyLrXss6djbpnex1i8V5UXfG-1xO_GaQwrtQUZfTlk9QRi3iqefFMYAbRdaWyfvPoaIsatHri4p_pM95d1AUquba2jjrKWXxazkOWopsAlNoU8LXg6y0CXnWgpmoGgSwUMEFkf04fHex7XrpmYUONsUWHEPMsRncgEK-RD5qsLeUUiAyvZiUxemhSc_gMnKPkw_IjRsNIjxXBTzQuBz0Mx9y3T4drhx-pc_7VG75Rzcq5vpMYK6rZ3ayUfAczqAnZz8YNNAE_CUYVWna5enl0RFBELHQLwjBzZXuNoHBi35OLcSJ42WqukoWLjegWfy5pQ_0M-XscNtAQMDfizAYa8iMXD23zWag-f0oNI&t=AQIJrfSpZ4GWf0qy0vg"
+          "spend": 19658.69,
+          "roas": 2.173,
+          "conv_value": 42717.65,
+          "purchases": 28,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKI5B_1zXSgpJNhme9SPqDn7NWFFAeyVQwKYDFVkDKJDxeZzOL-RJnrpR_o-Tpp8zYh2QfRGzSyQzHhyfs6VsZzvYRnL-ySI04V07vMRLNJ9dGBViNE48iSDamXDc8Gk4dIS0JDKO9zSaoPTAN--7v9g4OpKJTb7c-uIVFdllI_zKwfatY3jyM3AOeF9iC8Y4ua45BteDf82lsp6B-RKIstDrLX6Ei0XzlrUd36YHe8JQ5bXhMTtS82FHNjzwFJfCcCPZ3MKz74oJFprmaXauqKVkdcROcte-_XuPZzEk8muBhr5eVY1AxInuovVlzly4gGdUqxOkBvc0t4qGtSjL7_rBb-hLI4aWBRjYmEGzeg3C0RNA40z7g0T5RPymFxLXbiCQqzd0XQUOHn4JEWDxWx7StBs1avQYWpdqNbGYitgzpZRq6Lzz7tKazW50E999k&t=AQJrmnBoS7cn1bz_iEQ"
         },
         {
           "ad_name": "October2026-Pick-Your-Shade-AI-Invisible-Vest-MB23-Static-Model-Internal-06.10.2026",
           "ad_id": "120249814573360298",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
-          "spend": 13718.14,
-          "roas": 1.9334,
-          "conv_value": 26522.57,
-          "purchases": 23,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLZSOmQKQmyJjUEjB9gOI4cKYPMz3ZzXfWNRI_DgqPaDTzvL3NuQh19MeaYWHpfoqcnzNLpSd83iSTwFWkKgQnD5RuBBG_JBHQjGMpfd0snQtUxY0FJsxWbx3WDs7FO5Wq0iPGiF5DNF1SKpxOju1xRBnKVjimXnXbafelDaooUwzOp88wrhTrmFrZpLRbLP0SIz37zuHnhXN_FeXkewbgxJItsWT7E3NFVs758VxjWgstYmWrkweOYtBAYc942ElQlLmE4nPN3ykq7WvmpE6sDsQ_iXY1iTk0EDGQYZRMd-GAchywfNgTmeXYj92pxRNWgyGPpeimMtNc37X6S4GekqG-s1Q52g99YNumQbOCPDI7FsruxC5B2lAdSdupMa7oNQnWW1EZrkF6Xi78H8p_4PhSeHDcUeF-bBKFPd-fmLGpXK9rqCwn5Sc7KNUq_Yms&t=AQI7UpLoHBSyhCxGAYQ"
+          "spend": 17539.24,
+          "roas": 1.8657,
+          "conv_value": 32723.75,
+          "purchases": 28,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI9qIGz08SotzGjtLIMIRkRkREKp2PcRFtaQ8U5kp0KtCdrOYbh2S3I_S5Xk-3mIBovLXDuVIyyV3-eekMZNA4lcjUWvoGGFGw_1q1vkpLNuEZAbwUQWfMVTcSvvQSWQuOIalpzPbA_oFBDkfFZZOG-19rD8CCeIuVUxCb92n_vNTei19GL_xE2-2ahtwlgVyr0-puOrMnxxxpn7F6bh2aTQUsuU-uy0kgMKyNEJuu8tD2dk-zhXufTKVcu_5YqUoAsE4cvFzzE4rGT2iGERjBxDyJ3ccoaWq6xUaV_tg3Aatg5KymiarhULQtTfJB1RtmX26rSLDAryH3EsDm2hA4Wg3jHI8foS4CSmm613IFr1byoN5gNE5RyK5FOGwDMe2LdXF3Ip6KB4uJVndQQFFyr3ktLapNSRmRgmkNFP0C-9BiZuCVr52kDsJiaS5HJbNU&t=AQIHV9dIZUPjuQf6xAw"
+        },
+        {
+          "ad_name": "June2026-Invisible-Mode-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-16.06.2026",
+          "ad_id": "120246453915280298",
+          "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
+          "spend": 15958.41,
+          "roas": 2.5372,
+          "conv_value": 40489.89,
+          "purchases": 31,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLD02VdGS7Cbq7TuQ6o26ewgiGwPcMaQcLGy6P_nY3xWiTNFonSWHE7r2AA9cPJXQX9SS-c9ela06Dmqqz5cHFHkcFzbEjMWL8fNLaM2lCdZNORvXKLmSsRCy-cmm8NUbYik69b_tnw6E0Cpn3rP4_j8E-iACkmCgjr-hVRyml5-OfezAD3_JVMjk0ObqQLpp1OtwUebdk6_uPSxYCl1NYva5ZAarWc3R9zMK7Jq_B6_JrfOcTIiDQdxieMRdUoY2GXEUZgP3eOc_Ynbqw6riEEGl8LysFFkZewM-WtXL5Nmc_HRY5bhIXw4EuHD_KmZZRdFZUuxN30zhxg60XBm_cMsAaUTczb0b0Ibq0Vg4hoHiKw2FgF06qplMN3KwoEXD8-OAnAAGS-yRs0Si39VoB0EPnb38gg4PR8Vx7NoRbTZEWmHc0kDsthTD0sBKV8IBc&t=AQKtmXmJ7pIrirsRtC0"
+        },
+        {
+          "ad_name": "September2026-White-Beige-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-30.09.2026",
+          "ad_id": "120249724415160298",
+          "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
+          "spend": 5138.06,
+          "roas": 2.2478,
+          "conv_value": 11549.26,
+          "purchases": 11,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKz9dA-HqK3jfR3snFYS1wGQsHF_gdac6bYcMKUraQumoTRFa6naUy8qj9biwjJkiGgoslkx6d9pBL0MIr-Tdc5-uh2a2fhG8nCD8TwhWFzN4eiySNtZ5jLecOzCfTZsww7tpuMHrBFQBGpY9WjUpO44pOdogVA70Z-7-hu4OIlHl9Y-lx1YslNeJGYx2o6NpWmawDGJ8kI4xDSLM3tJGOif8FL-iPIoIQHTktYGqvEkqdzZF0HHJSCBoSPSb_rReDbNbgbRD7opMDt682TyRanbaDbaCbN1zt1Rh5Z53v1xMUhJ75PEzOK3_mmjRDyjeu0f2Aa1v3S3I_H5FMzWdieJC8XOwRc75NWrcDwAYNlzvr1gxTy-btU4vSqn6YtlQdKMhRaG3qRV_GV5qp91-RLUVYixrwM7DdrZ53X11hkUBA8gcBDgUw69g34y8ja2Es&t=AQKebwx12fDMn1gwtlg"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 1,
-        "spend": 749.7,
-        "share": 0.7,
-        "best": null,
+        "spend": 2254.85,
+        "share": 2.1,
+        "best": {
+          "ad_name": "December2026-Back-In-Stock-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-07.12.2026",
+          "ad_id": "120250868621680298",
+          "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
+          "spend": 2254.85,
+          "roas": 3.017,
+          "conv_value": 6802.8,
+          "purchases": 6,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJEREukSuDNRcJG7V5bXIB7QnERXs2V2iD20YlDldYadrWUvOuHPHqWG9EsYdMm4feGq66m30qPZj8rdhFEpSvmZaR40G5hcIcwnPepm4Icw5s-jfRuY8ZZBDK5j2FmVjKcHbPlj7LbrOlraXQh34eOd-mcOoW1UCJfBC7Qd7DuvDrgdbHuO6-Omo-5OTpNbG3cb-5pZZPNIVZUC0HI_7-qQVHW9ODnCY6RFA9HMXBDwggNtH1iMKdRa4ukUMKlNfY2s8gzlULsX_aouHX61CiA7-IDiKm-4YfEvinRxwHZNtF3T5efnVB8LPmpOeq6J1rTagKHb54MxbHWZZnXvFcnxDo7SMetuFejqsWSGOPYXfvi8aukAivOnkiNHGtq7pLZl3pdJgJeTZ5_GZhLYw5oi2gwVsT8wH49S6lz4yhvz_pT5k4ud_4VyasfHHB9r5c&t=AQLs2yz4PxHp4LLsBds"
+        },
         "best_all": {
-          "roas": 2.3621,
-          "label": "SEP",
+          "roas": 2.5372,
+          "label": "JUN",
           "is_view": false,
-          "ad_name": "September2026-No-Lines-No-Show-AI-Invisible-Vest-MB23-Static-Model-Internal-18.09.2026"
+          "ad_name": "June2026-Invisible-Mode-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-16.06.2026"
         }
       },
       "hidden_ads": [
         {
           "ad_name": "Pros-MB23-Invisible-Vest-Creative-Flatlay-Under-Everything-Static-18.03.2026",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
-          "spend": 4399.21,
-          "roas": 1.4475,
-          "purchases": 5
-        },
-        {
-          "ad_name": "September2026-White-Beige-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-30.09.2026",
-          "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
-          "spend": 2790.92,
-          "roas": 1.6674,
-          "purchases": 5
+          "spend": 4872.81,
+          "roas": 1.8471,
+          "purchases": 7
         },
         {
           "ad_name": "June2026-Well-Find-Out-Way-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-12.06.2026",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
-          "spend": 2431.16,
-          "roas": 0.449,
+          "spend": 2357.39,
+          "roas": 0.4631,
           "purchases": 1
+        },
+        {
+          "ad_name": "December2026-Back-In-Stock-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-07.12.2026",
+          "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
+          "spend": 2254.85,
+          "roas": 3.017,
+          "purchases": 6
         },
         {
           "ad_name": "June2026-Perfectly-Invisible-Invisible-Vest-MB23-Static-Product-Romance-Internal-10.06.2026",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
-          "spend": 1760.84,
-          "roas": 2.4812,
+          "spend": 1491.9,
+          "roas": 2.9285,
           "purchases": 4
         },
         {
           "ad_name": "June2026-No-More-Awkward-Moments-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-15.06.2026",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
-          "spend": 1354.11,
-          "roas": 2.4019,
+          "spend": 1305.54,
+          "roas": 2.4913,
           "purchases": 3
         },
         {
           "ad_name": "October2026-Invisible-Mode-Ai-Invisible-Vest-MB23-Static-Model-Internal-06.10.2026",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
-          "spend": 1011.0,
+          "spend": 1012.77,
           "roas": 0.0,
           "purchases": 0
         },
         {
-          "ad_name": "December2026-Back-In-Stock-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-07.12.2026",
+          "ad_name": "Pros-MB23-Invisible-Vest-Barely-There-Model-Static-27.03.2026",
           "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
-          "spend": 749.7,
-          "roas": 4.9665,
-          "purchases": 2
+          "spend": 521.4,
+          "roas": 4.159,
+          "purchases": 1
+        },
+        {
+          "ad_name": "July2026-Stock-Up-Like-You-Mean-It-Invisible-Vest-MB23-3-at-10p-off-Static-Creative-Flatlay-Internal-10.07.2026",
+          "adset_name": "Pros-Innerwear-MB23-Invisble-Vest-TSQ-Broad-Statics-09.03.2026",
+          "spend": 518.06,
+          "roas": 0.0,
+          "purchases": 0
         }
       ]
     },
@@ -381,58 +411,57 @@
       "group_emoji": "\ud83d\udc56",
       "order": 4020,
       "total_ads": 18,
-      "total_purchases": 48,
+      "total_purchases": 55,
       "group_summary": false,
-      "total_spend": 33573.17,
-      "blended_roas": 2.1196520912383314,
+      "total_spend": 38892.329999999994,
+      "blended_roas": 2.2183553929528013,
       "top_ads": [
         {
           "ad_name": "September2026-Zero-Pants-AI-Zero-Pants-MB20-Static-Model-Internal-11.09.2026",
           "ad_id": "120249430432830298",
           "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 6495.72,
-          "roas": 2.4228,
-          "conv_value": 15737.97,
-          "purchases": 10,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKFZRGU-fSQo7q0YBNJoLJuz3Q-pTXeqfcgYJ5kdGWhTq4puAw8Ok79pogQ-Kk2B6f5WUEzz1Pq_XRn-MEKzlxCLx7pHsww1MED5z_vq_FtXdg3Stu6cq6c8wcK40PzW36taQ551z0DSFcaQLGVriYLnpI8xYC5qqaR39kNQYgZdgWpOncM7iIV6qiODrWu20SvdKnvhSKWN96KLUipKu32khHnSJTjQ8pVj0Ct2BWiyqxKJcd3jRTY26TghMWNbeQqKx8ugT1tQHJsowjtjoUqWDitWia3kOsnJgdlQj-GW9PKjbMy4dxJDNVxLQKUB5iKH8xkzv_wUC3Hs1VSWAwxEPz3Kc72_S-ohXT_Cv-oNNWxV2hI7ZFMPjcF1IQ0snmhgQNA6FsO7vdpCo3MuToKJ3ND9G6sq56smC44KwSmPfcULdOOI2XoorAFW8Vqx0M&t=AQJvqL9PdjYygq7-p_E"
-        },
-        {
-          "ad_name": "June2026-Never-Wrinkles-Never-Late-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-13.06.2026",
-          "ad_id": "120246237682240298",
-          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 5798.95,
-          "roas": 3.7461,
-          "conv_value": 21723.67,
-          "purchases": 10,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKmvQJ8A9VIGpAvrlVd5vgV-JuulRE2TKShkkLfC1im_7rj4klfMWjMVyesBNtjOfzEmHRveRPQu8LLP687nVm03CBGMnRjNYS5_gBW88mQDrAw1s3hzAeAQWsD3V67qMvch4n3OhXuLjkLD4LMnJ0aMvYrwpPbvtdS_teblqwMK9MSCBgNFC5jF7ll4NXsGfaL1vrPvo3amERZcdBEncq6KAvDYExUj9wfj2eka7HHqERywZvEfJpSF_GpEoE7yJDiyzxzGHMC2sGNBpvq5OFCV9gDcyXQf4negvFDS2JZL-vXckPXFm-EDVZ1HErIWjun7s2yGv1i5zdBbRQRiwGe1BCkngo87Uq2Z4CcKd1VygLH3syiByT3DYr--VaUg3fGUvJcUo4B9P7VF7D3SrntHZiBMk6cW4JM5dikuKh0fvevBAEMyGPpvMix9YuFIHY&t=AQKeMwvHqAzrMSEJrLg"
+          "spend": 7200.88,
+          "roas": 2.9276,
+          "conv_value": 21081.58,
+          "purchases": 12,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI572KYvNZE5LkRnx0Kvz1EbMh_fjOS1LEqYAXVIzleLqPNwE4Kw7M9p8AALLgC5Td4FMLdrNJ_rNL9yJBpV7dPw6s0Z9rAJEWwtFlTvfdMJB3n42jjWm0gVHIs2fCyqg_ldt7pU3FPpxyf_1pCeBKigYiYoqOoLG1cuC7mcwQnmwnDVX0Ur9bQKf7xiZ0Rp8-yXolsrGVXwzjWG_XZf3K_o506kzywRHRDZZNrMBlr7ZNdGjNvIEFcdWmpexFdLy-Q3fLEQ55NVVkPlOiNTeMiZKqen6uaD3-LqcGCRD9TC1LgRVI5yu25vMlKGWv4AS943UU7F3vjSupC4IFP9XDTNHB0mr6ZWK8hZlNdC4_WqccbW0CzM9qoOhPh09j_P5hv-Dus40TdmVw7XBjkbx0gLj1cDmOcX1a5wQWlS4v4xnG13XTVr1EsWv-t_veoQbY&t=AQI0wgjOsqJ4h2PuiVA"
         },
         {
           "ad_name": "September2026-8-Am-Work-Mode-AI-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-11.09.2026",
           "ad_id": "120249430152260298",
           "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 4667.04,
-          "roas": 0.902,
-          "conv_value": 4209.65,
-          "purchases": 3,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIQTDFOpAE0HBTW6_ywAAQG3w_HpUWeMjKX_vp4qwSvIqiCT-mLn4gyqgZi0T0QxUf8oxqk2MO0unUKG7VTIL6ZS71GZPjwATS6MF7gu_WPMyuo9w1zT1Cxj514pCtLCwipI06kAS8UnDbRGl4_0D-nkJoHSdj-2cnChiZ3ccwA-VkE4ffwnkR2Si3_HCeKRCHlv6ftJvDc11AlY2-jfaRw22t8siKnKP9HjDxdiFlpTYX3jOA9KBoALpetE_1XrPS6Wyh2Z4tIUae2ROWRBQCRyIC61Knf42ATHkxgKgChGJHHcV0fNJSs1w5Y3s3mVUbgg0MWRniEz7oNdooKltZSRhTThgKv9Gr5-PhgZlVOottcWMzA1QV4YKnXjuZHxbRmZk5pWnyxGInJxlBJ-moeWckrAHUkjUxt-933fpOQKbm9QhnmYH_7oqpP88Jb_ic&t=AQIKvljrj-SjOMPNuDE"
+          "spend": 6547.74,
+          "roas": 0.9344,
+          "conv_value": 6118.07,
+          "purchases": 5,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLcq7NFk7QzCwrOv9G5DcP9B8UGdCJunAhR2czwwo6FQyJ6Cv4V7hfxrm6-8htQDEq1mJSClxmhPahYfjUAzwyVs4VOTUN21N53Rf7mexlwOqeGZ91iLSdoBEhm78B-B6WXHErnM1iC8dwU9jfEPccSTBIfJD1XFEbwzdlXis5Aiy03hfKvqew2TVLmq7Bl0r058hMSXUJVn89ie0CmQw-awHil1n7p-wWW-cOV6K8hR9_WPt3ehJmqsZSgXiVO94cOG_TJh21wEp-TUNUnOotnBq0Ft5ECVdzXe6gERNqx8e5In80R6ljR5ovpQyBP6dI93oNlh0gOHFmCayRTT1hxdpTZ-4CqBgtjQyYOrNptl77dm76D_fcVkCX5WYaKlLS6nQ0QMs7PHgH5qboGq7BVgTltM3jj6vNqhMWRvXHINbKPBVKTV2xbbFEnzBO5BQI&t=AQLZCTJIkPMrIvGFlUg"
+        },
+        {
+          "ad_name": "June2026-Never-Wrinkles-Never-Late-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-13.06.2026",
+          "ad_id": "120246237682240298",
+          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
+          "spend": 6455.98,
+          "roas": 3.5881,
+          "conv_value": 23164.67,
+          "purchases": 10,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQId1C6xBuURPFRO_riFXIOWOLryJYYXr4nDkv7XtKXlzi3CQ39oWRy0COB0ubw9kBT0MUDp0iIO01RySMAlrWssWHankIgWz_WQae3hQU2_cPW3GCk9pIG2AAaWSWXT3YIkUMbRfLIA428zqxOHCcm9nimGeP-S8WayUcDHWTNKbjow_8PGh4JVS0YYgBwjhVOcZ2rXmDRIgpTRlmOQm8vgX5DTnmxPZRBXqOnn3uaIvcK5gmer77-cpFJAPu_zy2ltfG8PFB0kW35a_6a6D9pXn1gUwKbxKynpAm80f90SneZYRZUYuKMniWYw6bR9byBUjy-Z470hRFFUf618l-YK1JDS3_NMgMckuxVvax63PPRjLf84HL1nn2J_roygi4x6a_9wsSItAWp-ovBDvGrRmGrj6YHF4u6gC2DdNRXJEt5R2BCRFI4DzYnLjI6O5Ro&t=AQL1oRLBTopfIZY_z6M"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 2,
-        "spend": 1605.1,
-        "share": 4.8,
+        "spend": 1667.41,
+        "share": 4.3,
         "best": null,
         "best_all": {
-          "roas": 3.7461,
+          "roas": 3.5881,
           "label": "JUN",
           "is_view": false,
           "ad_name": "June2026-Never-Wrinkles-Never-Late-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-13.06.2026"
@@ -440,53 +469,53 @@
       },
       "hidden_ads": [
         {
-          "ad_name": "June2026-Made-For-Men-Zero-Pants-MB20-Carousel-29.06.2026",
-          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 1956.19,
-          "roas": 5.6642,
-          "purchases": 7
-        },
-        {
           "ad_name": "September2026-Product-Review-Zero-Pants-AI-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-11.09.2026",
           "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 1825.76,
-          "roas": 0.0,
+          "spend": 3514.64,
+          "roas": 0.3774,
           "purchases": 2
         },
         {
-          "ad_name": "July2026-Creases-Not-Included-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-29.07.2026",
+          "ad_name": "June2026-Made-For-Men-Zero-Pants-MB20-Carousel-29.06.2026",
           "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 1599.84,
-          "roas": 3.1238,
-          "purchases": 4
-        },
-        {
-          "ad_name": "July2026-This-That-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-22.07.2026",
-          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 1566.72,
-          "roas": 0.7366,
-          "purchases": 1
-        },
-        {
-          "ad_name": "August2026-8-Am-Meeting-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-14.08.2026",
-          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 1187.09,
-          "roas": 0.8828,
-          "purchases": 1
+          "spend": 2251.56,
+          "roas": 6.6035,
+          "purchases": 9
         },
         {
           "ad_name": "June2026-Wrinkles-Can-Stay-On-Paper-Zero-Pants-MB20-Static-Product-Romance-Internal-08.06.2026",
           "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 1169.84,
-          "roas": 1.5895,
+          "spend": 1563.02,
+          "roas": 1.1897,
           "purchases": 1
+        },
+        {
+          "ad_name": "July2026-This-That-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-22.07.2026",
+          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
+          "spend": 1513.59,
+          "roas": 0.0,
+          "purchases": 0
+        },
+        {
+          "ad_name": "August2026-8-Am-Meeting-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-14.08.2026",
+          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
+          "spend": 1234.39,
+          "roas": 0.849,
+          "purchases": 1
+        },
+        {
+          "ad_name": "July2026-Creases-Not-Included-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-29.07.2026",
+          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
+          "spend": 1201.0,
+          "roas": 4.1612,
+          "purchases": 4
         },
         {
           "ad_name": "July2026-Sharp-At-9am-Zero-Pants-MB20-5-at-999-Static-Model-Internal-09.07.2026",
           "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 1139.51,
-          "roas": 1.6608,
-          "purchases": 3
+          "spend": 1049.28,
+          "roas": 0.9018,
+          "purchases": 2
         },
         {
           "ad_name": "July2026-The-8-Hour-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-23.07.2026",
@@ -496,39 +525,39 @@
           "purchases": 2
         },
         {
-          "ad_name": "June2026-8-AM-Deadline-8-PM-Dinner-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-08.06.2026",
-          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 940.45,
-          "roas": 0.0,
-          "purchases": 0
-        },
-        {
           "ad_name": "December2026-Not-Just-A-Good-Fit-AI-Zero-Pants-MB20-Static-Model-Internal-07.12.2026",
           "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 928.14,
+          "spend": 945.34,
+          "roas": 1.5265,
+          "purchases": 1
+        },
+        {
+          "ad_name": "June2026-8-AM-Deadline-8-PM-Dinner-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-08.06.2026",
+          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
+          "spend": 921.99,
           "roas": 0.0,
           "purchases": 0
-        },
-        {
-          "ad_name": "September2026-Product-Review-AI-Zero-Pants-MB20-Static-Model-Internal-10.09.2026",
-          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 824.84,
-          "roas": 1.2706,
-          "purchases": 1
-        },
-        {
-          "ad_name": "December2026-We-Tried-To-Wrinkle-AI-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-09.12.2026",
-          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 676.96,
-          "roas": 2.747,
-          "purchases": 1
         },
         {
           "ad_name": "August2026-Why-Do-Wrinkle-Free-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-17.08.2026",
           "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 651.68,
+          "spend": 910.73,
           "roas": 0.0,
           "purchases": 0
+        },
+        {
+          "ad_name": "December2026-We-Tried-To-Wrinkle-AI-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-09.12.2026",
+          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
+          "spend": 722.07,
+          "roas": 5.2947,
+          "purchases": 3
+        },
+        {
+          "ad_name": "September2026-Product-Review-AI-Zero-Pants-MB20-Static-Model-Internal-10.09.2026",
+          "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
+          "spend": 715.13,
+          "roas": 1.4655,
+          "purchases": 1
         },
         {
           "ad_name": "August2026-17-Hours-Later-Zero-Pants-MB20-Static-Model-Internal-14.08.2026",
@@ -540,8 +569,8 @@
         {
           "ad_name": "July2026-Ironing-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-22.07.2026",
           "adset_name": "Pros-Outerwear-Zero-Pants-TSQ-Broad-Statics-13.06.2026",
-          "spend": 561.23,
-          "roas": 4.465,
+          "spend": 561.78,
+          "roas": 4.4606,
           "purchases": 1
         }
       ]
@@ -551,60 +580,60 @@
       "group": "Innerwear",
       "group_emoji": "\ud83e\ude72",
       "order": 1013,
-      "total_ads": 11,
-      "total_purchases": 59,
+      "total_ads": 13,
+      "total_purchases": 63,
       "group_summary": false,
-      "total_spend": 23913.06,
-      "blended_roas": 2.252435280135624,
+      "total_spend": 26336.690000000006,
+      "blended_roas": 2.0683996356413807,
       "top_ads": [
         {
           "ad_name": "August2026-These-Undies-Wont-Break-A-Sweat-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-05.08.2026",
           "ad_id": "120249404256440298",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
-          "spend": 9920.69,
-          "roas": 2.4352,
-          "conv_value": 24158.51,
-          "purchases": 28,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLVeJUwWYoWSCYamCdcDgAE9MXlNLF7VBAg-Iot1zZibboPYFnu4WgDihcPzf7lb38ub-s_5R9b-Ar5F4B98A3SAoCadjIakSh5r6s6QTtS1WL-OnbdEbTbFmK2dt84ewhB0XbQXQ6Oi8MvA5OjEW318FF8knhOtOlAjKQrjfRexIhJR1B_oLnz1gQRnD4Z_NtGSPLHg-AenEO05fC80ZH-NU8KQhYKhoCaeNVAxvs8cXEllgGNsLuLUqekH1VPwipBZr0bbp8q4gPvz5JP5gYgErvlQuSGIAStY-qaomZrV41G-s7RpE8lT8gWGIOHixtYVgqyYSU35_TvKu3DRSduB9UBgH6KWH8ErPKbmw40O4wFpM6y5MwWshOpmdKQPSYuNt1jdNNE6kQMiv3fQGtx6W95bnJMHcDJMK3x5OFpqMLsXu2tIf8REAwX-2pIm5o&t=AQLKKQYjZ6Dm_H8IdOY"
+          "spend": 8879.15,
+          "roas": 2.0502,
+          "conv_value": 18204.46,
+          "purchases": 23,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJEwUTrS1Q5NJ8vISH7zedNF30ZC_I_42YpykiQkk9YsJAIwQsaP5JVfS3mdbxjcW9TaW0N6_g59RBN_bmc-UaCHsU0ZP-A5DHfZwKNO5VTZ0D28zeQIub_eaWOdKznhHHzkDTYKjqJC6oa90mzW0Gcb39V3ZiBZqh51Y92VzawtWvb8LZ9Vl61iiw5ZE8E38OWIVNglnWRYg77lLvDXrDoKwimBz3xJzs1X8Qdv4UJTNbncKWrBDKZF3lAyFBXJqlwQm8S_wshFe7vwFp-Z8DpWDV2NqWoLL8gsGwx0YjeBpAgijKL9meMsY9NOe2Mu-dRBIJVXzEq_6gbKAwXdkRea5GsUfD6Y-ZB4QJsDeNJNr-1Y1hxKZmvmxJcNwg4veBEMtD0rgNJbGs_lDOatYQhcAnfXHALu8xy5KUZ93CffxeejrJS2Bpjw_3GKm6NTHA&t=AQJZtka51BEaf6pUQCw"
         },
         {
           "ad_name": "August2026-Athletes-Favourite-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-05.08.2026",
           "ad_id": "120249404256540298",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
-          "spend": 3668.29,
-          "roas": 1.4156,
+          "spend": 3755.61,
+          "roas": 1.3827,
           "conv_value": 5192.84,
           "purchases": 7,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
           "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQINNXXKD0OYQbSwlAN7TV0Iu5ZFWTQdREq3wHUZgdVK6xmBUloN1Q_hwxzBqhVRpKUJ8QJ6acTdkSorQCN1mrPBjVBuwLL0iN_BEIsWxYvUTuJMnl4UMlMytDUO3HtGyo9p3Qagvi5Ja1x_7YinDUbHydMd3jwHYSQHVuajNGy5eqPTLPFUWu1do1imhJdn7NIYUsuWc9d696s8oNQnfooRd6MPbd84l3p0gfwThOuV5xeXu7QK-Ef7Xp9k9Xk-ZUTFb8hVzN10ZE3UCUnVddTeBjVD-CZfPIwd66_81u1-MczluE03KuAG5YvV32LsIr2RLcxpDOd_K20M0YEF7V4S4tlTyYGUDvRFTzQMrgttmHwg6FwuGp7ZHYCVO4G8xmTDNIpeLET4MHD_eJq9iCRIRPfL9vP7SNJIhDaV8zKU2aobWnWcATbO4hEt74wmGvw&t=AQI4IiI7RwDd60xzYUI"
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJrix6N-CAYRrAM37nfEUEhbQegnvKNLRmQEhqpe7PKc1EF68VHajIC8iPL92fCWh95Epb08DoShhMNwOkO_M0ZRTJEqd7jHeQYVFUrZfAmDzk0qlvontm2ginTKtz1mu9_c-vHmQwk2tQRbFIqyah4F0TXFIOVfMovmQsAM7kWSoEtBTGvtDMM-9xgN1qPB4dMnmtzD_ZQKTf5dGMr5SaNvjLbo6bRooMAp8RfpRHtvFPLbYAFWN3ltRyOVOHh2hYWK2Bo2TziT4p-IRkk23zIF1knzWwsjfoq4dTbjaBwmluP1MwA74u3wjLVtMb7RTZbmRj_FysajKNq1iQN4-RJ2eepfPzDIzFW836CDnlRBJR0Bwzii5-GjD1UA027kq_8crPL-nHq8qi17S0zoB4-3Rso13Po-gZENZsKeuiNP2Ze_JaqKH_0drgQXgV8X6o&t=AQLgOj9UzSIU-VGWq-0"
         },
         {
           "ad_name": "August2026-Packed-With-Tactel-Underwear-TB2-Static-Creative-Flatlay-Internal-10.08.2026",
           "ad_id": "120249404256450298",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
-          "spend": 2073.72,
-          "roas": 1.5873,
-          "conv_value": 3291.54,
-          "purchases": 4,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
+          "spend": 2892.96,
+          "roas": 1.6238,
+          "conv_value": 4697.54,
+          "purchases": 7,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
           "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKdsYvwmPvR7yj15z4SUFv3agVGhJ58jlgCrIjuqSiqfRTPqge1x6BGITlMqA3uiPCyegVGQ2PN69MthWVJoMzHwmnICgUxnv7FUxp1frwJ14BYrU8Ghs2s4t1wdjTPWA2PNXNDqKIv2g0NqoY1OFmeFnDn8nM33ZdufgV2t0zYKopCTFoDnroBwIRLnt7XJDBAYiMS9Y5IzJF4DDLzBBIEImyoFc4PRQi1wxvg9twm1Z_bhPj5snBoO61jtjNJgUU7WMe7nzIHL-23hbNw8Orfwr9QW7sANvNQ3ASsm2RA1BwS4Nj8PDIvm_Tiwn9Z5awHjQzIdbjX3twNezVuR-bcMBV6wJJnDb4aiUhcM6xlyhbeouXEpschva9y-y0KbE5kX1-2f0aaHdLfTzLS1OX-ddowRB09Btg4JRtlP1LKl-MZ9_osKHfquwrUuYJrGA0&t=AQKLd2IsQ5PIxkAtMLs"
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLDfyeieRSAEqxg9B3KsXjNdfUcOp2ogUD7kIc9239RQEyP4oVpQD2B-n2e66OMHX8x83w0nxEAuanmGB5-EP9J5_uNxA74TwTvVvqENsD7dS4ZODaVv7a5ntzPexrKEX_gBZXol0sBJCQRrDW0skurzRLnnOerVRnc6vy8ACyLSlym8gliq3FnmmNbtK0V5X4EgJ5YmUe0mDG6psJRCy75XdJnZcQDxAUhEMjlXXPqZ8_iwESIOaPy_5X4ym588OE2bvPBh8eYd19X75Xv8lewhuG8maEN7MHXqr69uLWyvLPOl-IPleFlxLr15y1Wsp7G1uaoAOp2z7uAqQ0O488vp7GIl8FdnrpAPgzS7iESRL3yhbhSc251MtxR6oOe2BcajiGpC8HmDp3VV1oN_dnEfm5pfF8lScqsyOsX-1ZyHIiBzpf5G7ae3ecXcNwPxY8&t=AQK5YVrIgqRv-oK7-jI"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
-        "ads": 1,
-        "spend": 733.46,
-        "share": 3.1,
+        "ads": 3,
+        "spend": 2340.28,
+        "share": 8.9,
         "best": null,
         "best_all": {
-          "roas": 2.4352,
+          "roas": 2.0502,
           "label": "AUG",
           "is_view": false,
           "ad_name": "August2026-These-Undies-Wont-Break-A-Sweat-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-05.08.2026"
@@ -612,18 +641,25 @@
       },
       "hidden_ads": [
         {
+          "ad_name": "July2026-Trust-Me-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-15.07.2026",
+          "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
+          "spend": 1434.82,
+          "roas": 1.4067,
+          "purchases": 2
+        },
+        {
           "ad_name": "November2026-Faster-Drying-No-Doubts-AI-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-25.11.2026",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
-          "spend": 1420.65,
-          "roas": 2.599,
+          "spend": 1410.98,
+          "roas": 2.6169,
           "purchases": 2
         },
         {
           "ad_name": "September2026-Zero-Holding-Back-AI-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-24.09.2026",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
-          "spend": 1370.99,
-          "roas": 1.5931,
-          "purchases": 3
+          "spend": 1394.56,
+          "roas": 0.7945,
+          "purchases": 2
         },
         {
           "ad_name": "September2026-For-Every-Rep-AI-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-24.09.2026",
@@ -635,37 +671,44 @@
         {
           "ad_name": "November2026-Zero-Slowdowns-AI-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-17.11.2026",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
-          "spend": 1015.34,
-          "roas": 3.6572,
+          "spend": 1172.68,
+          "roas": 3.1665,
+          "purchases": 2
+        },
+        {
+          "ad_name": "November2026-You-Cannot-Go-To-The-AI-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-25.11.2026",
+          "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
+          "spend": 987.2,
+          "roas": 6.0211,
+          "purchases": 5
+        },
+        {
+          "ad_name": "December2026-Faster-Drying-AI-Tactel-Underwear-TB3-Static-Model-Internal-07.12.2026",
+          "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
+          "spend": 957.36,
+          "roas": 1.1198,
+          "purchases": 1
+        },
+        {
+          "ad_name": "December2026-Zero-Ordinary-AI-Tactel-Underwear-TB3-Static-Model-Internal-07.12.2026",
+          "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
+          "spend": 877.18,
+          "roas": 1.1127,
           "purchases": 2
         },
         {
           "ad_name": "November2026-Sweat-All-You-Want-AI-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-25.11.2026",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
-          "spend": 1011.89,
-          "roas": 3.1229,
+          "spend": 876.06,
+          "roas": 3.6071,
           "purchases": 4
         },
         {
-          "ad_name": "November2026-You-Cannot-Go-To-The-AI-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-25.11.2026",
+          "ad_name": "December2026-Less-To-Worry-About-AI-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-07.12.2026",
           "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
-          "spend": 913.9,
-          "roas": 6.504,
-          "purchases": 5
-        },
-        {
-          "ad_name": "December2026-Zero-Ordinary-AI-Tactel-Underwear-TB3-Static-Model-Internal-07.12.2026",
-          "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
-          "spend": 733.46,
-          "roas": 0.4063,
-          "purchases": 1
-        },
-        {
-          "ad_name": "July2026-Trust-Me-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-15.07.2026",
-          "adset_name": "Pros-Innerwear-Tactel-UW-TSQ-Broad-Statics-10.09.2026",
-          "spend": 591.74,
-          "roas": 1.8117,
-          "purchases": 1
+          "spend": 505.74,
+          "roas": 6.9997,
+          "purchases": 4
         }
       ]
     },
@@ -675,179 +718,167 @@
       "group_emoji": "\u2744\ufe0f",
       "order": 2003,
       "total_ads": 29,
-      "total_purchases": 113,
+      "total_purchases": 114,
       "group_summary": true,
-      "total_spend": 72210.58,
-      "blended_roas": 2.2003890565620714,
+      "total_spend": 71597.88,
+      "blended_roas": 2.088694665261038,
       "top_ads": [
         {
           "ad_name": "October2026-Still-These-AI-All-Season-Sweatpants-MB42-Static-Model-Internal-06.10.2026",
           "ad_id": "120249815378380298",
           "adset_name": "Pros-Outerwear-Sweatpants-Trackpants-TSQ-Broad-Statics-05.10.2026",
-          "spend": 17921.51,
-          "roas": 1.7138,
-          "conv_value": 30713.42,
-          "purchases": 22,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKKOPUo9I0oRx-FmyRWttYxYfaE58zYybgsljx2HSc8X2B4CoMbeUrDIkWwUI_g2ADi7Sfe8NaEB8wnlMcBEyqThJ4pbxCElv_cojd3xosreZZ3Qx7bLqBKPviEw1w4QqJSWDM3IRJMBsDnC8ryAzSwDDGfX_8AuaLgSYQvKYCG8TkCea1ETjODbqh2l_gZ-zdSzkWVjQGjc7FEakrCQAOx_Ggbk5tpUOmmuLaZ3R2VHuCU5HokDWuQs_eipOOGMs-l-VCzb9Tf47t3OcCBp0SK8r3iUl-gkNZgnaFQfnrV3WVJ7qbjfGC3_12qTRPjtzbzckXcYxcvI5alPOmK5R1qT8OUpixG75grlkeONP6zo9b0-i0pJlXQeT6AsQ4eaxGV8b3EkWTCgtfjFv1Z5XGu37ev5_bUwcNheNSR5IOJJMWGYuZlU409-8lwa4DskNo&t=AQLbzskjlMP0UPjw9-0"
-        },
-        {
-          "ad_name": "November2026-Good-Colours-AI-Sweatpants-MB18-Static-Creative-Flatlay-Internal-19.11.2026",
-          "ad_id": "120250560942270298",
-          "adset_name": "Pros-Outerwear-Sweatpants-TSQ-Broad-Statics-06.10.2026",
-          "spend": 6482.16,
-          "roas": 4.9143,
-          "conv_value": 31855.14,
-          "purchases": 26,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK1i6y4O0tNPK9XGmbbWmsG03kVawF9N0kTKGliJxOJzbevyDNyycWPqaq-B_EbbwMg6_m2cDlSDhUn7It-HQGtQEhKFo1rjpPjfiz0P55heEbnUd1AQii-yaACMNXH3GsajT0U15x-OaERxAzjyaXghvANBjAlAUOJL5TcfAffI5QhkCEudHhcBbfeSxzifwcwcrJuAwO0bHvAJz27idOdFcDS56FSjApTvXAYGF4s75A96QpmE80ODhDTPNpldxAePCo9KzrV0cGvytUe6bJLP1JSla8xZYaK_ijgUEv1XjMYXFpkPH7iP9aIS8HSgyVZ9nUE3CW2drwLIz-Kro0FyRmeg6mnUpqVw5iGhCPaf7dW_mLjcxh6P8QUzyRw_tkx-rK80sXuz05zWTiraVnmp5Dv0ZGEB5dGQOSwjc9h6FvsXw7VM-2YSZjEEHHHuv4&t=AQJWenIxIQ_n0aripg8"
+          "spend": 18459.53,
+          "roas": 1.3155,
+          "conv_value": 24284.32,
+          "purchases": 24,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJH9n0yFZbnDlmg4Em97NUs0Da07W7ZrmHe6gjKKiLSUR1Qb0VQgAViR6YZeit4aVtkdQI7tsxnLRdzjob7X-RIK2Gpz5gV-Zi_5T_rgB0WDdbkeG54NNyjDKNeo5x0e3ct3zG0lsqTWr3A888DeOMRsnpg3VsqM00qNTX8t7gqWtf7ZYt3qmiJU_MNtc8ijFsS4b9Ij39fGGCigGzy2m7SGqSOaIlrulJOvqWXDaEqSLdDIBQeXPlAp96w-9iGqknef6Pr2S87brZ5-1PJ-rrYlpwuJRlYf2AATMeciKtM2SM-aDV2Pt5Pd2lzMhT84xUUGjlbYf24dnQG8mFHH6O4g5ZYQ3Y5B8hPTihBZjKza_vswXDhn6rAnen3VUA7rf2eIX1jhtyiKVpV8VBQB4uLQ1CExUj5b_n6gtcPlpmENMz7HsK9wSpcre3paXsOqVA&t=AQKCcQR_cWWJSs0Lr8Y"
         },
         {
           "ad_name": "November2026-100p-Fleece-Sweatpants-AI-Sweatpants-MB18-Static-Model-Internal-19.11.2026",
           "ad_id": "120250560497160298",
           "adset_name": "Pros-Outerwear-Sweatpants-TSQ-Broad-Statics-06.10.2026",
-          "spend": 6066.22,
-          "roas": 3.5365,
-          "conv_value": 21453.15,
-          "purchases": 12,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLZMBd3dj82aLjqo0c_AI3nmhm_1aC99mwHVJKvjCT0K0rQVFBAv383vn8klJ4w-N1yqOhlBEXaOBtk9tATlxb_IexQU99vTQzOUnbTFqTuguHbiZtdVvkNMFiYOPM0mGs4RaDpMdDeMMZuRIHclbwUX3XRY-Ai9xxN9gOaFkNwqaej-LDk1RQ-8y4RaN7WZNRk-NnSpa0XRoJcCjTsX5IvDlkrO_Hpj10sYMXge8kX1Xuw6LpN9bZQNfFHBaDcbcBFTwvb4E3K6uDqJoGvlUo-DgZB4dffVjzL3Zq1wjbAz3L4DYCIIVtp2GlJyzuUxRScUDPkun6jFOsDe5l6bG6NPsNkjWthLhnHIKS7sipkVXottF8CnTEMVNv8X5caBhSfYRKmffrxC9vY3DQTgUV98TzFBPjoBmocsxEq5oUv79kexumq4m3h_D2PONVm5XM&t=AQKqdqDcG_PlAErAHqw"
+          "spend": 7684.49,
+          "roas": 3.1143,
+          "conv_value": 23932.18,
+          "purchases": 14,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIMz72_G7dYtRUr801s89eHfA8d2uNdiAEA8VS5tWt6hCt-gyVwQ9bvwygEZSxVasDItVb4EuAiu0aauyrI-PysAumOys5isL_kkdcY124MPaNEjAuDr6GptxbpkCF2hhu-JNvi3mh_P_J9lm7RvrmKGpEl-NcbFVMtmEr0y69_37NJB3LvwToqWV0i_GWod6JYEMbUAZj66DLQNQY0uLrnpsVAx5RfOthFliQfaWAn_FMXqn-5qlzsg0fXjVhoLzKkTfg2CeLfYpdsJfH0c_h7A3Mm43YZltRHj72IzkeeYqksRd8cIudvvnq4buk8aHLa2vKqCzL7cK9Obr6SNfVT0WgqgLbF_8me9t5vXGxpeqEHuWFJYFZ6n8bWc-PmiUqIxmfYyB0MGFlo5NoyFwBWvq6FvYP28NM9GPTGDktccC7r58l3HI2FGm6TMsoPreQ&t=AQISYJuo_p6Ze_26J6k"
         },
         {
           "ad_name": "October2026-Sweatpants-Season-Is-Finally-Here-MB18-Static-Model-Internal-25.10.2026",
           "ad_id": "120250463177090298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 5987.93,
-          "roas": 1.9484,
-          "conv_value": 11666.69,
+          "spend": 5312.56,
+          "roas": 2.1517,
+          "conv_value": 11431.16,
           "purchases": 6,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJNfzCHF_iTc_zNbK-SYb9s47d1i1nLceclNEeGDhbVjbZLj2SHzjJMQVtESNUDxRZkEkE5JPYlrOGgdnqjTGitjls4ESsqx8kMSzs4Lk8_tJFhBlDrqt_SZ7tJAgezwd6CEtOkzNjZ0UTDOF9VJ7ZlthD191MmZBs18QT8PMHfgKfKWcZzCEm8wNr9C2QfpTEYj58R1KCQ_tBsr426MHRbxbOwGJKz4LMQxncYunuRZ33PLgpUfhuytUprIU7usiEm72Ulhel40Ko0S0P-KCrfJQOGNL1eicJ0BhYGAiGpf0a66ENJF_HtNuaqGkEMI8nzz0c3qZCRvuEI31IgoD6ElmGALDL7eQLVUolVH8gWD_ZqYmEeHTUQ45vds9CkVL50-WnGXRDfeF6m7-GM1oD-IAlvw4zIM9vgW4LkMjIhfT8upSszBq9hO1ZTYyUGW4E&t=AQIOdnTrWBzGWb602nY"
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLLH_cySZn_YrTao3CRQ9GvI7D_T1aTEv-xELK8pETvwuHKcRSnqMxLPJxf2EEkHmNjyJZGHqliYwjcWE7En9YCMGDzCJ4l-hamRNwIA92loz8dkX_UTSMcoUjldMelsv7dQlPOrfYKXn-P8KfRP9IMOO-iRHN3cy6PSR8xAvxRtsL4k7_9gP-MO8WS1aV-SEYNMRH7F4qrVLKoa_7POXJMb4aWCE8b8JdrfjalQORc-iiHrWmWOI4McuZpUg67H4vaxYhqbmMmVaDE4Xm0k3BlvZc3fqTf0k6tp0SoV-TGqcIcR8v23Qsj9wTWEzupFovg_OymEiML_0QWs4DZFHTd1c9hy-4Z992-52sHnic4B4GOMRIsDSFXpjJgKmiLy3SjaJEHW33VVtMM7ZLrmc0H7X7b5WgFTJanV_nsmvEA9IeoyweNOl95HF_HN6AuqFw&t=AQKR-6TPLFre6RavLoA"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 1,
-        "spend": 653.66,
+        "spend": 653.76,
         "share": 0.9,
         "best": null,
         "best_all": {
-          "roas": 4.9143,
+          "roas": 3.1143,
           "label": "NOV",
           "is_view": false,
-          "ad_name": "November2026-Good-Colours-AI-Sweatpants-MB18-Static-Creative-Flatlay-Internal-19.11.2026"
+          "ad_name": "November2026-100p-Fleece-Sweatpants-AI-Sweatpants-MB18-Static-Model-Internal-19.11.2026"
         }
       },
       "hidden_ads": [
         {
+          "ad_name": "November2026-Good-Colours-AI-Sweatpants-MB18-Static-Creative-Flatlay-Internal-19.11.2026",
+          "adset_name": "Pros-Outerwear-Sweatpants-TSQ-Broad-Statics-06.10.2026",
+          "spend": 4699.45,
+          "roas": 4.6926,
+          "purchases": 21
+        },
+        {
           "ad_name": "October2026-All-Day-AI-All-Season-Sweatpants-MB42-Static-Model-Internal-06.10.2026",
           "adset_name": "Pros-Outerwear-Sweatpants-Trackpants-TSQ-Broad-Statics-05.10.2026",
-          "spend": 4633.85,
-          "roas": 0.574,
-          "purchases": 2
+          "spend": 4178.71,
+          "roas": 1.316,
+          "purchases": 4
         },
         {
           "ad_name": "May2026-January-To-December-All-Season-Sweatpants-MB42-Static-Product-Romance-Internal-12.05.2026 - Copy",
           "adset_name": "Pros-Outerwear-Sweatpants-Trackpants-TSQ-Broad-Statics-05.10.2026",
-          "spend": 3881.86,
-          "roas": 1.5687,
-          "purchases": 4
+          "spend": 4132.35,
+          "roas": 2.4215,
+          "purchases": 6
         },
         {
           "ad_name": "October2026-Walk-Serve-AI-Sweatpants-CRW11-Static-Model-Internal-15.10.2026",
           "adset_name": "Pros-Outerwear-Sweatpants-TSQ-Broad-Statics-06.10.2026",
-          "spend": 3077.2,
-          "roas": 2.3634,
-          "purchases": 6
+          "spend": 3101.75,
+          "roas": 1.6823,
+          "purchases": 4
         },
         {
           "ad_name": "May2026-All-Season-Beige-All-Season-Sweatpants-MB42-Static-Model-Studio_11-11.05.2026 - Copy",
           "adset_name": "Pros-Outerwear-Sweatpants-Trackpants-TSQ-Broad-Statics-05.10.2026",
-          "spend": 2715.65,
-          "roas": 2.6025,
+          "spend": 2531.23,
+          "roas": 2.7921,
           "purchases": 4
         },
         {
           "ad_name": "May2026-Buy-Once-Wear-365-All-Season-Sweatpants-MB42-Static-Product-Romance-Internal-12.05.2026 - Copy",
           "adset_name": "Pros-Outerwear-Sweatpants-Trackpants-TSQ-Broad-Statics-05.10.2026",
-          "spend": 1983.6,
+          "spend": 2048.81,
           "roas": 0.0,
           "purchases": 2
-        },
-        {
-          "ad_name": "October2026-Trackpants-But-AI-Track-Pants-CRW11-Static-Model-Internal-23.10.2026",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 1946.18,
-          "roas": 1.8696,
-          "purchases": 1
-        },
-        {
-          "ad_name": "October2026-Effortless-Weeks-Banner-Sweatpants-MB18-Static-Model-Internal-06.10.2026",
-          "adset_name": "Pros-Outerwear-Sweatpants-TSQ-Broad-Statics-06.10.2026",
-          "spend": 1885.44,
-          "roas": 0.0,
-          "purchases": 0
         },
         {
           "ad_name": "November2026-Zero-Bad-Choices-AI-Sweatpants-MB18-Static-Creative-Flatlay-Internal-04.11.2026",
           "adset_name": "Pros-Outerwear-Sweatpants-TSQ-Broad-Statics-06.10.2026",
-          "spend": 1865.36,
-          "roas": 1.0247,
+          "spend": 1856.6,
+          "roas": 1.0296,
           "purchases": 2
         },
         {
-          "ad_name": "November2026-All-The-Colors-AI-All-Season-Sweatpants-MB42-Static-Creative-Flatlay-Internal-23.11.2026",
-          "adset_name": "Pros-Outerwear-Sweatpants-Trackpants-TSQ-Broad-Statics-05.10.2026",
-          "spend": 1504.2,
-          "roas": 3.3344,
-          "purchases": 5
+          "ad_name": "October2026-Effortless-Weeks-Banner-Sweatpants-MB18-Static-Model-Internal-06.10.2026",
+          "adset_name": "Pros-Outerwear-Sweatpants-TSQ-Broad-Statics-06.10.2026",
+          "spend": 1773.69,
+          "roas": 0.5909,
+          "purchases": 1
+        },
+        {
+          "ad_name": "October2026-Trackpants-But-AI-Track-Pants-CRW11-Static-Model-Internal-23.10.2026",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 1755.97,
+          "roas": 2.0722,
+          "purchases": 1
         },
         {
           "ad_name": "October2026-Mood-These-AI-Sweatpants-CRW11-Static-Creative-Flatlay-Internal-15.10.2026",
           "adset_name": "Pros-Outerwear-Sweatpants-TSQ-Broad-Statics-06.10.2026",
-          "spend": 1258.65,
-          "roas": 1.9019,
+          "spend": 1532.4,
+          "roas": 1.5622,
           "purchases": 3
-        },
-        {
-          "ad_name": "November2026-Your-Wardrobes-Next-AI-All-Season-Sweatpants-MB42-Static-Model-Internal-20.11.2026",
-          "adset_name": "Pros-Outerwear-Sweatpants-Trackpants-TSQ-Broad-Statics-05.10.2026",
-          "spend": 1179.39,
-          "roas": 0.0,
-          "purchases": 0
         },
         {
           "ad_name": "October2026-Weather-Report-AI-Sweatpants-MB18-Static-Model-Internal-16.10.2026",
           "adset_name": "Pros-Outerwear-Sweatpants-TSQ-Broad-Statics-06.10.2026",
-          "spend": 1065.94,
+          "spend": 1370.5,
           "roas": 0.0,
           "purchases": 0
+        },
+        {
+          "ad_name": "November2026-All-The-Colors-AI-All-Season-Sweatpants-MB42-Static-Creative-Flatlay-Internal-23.11.2026",
+          "adset_name": "Pros-Outerwear-Sweatpants-Trackpants-TSQ-Broad-Statics-05.10.2026",
+          "spend": 1188.44,
+          "roas": 4.2203,
+          "purchases": 5
         },
         {
           "ad_name": "November2026-Sweatpants-So-Good-AI-Sweatpants-MB18-Static-Creative-Flatlay-Internal-19.11.2026",
           "adset_name": "Pros-Outerwear-Sweatpants-TSQ-Broad-Statics-06.10.2026",
-          "spend": 930.31,
+          "spend": 927.82,
           "roas": 0.0,
           "purchases": 1
         },
         {
-          "ad_name": "November2026-The-Style-Score-AI-Sweatpants-CRW6-Static-Model-Internal-24.11.2026",
-          "adset_name": "Pros-Outerwear-Sweatpants-TSQ-Broad-Statics-06.10.2026",
-          "spend": 830.9,
+          "ad_name": "November2026-Your-Wardrobes-Next-AI-All-Season-Sweatpants-MB42-Static-Model-Internal-20.11.2026",
+          "adset_name": "Pros-Outerwear-Sweatpants-Trackpants-TSQ-Broad-Statics-05.10.2026",
+          "spend": 913.85,
           "roas": 0.0,
           "purchases": 0
         },
         {
-          "ad_name": "Apr2026-No-Off-Days-Sweatpants-Static-Creative-Flatlay-Internal-28.04.2026 - Copy",
-          "adset_name": "Pros-Outerwear-Sweatpants-Trackpants-TSQ-Broad-Statics-05.10.2026",
-          "spend": 745.75,
+          "ad_name": "November2026-The-Style-Score-AI-Sweatpants-CRW6-Static-Model-Internal-24.11.2026",
+          "adset_name": "Pros-Outerwear-Sweatpants-TSQ-Broad-Statics-06.10.2026",
+          "spend": 830.14,
           "roas": 0.0,
-          "purchases": 1
+          "purchases": 0
         }
       ]
     },
@@ -857,69 +888,69 @@
       "group_emoji": "\u2744\ufe0f",
       "order": 2007,
       "total_ads": 10,
-      "total_purchases": 98,
+      "total_purchases": 94,
       "group_summary": true,
-      "total_spend": 129918.69,
-      "blended_roas": 1.4223632488905176,
+      "total_spend": 131560.72999999998,
+      "blended_roas": 1.29077901893673,
       "top_ads": [
         {
           "ad_name": "October2026-Pitch-Black-AI-Half-Zip-Sweatshirt-MB39-Static-Model-Internal-19.10.2026",
           "ad_id": "120250463163820298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 49573.24,
-          "roas": 1.8349,
-          "conv_value": 90960.65,
-          "purchases": 42,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKFQBkGLz5uVp8Yhk7X1nWxe-l6WQAQxn4sAwlv1MivCNvF39B_R4NtpJUEeDn0AU-v0PGSTgtEG68oHYNlCZrhI4rFlNRqwU548rbpORjsK0yhn88g6ChqVtk7XzEOWGXu4UU0mCAsltLs-B8erFIXaf0ciXQUFN8H_Ktd23V-kJ5L-GI2M510JiZko1_n0gKInsO3H0r-xUJM9oLQPOp-J7P4esnz1g-BnZ2HFs7HpuC56EBvsx1mdkpferGkvw2a7UmP-XXF0Hb5Td7hFiQlTAqhPAJSoqRZ1hkBE1QIELeCyIGg9ZqgQYqMxmVqbz04VfKswCh1OoeXkZzkq3iVDyaGrLCv9zVTNlLgiPgpq-uscrU2-kJ1F7l-1shRKuTCUsuQJB3PUDZ1eIDjUcm7D5AHt9Ul7j7nbRMdTtW4OldH6nOiGkS4C0TuctP7onY&t=AQJIP_kO4d7Kw5umY04"
+          "spend": 46821.7,
+          "roas": 1.7358,
+          "conv_value": 81271.98,
+          "purchases": 38,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLdiTcL15HOc4QJrK01MR2MzCGhwGdoivIzNEN-wbbUCcXLzSfQNlJeL1bj3frQSkqjPQ3jwOJcl-ch9uOB7t8QhtAnJclFgxfC9QnpHmkjSoQkhB4pxN-k9CdbC4yIKQ-uSMa8vZFVPe3LUllFUtqaQT2J7K7iSNdlYqRtBCtSbcWYvaaPV779o90tWPn4zxUwGm30FaV46g5AayGwxuuhapALYhadOnAEARY4it9G3FeILR4i0hxj1EizygVxmVjfdHeukFZwx6J6NRj43Suhue8n-hakyuPTCSA5aeZquDgjiLUGLAlfCgJ8ZPiqCurC4V58u-g-1JoGF1Lmf94cAsKkCv1rKBQ_1xaQlz4RXQ_wddqKcFZCe_uX5Hc3sd5chwCsI28yOAsgLTjtPWHCcLSSPzM4xfDJd26GOXuR-SAjW-M71acN05sGuJVWZ7U&t=AQJAE76uqehSxx0wFro"
         },
         {
           "ad_name": "October2026-Oversized-Never-AI-Oversized-Hoodie-MB16-Static-Model-Internal-23.10.2026",
           "ad_id": "120250086776160298",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Statics-15.10.2026",
-          "spend": 32615.71,
-          "roas": 1.0631,
-          "conv_value": 34675.2,
-          "purchases": 20,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIZVYd-LBMtn3E7m3C0LlY3GgbdMWqgB2pzN9OFItEg8oseab10VV2vnG_Z81IKFV1Vm4ZKUUjsuY8_SIjf3vdk3BB7ad9aLzBKP-jRGUI-uFp9G8YcX6QyXCM_YEx0JM7MXgmQCrtPuBTqCKc4DcSTjYMbROvptKOJd84pq9LvhcVdtX3tdtvlmS66em1NqMEOgSJ4D3LZa8oESp7s6OTvw--d7r8rK-3GuSi8AO8Ehhxq4yZoVuGCv-9hlrE4V9tk-WkuEhxRfrMzlUUljgeGdLxVLgrOHUAfdahQqXapk-LvgdybzzlaAulKJzLBu86iYZ8CxNVPOuoz0s5r3fkfBCXdNTq4egzMNIDUXL-tovHu5bmlzsA59Fcjlh2eGUn861YN93CkTaCeArEqeQ4HZ3SekVJjpin5GwV-OclJL2cnNXqtcbzCWGZ_tq_kv1I&t=AQIn_ybNe4zY2I3Lhto"
+          "spend": 35725.33,
+          "roas": 0.9321,
+          "conv_value": 33299.52,
+          "purchases": 22,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIJTVupkW2aQO4raiPsJS7ri8T4UK1TKC3gOxelOMaaDBqEyzEuKClI-8AkiI_Zs1LIwMh28fSSvn9DpdMxFCJqOvNOwmnEC6RzyvTEkNrn-X_98hRyioD4hUXpvT2sbaw6FBsGebNijW8okbFm2XUzSfw6GFY53sb6ewLq8FDGAUzf9dGPTBP83FM-9Gp4UgyH6aQmD33_QfxV_DIN-SRDU9nQ5Ofv37cVlFH-HJnVR3U5Ldqu_TwXYOKT4ViekED5XrVp6_AIJNnaTl284rLNC8JMRCGrbgxT_M66cOx8s7bqoYKK-U50LgH4icgvqzuDkFnJopJIGp0uBlQLYyoz6trGIG-2zoholfJ3XRAD1BMPuyTdiEYL1N24HYKqKi2BPF2SBPbqvW7tBHFtWrw0e7nH8q8kd15ut88yJO_mT7lahsNhqxpTt2f-BRQyJyw&t=AQKkKT0jAi--kgQBCNU"
         },
         {
           "ad_name": "November2026-The-Perfect-Christmas-AI-Half-Zip-Pullover-MB40-Static-Creative-Flatlay-Internal-30.11.2026",
           "ad_id": "120250736329390298",
           "adset_name": "Pros-Sweatshirts-TSQ-Broad-Statics-18.11.2026",
-          "spend": 20559.23,
-          "roas": 2.0454,
-          "conv_value": 42051.27,
-          "purchases": 24,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKf_jvJZxGLGVLHuuMdIXc5M6omO1MV-3ht5z9-WriXPIAvwWN-eS-0DgFg2rGGgu3M34UhX6GzZySA6iYqBytCxa7W5SsFxk8xcunyTLaZxCazpHkEcmdEPVXLrs4hbK-dhK8IJJlDim4fag71IlDthIsnHPvM9dFArqVLBUOS3fOAXWBlLMq1jxt343rlJjkTbTfzTiM8N6Ta_2e9DTpTddRVUSMJuKyNZTlTevu2I4-Oj644IMGzXen07WbnyvlodsWrHiBeS4Hdq9MQhdNqMVuB2xS16VqiLEIMSxPoHWZ5K0xOGnwarPJVugDVK1E9Zu_0GqXsLuzUiGednGTD2VzKK7pOEjYXFo9mbgupyZOlfB4_mxSZkRWDAOPcoKQaV2ugK_nLOZSiwGHxqnGreWYsazsimBjz12b50UIZTdLsrWAkHRnXrCM41Tw1mLM&t=AQLqPiAeSqpRRGNFFac"
+          "spend": 21407.13,
+          "roas": 1.8687,
+          "conv_value": 40002.86,
+          "purchases": 23,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIad3pRtJG7Pm-ChTVKftbegA-tiJVoyYJqDdm6G7a7tmIa2vP3fF5j_0rK57nIQl9QKb5NIBWINwiUyOLkog1SHiFirS2wLEqMVNsmN1MVI1cVog5C7vcr82v3c4Q1QkfTkCJp7eqSXLDUWGWBA5xhFpmLbFIMrCK_Kxo4YJ97p8G_4DhWi8vyF_lPGH_qtQw1bGTjjZckQzBtWh1VjNXmeK9UkSMZbFf_xtgvS2ApXXdpIYt8-F50I6wkgebeiZT-q3pqLCk5oaBwstfongH2h5Os-1dR6b2mS08_BIchdySTbKmmdBW8NAPr2EtHz_Lr8TycQdOBcGhPrFqrT47KPRRta5QAnRiiQSjXyAandrHpVjGAMCqYaqfXTfxIQTlwlppahUwOZ9FiEGBF_1mEQK0r3td9Vx-8B6l8A1aJJ-Jfgn4586L8R_qiRiQL4lE&t=AQIqgocU3WXljbYtcvk"
         },
         {
           "ad_name": "November2026-The-Hoodie-AI-Hoodie-Jacket-CRW4-Static-Creative-Flatlay-Internal-20.11.2026",
           "ad_id": "120250576764220298",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Statics-15.10.2026",
-          "spend": 18832.76,
-          "roas": 0.7507,
-          "conv_value": 14138.34,
-          "purchases": 9,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKDPq0_ITeF16QPAhr7MsvzAaqMp2fVo-0phpETOdntTRyAokLDjobfWevHr2Kd-UV7AFjSxqSn8C-NEu13bUzrCPpczI7TJqcP3ZW9umomI33OL9RuIIKo8-RHP1aljUestt76D7v7Th5lrM87CWdoxu7hDdvEtbIahdR5OHxoho_6tEKaVU6m3lef8QIQ5uB98T-7UF5i2ZRDzvvt_bTLlPXrSTn0VHf4D9C6lRAuEBQUZUsZ763htAYC7HuOKihTil6zmBUDelIjot8gQv2pHjhXs7Xi3scWF0VTeW0YcMZGIYd-qUwRQDSdRKzcjr6amutC_snxM7SXka5gJgt31HKGnCl-ZH2CCAN9Ay0Y7QjhR-09tCOLfcerZFcgWLhF96kH-UodwJ7i3ooM2dBGe4Fus0mpFO4eD8VNsSRzVUeZLiQ1f5LirMe-6H7lkX4&t=AQK2u6VNkZ3-q3Gp75A"
+          "spend": 19667.76,
+          "roas": 0.6241,
+          "conv_value": 12275.36,
+          "purchases": 8,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIQFRFBqAEGHGVk-UDAg_JdDsGOPxEGx41iWJ9gMlOicY3grlfsp24987IR_mez7HqpRoE0K-xb3n9y4cNHDmjwqVDWSn5-13a5vuCUUwHEtpkleZGuCWnnpI-8-Bj6UPnJv6DO8eGtYK7AVmfiUeklaCyUsxSXsRGfk2hy3shFG9ZiUfMFbD4rbZUv1qKVBwuqqEuAg1h1yHA38JiCkyIkkIxlUxrKJNTiYFAxclaSEAkzbGop--WY__a1Wi_sHl5zyBSicUE4CYU5uXOPyvqcdy7No43XlPnRYD8AbOXix1USGMulPlLzE-nhA0AqzQ7TVgR7fVX4VZgGNcdmZElSZ-k01-L945araAnbbX79WLcu79ihBzFcl0O8z5Qq4yNUGfgMX7KTLOIiPrAHojibHSS_OWqDtUaU7pJ44uKarCbAwuTeBovhATBJjzvbLf8&t=AQKLMd2w7Olw4ahINI4"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 3,
-        "spend": 4531.11,
-        "share": 3.5,
+        "spend": 3972.11,
+        "share": 3.0,
         "best": null,
         "best_all": {
-          "roas": 2.0454,
+          "roas": 1.8687,
           "label": "NOV",
           "is_view": false,
           "ad_name": "November2026-The-Perfect-Christmas-AI-Half-Zip-Pullover-MB40-Static-Creative-Flatlay-Internal-30.11.2026"
@@ -929,42 +960,42 @@
         {
           "ad_name": "December2026-Your-Plus-One-AI-Half-Zip-Pullover-MB40-Static-Creative-Flatlay-Internal-04.12.2026",
           "adset_name": "Pros-Sweatshirts-TSQ-Broad-Statics-18.11.2026",
-          "spend": 2989.88,
+          "spend": 2272.56,
           "roas": 0.0,
           "purchases": 0
         },
         {
           "ad_name": "November2026-Wear-This-Half-Zip-AI-Half-Zip-Pullover-MB17-Static-Creative-Flatlay-Internal-30.11.2026",
           "adset_name": "Pros-Sweatshirts-TSQ-Broad-Statics-18.11.2026",
-          "spend": 1742.17,
-          "roas": 0.9931,
+          "spend": 1570.2,
+          "roas": 1.1018,
           "purchases": 1
         },
         {
           "ad_name": "November2026-Good-Luck-AI-Oversized-Hoodie-MB16-Static-Creative-Flatlay-Internal-23.11.2026",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Statics-15.10.2026",
-          "spend": 1261.76,
-          "roas": 0.9796,
+          "spend": 1448.44,
+          "roas": 0.8534,
           "purchases": 2
         },
         {
           "ad_name": "October2026-Shell-Steal-This-AI-Oversized-Hoodie-MB16-Static-Model-Internal-26.10.2026",
           "adset_name": "Pros-Outerwear-Hoodies-TSQ-Broad-Statics-15.10.2026",
-          "spend": 802.71,
-          "roas": 0.0,
-          "purchases": 0
-        },
-        {
-          "ad_name": "December2026-Winter-Calls-For-A-Better-AI-Half-Zip-Pullover-MB40-Static-Model-Internal-07.12.2026",
-          "adset_name": "Pros-Sweatshirts-TSQ-Broad-Statics-18.11.2026",
-          "spend": 780.13,
+          "spend": 948.06,
           "roas": 0.0,
           "purchases": 0
         },
         {
           "ad_name": "December2026-Pick-One-AI-Half-Zip-Pullover-MB17-Static-Creative-Flatlay-Internal-01.12.2026",
           "adset_name": "Pros-Sweatshirts-TSQ-Broad-Statics-18.11.2026",
-          "spend": 761.1,
+          "spend": 885.86,
+          "roas": 0.0,
+          "purchases": 0
+        },
+        {
+          "ad_name": "December2026-Winter-Calls-For-A-Better-AI-Half-Zip-Pullover-MB40-Static-Model-Internal-07.12.2026",
+          "adset_name": "Pros-Sweatshirts-TSQ-Broad-Statics-18.11.2026",
+          "spend": 813.69,
           "roas": 0.0,
           "purchases": 0
         }
@@ -975,263 +1006,263 @@
       "group": "Winter Overview",
       "group_emoji": "\u2744\ufe0f",
       "order": 2004,
-      "total_ads": 75,
-      "total_purchases": 862,
+      "total_ads": 77,
+      "total_purchases": 881,
       "group_summary": true,
-      "total_spend": 1258201.83,
-      "blended_roas": 1.826939053172415,
+      "total_spend": 1285562.7099999997,
+      "blended_roas": 1.7542665499374979,
       "top_ads": [
         {
           "ad_name": "November2026-Denim-Outside-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-13.11.2026",
           "ad_id": "120250464840830298",
           "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
-          "spend": 204435.62,
-          "roas": 1.6503,
-          "conv_value": 337388.08,
+          "spend": 190566.29,
+          "roas": 1.6541,
+          "conv_value": 315224.85,
           "purchases": 113,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKjFgmk-1Ul2aPHW2UwLXZ4PrH5CedM477ilctP8bajbBd9nCBhBfdYjD0du4RN1Zc8dc9omMM_y3ErWGF6Dw0AgSaH2tudbNKk4ZDVfPul99xp2XoaGMQ3JkAP_bH86BZ0W3DOFoYD-s2DX3lAbCZbd7DuWK0nc_15FW24fejXgrzHdmwZm0DFdmUtwIe0L0W9xm4Xld5ipd9YUfbyGo8yA2gDtnwr1E_6xLs7-F1O2h9_aLJHrQIZblYSVbdqiVit1ayAqQPgpFQFjpIIjvWXccCRRYQU23QUSLJpLRhn8BysI9NeRcamvJnhb-q9IRpuOphM_qo-9_qsYTod_ztZ9BAR9PGaWUIa-ffThK0-ApGmOabDIIdHzJvn5z-151YjxNFoMqOr_kmTbdrzmrfzUKVVp5EXjnGXIY5n1UgvaPuYYGTiNz4ZcZ4sBnzezGY&t=AQJE5jiVeVG7adJUxqM"
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ1UND7gNZshI-5tOmPddAtI4hq2xzWdLWqH2f0wdYCn911Jrpd7myN-mg4Qb-gk57qhvFWAzV-UeJ2h7FGJhllP65qHSeogy2aeBM2QS7iZiBo39ahYpXL21aXDWQUdqo60dSNcCGr-cxxMAfSnZo9GatAmnubJ0Xhfe2Kc76Ua4ILwtmj_CyQP_b6pYoyKJAQQ9GEZtgq087xg_3XlnxQsfevknX-XpYCVM0BFOqN4r7isjgq-Duea3W2TvZDQ8OeaPoWXSVlboaEW8_ESnOLXK6aFrmZnHeHyZFhui8qiPYkNT3Gy8ovzsPEXo-N-91mv6BgRV6XZ6fJVUYit0Jhe7iHb0K8bG0Feu7ZMgjTXiCTPzCJIUaW7VRzGQeEkwR9bgM6Hu7lNkhugiclGrYBkZ4G9bG8L-2AU7yV43Vnw8igyxZv5jjj65bchQeb_Gk&t=AQI1p9dkI7re9HHOdeY"
         },
         {
           "ad_name": "December2026-Sold-Out-Twice-AI-Polar-Fleece-Jacket-MB13-Static-Creative-Flatlay-Internal-04.12.2026",
           "ad_id": "120250823738170298",
           "adset_name": "Pros-Outerwear-Jackets-TSQ-Broad-Statics-19.10.2026",
-          "spend": 135724.38,
-          "roas": 1.5541,
-          "conv_value": 210928.85,
-          "purchases": 106,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLhXX1Bm3DiwRU8Om_uib4OAJ_P-Agb3CkVGlST2r51ZEC2DjedU3HKNvlZnv3PgKyXHi0bLlqssszuyRemHxLO9lztwY4A0Ychv-5AVIjczFKFHztAQqZgVYRxWv6PgMRbIvxuQefHlxRp4LLGRDQLoNrBUaaO0irUfHCBolx9-RUx3_Ddk2nlXkYl4-eTFOKZnWUHHwWfIjjcDLVUVQaoCxlp5JffGFSSYrq9vQowDhYrtrovh-96douMqcd_MHuvg51Ew6n4m97gVlhg9ju22qBaFsFEwOO_IN2dxm6D8E2M8ddbTV9cLyXqVg-qvXjN-Q0XcR58-uF_l-ceTC_M7xD7HwliSJ-8BNTmP_VgqJeDKFYScFUopd_S4UgYVbiPS9l-RatfAEI2V7eVWuuuqAd_TxmPkA3lC1cAwC1hEZVGyU47pCf2CRDX9ta6O80&t=AQKlnCKnt_EQtje3RLc"
+          "spend": 149849.48,
+          "roas": 1.5336,
+          "conv_value": 229816.51,
+          "purchases": 121,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIjLSGV27a8SZIzec11mmzWxTikVKpxSg4aWWhAyCZTuXSViyaKo3L8e8U7eIgchHsRCSFtjLdTmESl7eaCxgUNd_V9Jtu_hB9X-HuXZF2iYlGizS5-xRhc9DKbz6M8fsYdSOPIGHifMYuTiUQVdjeLlTMterdpmekmXPKl8NGAMsU9YiS0Z60JyHTL8kf3MICVMnLuLYyjOQ9lVwl8hHoQ7DhHKaXHloRvy4BEnJmcsFSrb2M53kwjSPrIA31ghJ-w5SECxONMTDYV6t_pu-UyMM9SFtlamUgZi-UMlE7-GLCON4PxesvNbGs0cbQX7AaZui7QTrT4PQIaNoc0m4cA_m6z9xruxgXUm2JjLwGWtNBBoB8o8xfr-AOVwa7w1cBhqA8AZTuocFFLN_Eyl_xSssQMSVxKbsNpA9NcGSArvKegrsatCrsZ_Bvg3H2iVgo&t=AQJ7_RdkksZNseIQT9I"
         },
         {
           "ad_name": "December2026-Folds-Into-Its-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-02.12.2026",
           "ad_id": "120250779032260298",
           "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
-          "spend": 103511.18,
-          "roas": 2.1558,
-          "conv_value": 223152.8,
-          "purchases": 71,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ9KYs2jbGOxBtdwJcepHQZtviGWgMyn-09R9IoleN9hMqYZyqqaa5xZEfE82M7bsJXMMg1c-2eWVkITiZL4mERTr4j7WOKWW2yolywM0f1K9xx6v4IU34IwOkC5SCuLqcFoUZDGvUUZqXiJ6qpyk01b5OCTDRsx20gw9NhWPdR6cqDARCDG2K2NvbvKH4keoXBqEnyPAn6DejKEyNLZRmRUN3ZYqd54I8Z5SnZecLRT9BWH07qwA_pcG7KQOuZjYmLeXRDDAg_G_IDldEdyTGXW0-NSDvvkEi3wKWmGhgg5zjkvhOPyk9y6zIZ9Xhm-NS1sh5DTM46mkFn6vRwnm2scVaOQW08gxW_4xEYjrghj3KjyeIwDdTml5quik5RuVEaWsm30HW0Cu0cFFppp_H7LSZrOcLGWkFtpR4kRH9-LJzKR2Fc9YYBRO132qpMpJw&t=AQJc3NoDqXI-wgV6Gvo"
-        },
-        {
-          "ad_name": "November2026-Which-Colour-AI-Polar-Fleece-Jacket-MB13-Static-Creative-Flatlay-Internal-24.11.2026",
-          "ad_id": "120250635411460298",
-          "adset_name": "Pros-Outerwear-Jackets-TSQ-Broad-Statics-19.10.2026",
-          "spend": 70901.11,
-          "roas": 2.1514,
-          "conv_value": 152535.41,
-          "purchases": 93,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQISxH7dWIWvlYSBXBdaiEyHlAcJSAK9VfynNzNTJtrcfLt8PXWuds21Oa5VYzuyLhNhq8sH-DVlf9vnwKg1zJm3ofofKUMEFqOxmWnb18deHTab5uvDgYrvCOnJO-QBXJa-7PlpZ3XKxf1kvcfxLop1ZaQoKwaKUeeghNSadPy5MXSGXyBmY45xbEPqWejM3ppENSJkmElQ8060F-XBpCwmTwYLxKzrxgnFxmoxYRL-LH_ZVQ9I6toPrfogs_oL4ro_sJiPPhEZqh_kAc0C8dsdYyJbBNRYhipruZLsYP_04VJtfGBgRrMVCd5P9meE-nVBHUJ81yh2xAEa-PdwB-S-s_COfIf0ZsvQZpU7fnpjdO4rtxkX6WxKP9ClvaL88ceEMuQfjoEdQvvlue1t200hUobgpMe090ByDaZSDcGSqdibea--Dqh4uDfCKIzfCa4&t=AQLFh2sWhjegey48Kcg"
-        },
-        {
-          "ad_name": "October2026-Outrun-The-Wind-AI-Puffer-Jackets-MB53-Static-Model-Internal-19.10.2026",
-          "ad_id": "120250463125750298",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 65146.87,
-          "roas": 1.2803,
-          "conv_value": 83405.0,
-          "purchases": 28,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLmh6BJeasuT-0Aed-z4WYYZeMl8LqIkMFKrZSu_tvJoA0FU6AZxO9an4ux4G0gaC55tAXV1vpUWoUgpwr9jV53-n3Vx6rBMw33mIM9X28J1dcMJyW1hiB2hOqaE8FUa_h7ty-fD3EMoM2gkUcjd7qyyQshYaPk46LREYORIS60Cus7hM39PbE7Iz9rjw67edSozwWIUfyHVx1SkT0NIJJ_i17pw7-rzTLMrS9wOUpPa0gDDxnLGrqAvSgWG-MlsnCg7DfA3B6YuESjJPqx5oAaJ2Z-dOHuhC0U3ga-rsICmZfbBEFY47xH_9gNU73QMBiFXUUGZsgBBzxXYkeDy3rA0uHquUIUShuUlXS3cZAak_EhrEp-A3NXRt4QEIOHAKKGIz6hARf9InChl5iNPGz3outcFpxdkT7Hv4Z9VDo33shdM4_v9DwB9d5aerPUoKk&t=AQKL6GeNxY8FJmg3a9Q"
-        },
-        {
-          "ad_name": "November2026-The-Cold-Doesnt-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-23.11.2026",
-          "ad_id": "120250668436970298",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 60279.76,
-          "roas": 1.8758,
-          "conv_value": 113074.17,
-          "purchases": 36,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKPLQ1h_SPdjFIuFlKVs4v6-SsWWEsGp1qrARxMTS2Fb19teG4MB4vCP4JterNOsgpNnx2uBUKB0UR20HryWoPMtiCNA0HTvInKVczfUU4rLqZjbifhPDUV4s6_sryxxeSpE042zFjLGHFChK0UbhiEA0jwUn8ei77pOY0dvit3bK1BxBRGJ3n1M87DijfbA7-yYZII8tfeNmHrOUnSqZrvXJTunB5vbBDfN_glAfUrIXDZeTuRv4DZ5Q_vIIYp5Ts_gYxuuvS6MHhF4RL7qt7AqoPRepuBPj7F5wDN1WQb64fTkqigFzdNZRUoY31HNT1sES-e7JltmQFsAU0q9BuKMeOZDqufjaNtU10gNxqm-JiIVGW9Jdk8W4jSREb6rnam4H7nXpqZLCYIkzzplzVIaV7Jg-odHY_zaaORReCgDUueY1kEjyZmEuDW2IiPI74&t=AQKYz4_wYylCIvsXVOs"
+          "spend": 108530.42,
+          "roas": 1.9901,
+          "conv_value": 215985.23,
+          "purchases": 72,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJpF868bwWvzzcrI79aOilPjLww-nEnnlcVPQx10mx7hFlVzri40TNNUcFTGH1iEYOXkG-Lgd3NUWEzo2q7KAAkD_fbBd9dvgNB0_pPWmFD9ZqSD6-4SRiR0_dPbcDE76LP-b8dXH39ViKgSILFmlb60xbdCTPKyeU14TsdKR8rs8KK29clSPtT21TIH-qspsNeNOEJG2Rh-EJoDOuHe-w2BEAOTAEauXKRgWzWY6VNjV1t4bePEYfAEkZNSNlMHTNva1K4fcVcDpTPblz06bzxhvds2d89WRItTgc1MKnXJekCNvW9rA_I9tlydFXasB4P8O1Ee9v4WCzVk4X9go-mmy7ghWz7OzUqIUJvu9EE6vwVwzmD3AJ-GB6qn5WDSx4YwOA5xbLA4sgdgb-PQzrmzkILuwCtbnv_cGe82Cd2Gzle8s603oodttDU1o0u8do&t=AQL78a4o6F45sTavvzw"
         },
         {
           "ad_name": "December2026-When-Its-Puffer-Jacket-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-04.12.2026",
           "ad_id": "120250824503370298",
           "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
-          "spend": 54317.24,
-          "roas": 2.3758,
-          "conv_value": 129045.14,
-          "purchases": 36,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIAIViIZ9t818T7Zot3VPAZFnLXfeOQrEW_RPIEWpxNdRmtJeNElnOEGu-CNWPojtdbpJuGbXKOfjUS9RtWKZ0eubybSS1ImsXS44E2G_LDe2uyMPVSZJr0dFArNKmU0VHlKv6Kwa4yz7FaE_8wE05lLYnZEeqMTtJCKFP5-h00Dm75jdq70e310zxAtMVZxPa61PZwKOk0SrC_yPJRb2ODSWzjXAU8bAqIR4YASe2GsE431wLI1LbXDdiIue6aXq1u9tit3oS4WXis4GL1pyFJBGAKCQZa0uM7c-9ZWTz8D6nDWADvw-tHbI58IkHoDE05RusaguzEJPB1yCMJUD7Ek0KqkqkAZ61yld0Ux-a3ll_OAq9Jmrni7_Hrp9wgTkN1zSgTCrqflCxiJIsjtKm2RgV-U-l4IZM5CCviJANJR_WedK78p9zwoP71Xe62aQI&t=AQLUR8lcouB1erRPYR4"
+          "spend": 73263.46,
+          "roas": 2.0946,
+          "conv_value": 153456.02,
+          "purchases": 49,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQICtigWM26NXxiYrgHz_nU1JcldY1OwnWtWdcJZ4OIkZFN-qvNGLMgYliJgMANUIjq5nwxn2xY6bZEuXJbHgOAXuvRUtOGsuDIIOfOykhj9pP3ECBpn2O6djjculEC4rkb-Q0rRvgt0aUQYlV1pK8HkIBmNbByBx71YMIbTOkJEW7woZwxi3xjv8Ez2DgEpmcnOGcWWrR5EO8VxL5xdmKPlzOghs8pegbtuh_uzTCh686JbRQ64JXNOT5fS7ErQVmYlvtQ6YAoyD-DG3wfpriBseEK8jAIiXEHiLbpPFmgFWmC84MF1PX2OINmUYDQZUz3ySOd7J-3aboclSQm1K3DlYepNfABw6fjjaG9FEk2QELS2bllP2-NvnwSsh8uQKYuBHPjbCBqbGRhUQ9HuVrF5rkzBhuRJMG4R9HhPfCKmtiO-H4UH3UhgsJtizt72HL4&t=AQLsfWeUrTMvejQ9B8Y"
         },
         {
-          "ad_name": "November2026-Trend-Alert-Caramel-Brown-AI-Canvas-Jackets-MB43-Static-Creative-Flatlay-Internal-13.11.2026",
-          "ad_id": "120250464481000298",
-          "adset_name": "Pros-Canvas-Jacket-TSQ-Broad-Statics-13.11.2026",
-          "spend": 50703.41,
-          "roas": 1.8158,
-          "conv_value": 92068.54,
-          "purchases": 33,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK30RJpJQoSn1eN_r4xfjzZEvRAjjji0cTm8f-5HcF6ORsarzfzkNV8TSz73qiQyjiNXPTMYXIy47h8awiO2gE5AjsSeNxxvOfP9zcav7OujyQrg6sYnXIKpHR5ocMFlriMAmWg8YqdBS4_cCx2pTeXmAL8K2V0Qv1dnZnSZqgo_t6Q2nQorq3y75SOVaz4Z4_VzbUotrK23AbFP_uJOApfMx8SXpJHRsyYaDA-hl0YRF_zgf1qlVEdaK_gFyGp8mhCtyhXWnqw9HIh1D-8jSX8hu_affD6QS6TRmPgCr48m_j0J2Y4ET0_VUiqBOmuViI0Q1IBcNzfsWmDbCWoU7HVWIfEJ_L4wWpTID0g1NQsObfwTo_2MXkkup4-ijwR1lcmzYEuIIpeU_wkf5mtRZfCG6AWBn71F2t_fN7qOqYr-6zq0QRwbWhM9OA7XWLXrBs&t=AQK-aB5eDYtFTye9w-Q"
+          "ad_name": "October2026-Outrun-The-Wind-AI-Puffer-Jackets-MB53-Static-Model-Internal-19.10.2026",
+          "ad_id": "120250463125750298",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 63860.85,
+          "roas": 1.1369,
+          "conv_value": 72603.14,
+          "purchases": 24,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKp_Krfw6ueCgg9xRU5xCFhs8zmeEuFgP-ZEiuta808VLnVH0q6JfCrbn44VlK2Ul2AECjeObSFeqi3B-jYhKQSNF9TyRrjcrvncuwRovxSHFfNNuBVYbdwpZb8V_eUtUzOcwXWpMNZb29rkFiLf1_k4EepFzRujR5Pb28vra4yWdvPLZIFoXdx0bik25YHXBOSQGbfYVnDrJRZ7UUruEiqjFIKI5FZLcHG5zhhV3tBcJ1N3M2YOjCyNcMIUcrvCXF9x6dgqXfywzT1u9lgx0ZS_p7NTMa_lJNZ0SykpjQ__bUZRz2Kci8ncwpniCuQ_8xj8Wu0In9GZHCVh8xTsG3AtKOFWl1W_0zjmm7GILkQOwjxFxb61-xDO36JW-GVFUZsYjY1Vr1YDDANuOme7ZMcqFyzvfSqT0w829__y-wyzbUqlwoa9bcB0NnfdlpQDJ0&t=AQJe17aS8gUoQPt19Xo"
         },
         {
-          "ad_name": "December2026-Were-Cool-With-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-02.12.2026",
-          "ad_id": "120250778420050298",
-          "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
-          "spend": 45165.68,
-          "roas": 2.1334,
-          "conv_value": 96356.59,
-          "purchases": 30,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKzs95c3Io1RvXBiDW1RnCWPYOoNJVn9TT8OPSgiTXzIfqR3eEQJId-deGzEezSFWqA3AkRSKVjoDATK7gZtjuvZlj1wCVACggG0mnAr5FuZXBUqsYIFI65z-4iraby0odoJyyAHv4BsD-Xdmg21a8o7Uf2h8OavX9YWH-dDOSsJaF6jSh01mmpDBHsfXLkqW_LsKZJiADFCng09k0AkdOOvG5lTIpBB90r6DJIgLa39LV3nONBnKqRsQEbWXN3FeWIJWj-cC-4b6hffeF1mHfQkE-dpdsuWeAF5SFbC_9WqD2ZZO73prX4q9aHz6nCR6ANQiUb32gPis1g3UMooC6lCBNMLe8xbwPeUgBv_hrXhsZHMa9G7nNR-PnNC_VYtlfVfvRtJhDTIoXLe3PCpb4a6Uuvmem5HokTEVxEq0tVnTGQQOi8j-9mFK7eUS5ODxU&t=AQIudS-q1P3NbOvG7Co"
+          "ad_name": "November2026-The-Cold-Doesnt-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-23.11.2026",
+          "ad_id": "120250668436970298",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 60582.74,
+          "roas": 1.874,
+          "conv_value": 113529.5,
+          "purchases": 38,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIA7QgNdiPO4drQAZSW5OZas_uTSZg5iW25tM8MGCnUizIUj1A6ur-P7AwlicPPq_l72k_68kkvMW2XDCH4cusWthQLVoL5tE1NjIovx8ac4Puh6o8fig2fm9dwbD_s64c4q23xXdIfNXEMS9lILzQiqUkwJk_OOGDzTRYMgfRqL4HGQLQQOTjTFhUNh-DJko4qxM2u_wNwNGz8nz2WCHz2B3awM2Nq8gJ915vYhYk2YvnWRdUvg-hF6ylf67s2BPgLFx0avAjnpXIw2Orzp8h9x-bn8xS0_TilhyZUsUW9d309yImHFaazGWOvLDQ0ffo46_5kOs-8pzZ7-W4-FAk8OZyDTIQAmBVl2Jo-DnA-00P_i3VyC_MDb8ILfakulqBcu7N2UORT6B-fDAm80GotT8yNNzgFsiDOIoiBjtGjNaVdp7k-FxV5eq1v9IX7b7g&t=AQKljN-ntopJvCGB85w"
+        },
+        {
+          "ad_name": "November2026-Which-Colour-AI-Polar-Fleece-Jacket-MB13-Static-Creative-Flatlay-Internal-24.11.2026",
+          "ad_id": "120250635411460298",
+          "adset_name": "Pros-Outerwear-Jackets-TSQ-Broad-Statics-19.10.2026",
+          "spend": 58537.14,
+          "roas": 2.1366,
+          "conv_value": 125072.86,
+          "purchases": 78,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK1uL7HCb0SBZEz73ii0oZFtPbxY2FSFzwsNVhthCPtUJd2bCaef1NrlSMlbnlTLXUbE0zKTQZGh6s3ukKUtA4Nyp3X9ARKpHVy5y7YF0yFGwJqlE4oBIZlFAItAGfDFFB9kP2J6HQs8KpPknsQFFenfqeq1DpQpj3JyAi9gRtnIgnEud3yDgcEas7TRQssNWhOjHf3Juf6_7POa28m7t2L04gzyA7holXvURlMOCmbF5bdQoV2KDG5e3kOM15JQ9VK0Z7ZuDntsEXtfEAc8g0qEBp7b0RjTG67CCGk7ObEZ_MYru8DpYMeQc10tm_-YBsSCOVY3kz6cL3tWcfsZSFIKfXVMm3XhK9ZZ3ZY4t83myotKZkbxm1VdYM5-fcAYCNUme_KfuOYL2EmG6ZJb2NeEXK7LEMj4yeCS5XOvH_gTm4Xr7yxKEjEX3sKcHE34u8&t=AQKdJ6XN8ZSHoDQNIDc"
         },
         {
           "ad_name": "November2026-Winter-Is-Coming-AI-Polar-Fleece-Jacket-MB13-Static-Product-Romance-Internal-24.11.2026",
           "ad_id": "120250635248370298",
           "adset_name": "Pros-Outerwear-Jackets-TSQ-Broad-Statics-19.10.2026",
-          "spend": 41812.8,
-          "roas": 2.4664,
-          "conv_value": 103125.72,
-          "purchases": 57,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKFFziKm4QdBPy9dVHK8OA91DUfXCGDs2UfvZc1fV0wOqVAvdK6NJ5FQ0gco3awxy9h1kcS7VmPazwnXErCMf4yx6pyy6qPzt2bwi8fHiBi_gTsfNGFtaDWsEx5XgKT2gH0Yb_ovEgNTN9jAclRKLmJBNBUsVKjw77x-2T_3pkNPX2d_BJfjobd6P_ku_MIrROthkXDF6WChQ_gkiE32ZG1hoO2qmjJJS_TtudvJsehFzlyWj8K6xo480q3xXGGB1HvlAKxSgRVrXPfLCh_U6LZx0Er3tgfWt0P3vm3sjNHKIedaWUgygBfC3Mi9BQkKc1hdeCHqAbPvNCz4TxnhZjQ3O99Q-pfF-yJanGPcyPIWz9pOSKiVNUF5_tfnEjAqDVFnsO3iVkotXy6tLGIMqo4W6O5YNpjmWbaDhrdJrLF8X6VlngMXcRSlIvCmgQCjsA&t=AQIN3TFe5dW-jd_CKIU"
+          "spend": 53660.83,
+          "roas": 2.003,
+          "conv_value": 107481.61,
+          "purchases": 63,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLP2t4ptAUhsi3uS0oUVkICJFR4VUL-MjA1EXvOiS54SvszkoE3SbL74ep5BQ2cpCYKT6uk6NKc4Y9ahIuNgmir-4zyiIR_cDJSRIb__hBmCjRCLawUinDnjATI4YYaHGipV8UPzS3k84cZX9DQ-E968AQE79aG1JFdiwMiOaXGP3WZsPYayBmJrgzmkbnhDFx1ri_nz4-0p3yp5EDRO3lirW8q1GWP_Du6rL4gt4kTIhhRkdzH41EP1YAt4LCGFA22R3iUuVI4reAdK4V1jxQbDi31yhT0EEBFK-NqUU-VE9cnZ0riyq08-Grx3qjcn5qRAUpPcj_NN26V3_Z1J7HVmhVJTGWr_j2RRshDNbs56mKo0vELP3gmZCZEneFmDLcHNiyMeftwtdJO1wOM-keZN-aJcrkLKEJZbu6ZLSuOXyJ-6KeCGF2fIaFQtUzrxhE&t=AQJasaObvMbqvuVp9F8"
+        },
+        {
+          "ad_name": "November2026-Trend-Alert-Caramel-Brown-AI-Canvas-Jackets-MB43-Static-Creative-Flatlay-Internal-13.11.2026",
+          "ad_id": "120250464481000298",
+          "adset_name": "Pros-Canvas-Jacket-TSQ-Broad-Statics-13.11.2026",
+          "spend": 50905.87,
+          "roas": 1.7104,
+          "conv_value": 87070.79,
+          "purchases": 32,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJwwuhnBENtFBDRh0dVmI3HuOJ80hFUiBjUv0o9_my6ygFRwwVEfSpsVbtbDGi2QdtZO1fnD--Z4vqLF0HxEpNHeK5HQ7lDsYebpD12ONjbEpY3tukXOd_1zEyaLg_jnT7gblhg9rUWGa_eP4dL5CU5TQ_FmTP5J44MqlCl4SvZgfhYn-VcCJS7Jd1yRVxofU0m05Y22UU4nUBaVTfZc66UhwTgcSg3vuEXngDGdya71Bgs6M-0sb-_rlxc_lJl5tvdhjSh275S0LBSe79RMhCcRiLj2pPLwVLIodphysWQMMg7ZN2S-Lu0Jd7ItapnoSpYOLMoiOY82K_SqJcr7K8nAkFGkEerswlrHA3hWeYCLJG8tkbwqg2XMmLtQuUi-EchPTk8PSUJVODQ_qkiafi2iWiMITnxzI51b26w5G6MLAoT9BgmNTu49EwQpCcTXdE&t=AQJS6qfOegdgvWTNv0k"
+        },
+        {
+          "ad_name": "December2026-Were-Cool-With-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-02.12.2026",
+          "ad_id": "120250778420050298",
+          "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
+          "spend": 45482.41,
+          "roas": 2.0989,
+          "conv_value": 95464.73,
+          "purchases": 34,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQICiObDjW1PEBQhcD3cOmsW960yk9O8TlHS23dPAotQLXGfs0_0dNCc_Eb13KKtFuW-MhpoahhD6jeVledn8-VClPngQetUhcm2j-PgTvKkAGTHJ79I9HDvlk4vIK4sG8SmkGozlsQHJcjbbb580fEsYFaWndY8Z0gWh8pMJfKfX-DPm60wuFhNEH-TErPVUikwRhT_hCvpxqhoHwb4fWKS_0HH4Ohl448aLAHpnV7LJuJ6Kw1jLSjVGhaicQG-Cf7MqAfRSGfGgnJVnEMaB6878kbvyxvwHs2IQyP55-TcA6Hw5wIb_9n9dtjTx6CpI4xYeYXEDqzMIF_VawTlxFfUkUEEdPn0i_Vbt7x-alRSWsty21t_ws8FGgkSGX6uy8Vtjsp91zS_HJSyNTRKB1QMOVV_YqM3cZ4iaccZ9Ju35vlvN9hx1tbhEi4Zgd56mrA&t=AQIw46BTvgOYAhGGfTE"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
-        "ads": 21,
-        "spend": 449428.79,
-        "share": 35.7,
+        "ads": 23,
+        "spend": 496395.85,
+        "share": 38.6,
         "best": {
           "ad_name": "December2026-The-Puffer-That-Fits-AI-Puffer-Jackets-MB52-Static-Creative-Flatlay-Internal-02.12.2026",
           "ad_id": "120250778952290298",
           "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
-          "spend": 12523.71,
-          "roas": 3.6349,
-          "conv_value": 45521.89,
-          "purchases": 15,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLqqAzxzSc5tjsnglPMGX82ikpBZCrbNt4AD-wfs49lqXM0iyoq98fzbTHPLBK37mZ8t0jR3LKPnBKa-58jd1nFhV0qYGukwoZ5JPBQ2sHDzJ4h-_EBKHsMRPGtpuFrbHjaTbis3Yhp6duaU1Il1W2mfJXyupA4axkdbTlgt4dvhv8jZ9saFRa55yF6fwyTT8OdfWUk0Mj1YUvtMUdTTWHKDC-5j1hbApwlKvAzyDU09IErWMKG6Az7AIOF-djnkvnaeU_2Bwz4o0Rr7lHfrUztuvKfx0hYdjmRm5s0qKBu5Rdq3NKbF61ARGv0EgBneusFsvIS5qvi77Tb2LQzumLRmLCpWGEEzROYuUT9GNeBczY7QrdiLkBRY1efZ5i3RdmDocBfy4qBpiBmJWcd0xpPaLmeyRDCKDYl_zVPwONV3oomu0_LKn-4CD9-Y7KQMKE&t=AQJByNTJjnyq72CEj-w"
+          "spend": 21339.2,
+          "roas": 2.4227,
+          "conv_value": 51698.07,
+          "purchases": 17,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLoWpETuzK5BwGiLijZEJAYga8Sdk1fDYLD9ogEPVQ-GrpPpJW05scKm5YCd2ssME1StKje-BVXisp4_ik6yc7e6bCS7uAAN7s4ai_wthH0P_6rUP5QjxTXtKIJxnaecFSIhpCmU-cU40wmXcRLILocq4Rqa6k-TLlucPopLEVoMdYSk9RxMTAMHRTD2Q2wW4qHJjI2C1oNfeBi71YgBI27NjNEFBqzt6rkfU1hbw-66XdIH_Eg7gHzxlj09nnaj8mNnkzOT-TihBDAtoL_zTseL2tz9KhLGYfMKk_aq2eWlhcUjRBehqNEdq2s52yXWWAW3oCubtWmtuKucpPQTfaBBxWCctPCgFBvbenD76jPB7ylCdyIkLq-FLswyCvk-eeyhcocEa9Vumm_iNorDeHSiX70dWMguXgrgZd2nK74fWOYgXwp5ReT7hbtdGy2GcY&t=AQK2K-Hg5VtVvzTxMoE"
         },
         "best_all": {
-          "roas": 3.6349,
-          "label": "DEC",
-          "is_view": true,
-          "ad_name": "December2026-The-Puffer-That-Fits-AI-Puffer-Jackets-MB52-Static-Creative-Flatlay-Internal-02.12.2026"
+          "roas": 3.3196,
+          "label": "OCT",
+          "is_view": false,
+          "ad_name": "October2026-Winter-Without-AI-Puffer-Jackets-MB53-Static-Creative-Flatlay-Internal-19.10.2026"
         }
       },
       "hidden_ads": [
         {
+          "ad_name": "November2026-Its-Ultra-Light-AI-Puffer-Jackets-MB52-Static-Creative-Flatlay-Internal-04.11.2026",
+          "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
+          "spend": 4361.6,
+          "roas": 1.0344,
+          "purchases": 1
+        },
+        {
           "ad_name": "November2026-Hood-Up-Warmth-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-06.11.2026",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 4773.06,
-          "roas": 0.3963,
+          "spend": 4266.9,
+          "roas": 0.4433,
           "purchases": 1
         },
         {
           "ad_name": "November2026-The-New-Puffer-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-14.11.2026",
           "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
-          "spend": 4709.03,
-          "roas": 0.6693,
-          "purchases": 1
-        },
-        {
-          "ad_name": "November2026-Its-Ultra-Light-AI-Puffer-Jackets-MB52-Static-Creative-Flatlay-Internal-04.11.2026",
-          "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
-          "spend": 4707.37,
+          "spend": 3893.95,
           "roas": 0.0,
           "purchases": 0
         },
         {
-          "ad_name": "November2026-Suede-Collar-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-13.11.2026",
-          "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
-          "spend": 4420.3,
-          "roas": 3.2572,
-          "purchases": 4
-        },
-        {
-          "ad_name": "December2026-Your-Plus-One-For-AI-Polar-Fleece-Jacket-MB13-Static-Creative-Flatlay-Internal-04.12.2026",
-          "adset_name": "Pros-Outerwear-Jackets-TSQ-Broad-Statics-19.10.2026",
-          "spend": 4050.06,
-          "roas": 2.8791,
-          "purchases": 7
-        },
-        {
-          "ad_name": "November2026-Classic-Utility-Green-Canvas-Jackets-MB33-Static-Creative-Flatlay-Internal-16.11.2026",
-          "adset_name": "Pros-Canvas-Jacket-TSQ-Broad-Statics-13.11.2026",
-          "spend": 3727.45,
-          "roas": 1.769,
-          "purchases": 3
-        },
-        {
           "ad_name": "November2026-The-New-Puffer-Has-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-16.11.2026",
           "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
-          "spend": 3715.29,
-          "roas": 1.241,
-          "purchases": 1
+          "spend": 3619.24,
+          "roas": 0.0,
+          "purchases": 0
         },
         {
-          "ad_name": "November2026-One-Collab-145-East-AI-Denim-Jackets-MB32-Static-Creative-Flatlay-Internal-27.11.2026",
-          "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
-          "spend": 3631.95,
-          "roas": 0.0575,
-          "purchases": 0
+          "ad_name": "November2026-Winter-Without-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-05.11.2026",
+          "adset_name": "Pros-Outerwear-Jackets-TSQ-Broad-Statics-19.10.2026",
+          "spend": 3564.22,
+          "roas": 3.2848,
+          "purchases": 5
         },
         {
           "ad_name": "November2026-Three-Colours-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-23.11.2026",
           "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
-          "spend": 3432.78,
-          "roas": 0.8606,
-          "purchases": 1
-        },
-        {
-          "ad_name": "November2026-This-Puffer-Breaks-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-14.11.2026",
-          "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
-          "spend": 3089.39,
-          "roas": 1.1714,
+          "spend": 3502.48,
+          "roas": 0.8435,
           "purchases": 1
         },
         {
           "ad_name": "December2026-Top-Of-The-Trend-AI-Denim-Jackets-MB44-Static-Model-Internal-04.12.2026",
           "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
-          "spend": 3064.29,
+          "spend": 3449.56,
           "roas": 0.0,
           "purchases": 0
+        },
+        {
+          "ad_name": "November2026-One-Collab-145-East-AI-Denim-Jackets-MB32-Static-Creative-Flatlay-Internal-27.11.2026",
+          "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
+          "spend": 3230.34,
+          "roas": 0.0647,
+          "purchases": 1
+        },
+        {
+          "ad_name": "November2026-This-Puffer-Breaks-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-14.11.2026",
+          "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
+          "spend": 3137.11,
+          "roas": 1.1536,
+          "purchases": 1
+        },
+        {
+          "ad_name": "December2026-Your-Plus-One-For-AI-Polar-Fleece-Jacket-MB13-Static-Creative-Flatlay-Internal-04.12.2026",
+          "adset_name": "Pros-Outerwear-Jackets-TSQ-Broad-Statics-19.10.2026",
+          "spend": 3056.38,
+          "roas": 1.8408,
+          "purchases": 4
         },
         {
           "ad_name": "November2026-Thats-One-Good-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-13.11.2026",
           "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
-          "spend": 2733.61,
-          "roas": 1.7364,
-          "purchases": 3
-        },
-        {
-          "ad_name": "December2026-Denim-With-A-Plaid-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-03.12.2026",
-          "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
-          "spend": 2396.22,
-          "roas": 0.0,
-          "purchases": 0
-        },
-        {
-          "ad_name": "November2026-Show-Off-The-145-East-AI-Denim-Jackets-MB32-Static-Creative-Flatlay-Internal-27.11.2026",
-          "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
-          "spend": 2388.06,
-          "roas": 1.3437,
-          "purchases": 1
+          "spend": 3010.99,
+          "roas": 1.1126,
+          "purchases": 2
         },
         {
           "ad_name": "November2026-A-Red-Hot-145-East-AI-Denim-Jackets-MB32-Static-Creative-Flatlay-Internal-27.11.2026",
           "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
-          "spend": 2114.31,
+          "spend": 2391.06,
           "roas": 0.0,
           "purchases": 0
+        },
+        {
+          "ad_name": "October2026-Mayank-No-Copy-Lifestyle-AI-Puffer-Jackets-MB53-Static-Model-Internal-19.10.2026",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 2168.58,
+          "roas": 0.0239,
+          "purchases": 0
+        },
+        {
+          "ad_name": "November2026-The-Easiest-Layering-AI-Puffer-Jackets-MB50-Static-Model-Internal-14.11.2026",
+          "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
+          "spend": 1926.15,
+          "roas": 2.1512,
+          "purchases": 1
+        },
+        {
+          "ad_name": "November2026-Show-Off-The-145-East-AI-Denim-Jackets-MB32-Static-Creative-Flatlay-Internal-27.11.2026",
+          "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
+          "spend": 1896.43,
+          "roas": 1.692,
+          "purchases": 1
         }
       ]
     },
@@ -1240,153 +1271,153 @@
       "group": "Winter Overview",
       "group_emoji": "\u2744\ufe0f",
       "order": 2002,
-      "total_ads": 26,
-      "total_purchases": 630,
+      "total_ads": 27,
+      "total_purchases": 574,
       "group_summary": true,
-      "total_spend": 653762.55,
-      "blended_roas": 1.4440978609129569,
+      "total_spend": 596877.5300000003,
+      "blended_roas": 1.4407782782508158,
       "top_ads": [
         {
           "ad_name": "October2026-Youre-Sorted-AI-Thermal-R68-Static-Product-Romance-Internal-21.10.2026",
           "ad_id": "120250044684820298",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 128811.44,
-          "roas": 1.3092,
-          "conv_value": 168634.03,
-          "purchases": 79,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKeVYXHtSPVt49GzQyEYXQcLl8RfUm5p_fdfoQLFXeqUMk94MLLaOb2wg9T5x8bAVemU93GrUIpinhf0_dTEoATCbrJwkZL3JC2jmcb9i3ajh0-Ery86TW-pGugunNlU5yvc5X98_h255Sax88-x1hOFJbKEWlsYdokWiV9oIssjOlFjzzF6l0BSAxprg7AQtUskbqSxiPWcAJ1j2iXyaZWkVXNuAUnN15X1pKr8SSVig5SE-uDpTfLWV2ABge3tzb8v2pBPrlzNvl2jPlW5fHglNE87u79s08rPeIFiQWpnPymNwTwFxedbAx8L2fp_OqKoW-zjJ1T3zlnrxrDmKiaaTpJlJETsAS4eb-o9fqaojdroqpunEXCAUACyNcp9Mz6remQhw37hub-TUHagmFJPJ4MgZJ2gkO9UsOH7t6xBF6IT0LZk0aKFzOA7NHwCcw&t=AQJQcVBl_gPunxvs5us"
+          "spend": 135415.8,
+          "roas": 1.2644,
+          "conv_value": 171219.95,
+          "purchases": 86,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLeMCptFTWdMpKOwVeEPHE8CLoPEkHf7v42N0ibVMt9bmq6qSpNm6mEira8sIro7C0c8adCuNdU7dVuPIowzy1yWzGWVvoTOyuz2My9EWg-ts0_2u_BTv3b7a5LDVX0JW_s5n8on9EAiuy18--UQwCVemxU5cleObF0miCfG-AqTwbVIEx5NaODxefyiaM3HIEkXeAlYBV8YpEt4BD6PkWqh2cxMXbiVisGtdIu0hPBIml92gnK61srPxPOtZirxt_FUFc2WsR3jkl_IN2FzEuPnVgi2SdDKHcB1TTqx_2M8YftUad0IbvmMw0mYovZDl6ivbx9urkDzvsyKPdh2ZHQeSJJimHXkvd-7znkhG6LyaK9bWeq-z-Iq9ftSj8itFVAru8Wx5mX-VoUzSvCf_NvEX4F0f4T8fmu4zi0cabfl0Xrv-eirboHuORERKmIdwc&t=AQIgdM9twkq436mdl4w"
         },
         {
           "ad_name": "October2026-HeatTech-AI-VO-4-Thermal-R68-Static-Model-Internal-21.10.2026",
           "ad_id": "120250463145870298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 109316.17,
-          "roas": 1.5626,
-          "conv_value": 170820.84,
-          "purchases": 141,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJSBYo8G7Tey3fNfgKiVPtvh-LRdXKvO8xH1Gh4rd3JiYU4Lb9Vk98L1i2Vib3bj_Q4KYvQDBgz8tRqBs9egf2ZLoOrsuUaW5aoYumbpicffAXcZyjVWKvlAAs11iNq6AnTjmgYMfbGrRZR5zxzrz38lMzpGYkL9-qU8OrKsqOFinpcXUQeoNYd2P6pYdjU6TI5QVYDoZyGbns81WqCGTbY9os6tteCQuIQeIllMoqDC7h1qWv7-OO3fkSTAPw_qnLiUOwqjSgtdwql6Bd-UEnHIvnZUJtCsr5YFE-yTP8ISFFcMh7C4wX6uHfkKpHdJzXPUij2mCwtz-JnYabYqTnWD7Nf3P3D7uOlKmtivffriVR-zdWVahd2W21cL-XtTtAeGb9A1Fig7ekNMewU6VpM9HQI8Sljb7eNBDjXuWEkaTPlcH-zrAlR1lkmRo6NHk4&t=AQIUraDpm2DTjmwmB0Q"
-        },
-        {
-          "ad_name": "October2026-HeatTech-AI-VO-Thermal-R68-Static-Model-Internal-21.10.2026",
-          "ad_id": "120250463143810298",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 78902.45,
-          "roas": 1.6146,
-          "conv_value": 127394.95,
-          "purchases": 102,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL46PYXBRqgCxgfYvGo3CN8-rDIBvNAu3V9Djboj-lWPrbFjgC1O19A-YjBHQ61NIMSc2RxYyh55qo6ogtp4oWf6g_PLB4Jm2Ory7WAkVczqVCby9MWnFQKrhlZXahTfejo5QqAdYmQ3C9mFRD0HGFQVYmrzslZ3WRInxm4iKJv4M4vI42GFbWNouNMpBtqdoTRNtMyKtzTc3_UD-bMMjaWGYuU0Zq9RccPo7vrwFdaOKdcDlTfEaheVcsgIQH1KvYE1xnNfl2Ex4iFeowcky_Wbhe3nrAd42JP9J_-bjkSZ_YeCFR-ooK8IOcWUWu2w9Q2qBE7WCtPARRmgqOkLQdLznDd7uH5kpWyuuNN2TygaPdAZ3Uk6AJsxlCmoOwx-KrigrKO3Mc4w7sFZr-5tkti4pI6119oGG7_vdAmUMB6e-vjls7SRr2zastmZFnTHvA&t=AQKWOGLb5_-se_Xc_Lo"
+          "spend": 88214.09,
+          "roas": 1.6589,
+          "conv_value": 146334.47,
+          "purchases": 123,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLusezvXe25nBNU0fz-0NmihgMYj-Ro7SRihx_zXGa9Dz75NVEwvHnAxTDAp6Z5VYADgE-up_PmdA3UyBcbJ59I7KXGZ5PV7aE5aTQeoab5A7uTAt24ZopdFjgckWgteXva5fYE_oxw5ODPbSq5NkSHZwRZk_3bC9wtRaN0Zh_ADkQKSUd-PnwKmzk7wdGccvEaYXK4hxjGwX5G57bC63nfU_FaigNHATONxYL9QiIkxzS1DzwhAl3U_Yr3xBvDS3TpzkYQF1MDCBoeFnIje3AGcAGATwhFNBHY8G_TkEvWQfZJagemGdb1s5pHUnLyTnymmzuLNowE8n5lgOlPQQAeGNWckUd-DdrZOacVzIGnyaDBW2gqvoRsOdHTrDQaVzzyJtYx1AmPJtnRiFmuYrisQRIFBKluoHW-4EVmLT0ILRQzE_qoelwHnfuLzavFjQs&t=AQKIma4AUNgWRwy2pzs"
         },
         {
           "ad_name": "November2026-Warmth-Stays-In-AI-Thermal-R68-Static-Model-Internal-06.11.2026",
           "ad_id": "120250336887410298",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 72190.55,
-          "roas": 1.5641,
-          "conv_value": 112911.58,
-          "purchases": 85,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL6J-NY3-4bIDcB3jChF7cfF4kKujkVvTd3RtXAizFMiiNDNZgV4WvLcO4FvTEI5sMwQj6rw_zWtk8e0cdcx1WwuNN8Baj1W8fH6OngYkW1Qgkea6gwAc3ZKvpNU4vhAu8dQEePtmkAOFGuNPIISIAisvv2wixgbfBYKWkXL7g9y2WiVE1d2Ky4TFwHqMTxAPd-pisXsoEGXv7Ccd0LWW5aHYVMZZJzBRFMbw_0LBJEEFugPHDtck6SqqK_hyhmML9r2lDESJ0Tbr_zOvRDaMrq3m0N5g6I_FGKaKTPDt2oGb8jr7ctDD6d08iXC0WJ5Rf2_lo2lpbVFk94BnOQ8NgiI0ckJBQEnH-Rd7URre6WLfQK_C7snU7-Av4QYHbfwskUFbwCx7Zij9zZmAcbKupbtq4j-jxOGUGDXOKsp0PRg13jq1sSIB8haU9XMXD0WtQ&t=AQKpxvY_n2ZNHEw1Lv0"
+          "spend": 65243.92,
+          "roas": 1.5753,
+          "conv_value": 102780.64,
+          "purchases": 78,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIYpf4b80uCAjznN6nMrTQp8Be4ueIc8Vw21vkMjOMT2f5Gglbe-2zWqEnZe_D4aaqYygvRblnB9c8Dph9vU5vXTw67iZIPUEySgFKXl41F6X6shej98RPRtanO2kx5JkscsI6GYRjbaq6H_TEFX8gKMkUMxyBQFTvkuqZsSf9f3G6qOe1Vfi1xEdl9Mf5WVS5c8rkeBlhJs4P3tnqIfy6WTJRrRWPEOryWeV5qNZJ2lUVxKCJPc-fN-sFPqpmkzS4pcXEuaF9mhV3Gyp0xKVk68IHESnNX86RoSEhMTkdzHB_Wrd6cn_U4yrbLda8MmUmEjQ--3VnvPlP_CYJ4A7tc4LQAtnsJfkAUXSv2mBkvzf2obA3K-_kPNMqQ_DDwIBar96RBzV2q4YwL2IyChQ5lGBj80fqN6vGFA1tvf5iHLkRR1zB23uIlVkk_MJNEwLI&t=AQKN-s-a98EPcu0Pk-4"
+        },
+        {
+          "ad_name": "October2026-HeatTech-AI-VO-Thermal-R68-Static-Model-Internal-21.10.2026",
+          "ad_id": "120250463143810298",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 57786.0,
+          "roas": 1.6709,
+          "conv_value": 96553.65,
+          "purchases": 77,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJCq1DfjbZwERZTYphEpVqFubGEFjAdOkvsYDX9ECZmhbRs9bNdp0sQ-EL1tolt5Lnlo2C899n1sZQyuup_GF9-rhh4OmINP4wH1VdE1YA9UWysTZM44TzT-ofSYCfGrbRpDachu9_ktoFxCa7r7frVxYB_WjxtCzrOyi6JzhbJR2Fgc9ghMGp9IR_CxG_eHEN2wqcHdZm4wHKFpt190uK2dFctdNLJHcBPtQCITIK6-AE-0gkq1M7j0cpz2EFVbd2aGaUb_O27Yeeg4Cf0D6tq9EesUBSlnexeNhX_V4J65yTcyQuRzOB7mWffzQEigQ9vo1WxUThs9KheB7j5ndP3bT0pjChYtiyHl8xcxRZUIQuHR65TUCI_3KvKTTRTUU964qwYEvgHDgexhEhZRET9I3NtqapjUlFG31QwmCvLwXcY9eGeof4p7bzYBdm12Cs&t=AQK6luH9kb4bfzZ9yjA"
         },
         {
           "ad_name": "October2026-HeatTech-AI-VO-3-Thermal-R68-Static-Model-Internal-21.10.2026",
           "ad_id": "120250463130640298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 66781.61,
-          "roas": 1.3701,
-          "conv_value": 91500.09,
-          "purchases": 79,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI8gyuwAX7g6FT-veYEc7OmsrDp5YFH4kjJhGARXZJCPCbbKgZkkRN8bxuLPxu03h4AG8xUKaMtr4qMM7HuPERjc6Ud7E2TdZ_mIwZjvnOA7CNZu5VZg5STEGgZYE7G_HwtjFvhqngB7RvLBCdAXZ-TzsZf_eLqZ9Pn8wpw2QNULGVrMdMaKyDkJvBnjetWfnGXEtiXgoFSBt433dE3X7EdNYlKPa8P2uOoZNQrt1Akom3ZVeg1CLCdMZ1XKm3ZVZ9zEdAorLxi_gxqy2yUYmONFF6LoW2G2I96-VCD52sAboKhwosz17P56BGFAS-oZHkwqChsg_T-dR7ez_qQNxYl9g9dK9vN4KzCPaUY14QTtFyaor4bQqRIZuZQWbR9YXY_01_ctyNPcxguS9Mo5ScrhOk_CI6EzHoMWZMrNQ5BF5GANdoJ2AomRLKiGC3EG5w&t=AQIAELSuMO2MYKpmIP8"
+          "spend": 51767.87,
+          "roas": 1.4008,
+          "conv_value": 72518.19,
+          "purchases": 62,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIXJT9SLqpvnq_bjObYa64afHU65hTen-EAHLvoJXWE7fXE9UubfV1RqdciovOnQpKpwwRqpHtyYblJ2pfgWiWUorqTEH7nkh5yhpNF0K9EZOITu5IZKellNJwrKeGC4_sicU9h8Ih30jilZUlttk7eOPhpokjaMaWr4YJ-3r0MLje-MlujqhUoCLLX0zpxQvPOwPy7ZGDdWXN1H5SDpAGptlxMf5Yx0q2-CNffc06GnD_5bRdXf18eFCJH5fJRN_TbkqRCTsxwobvZmM0Qbkf-7wj1VjpWASzu3E6caVsE3nAodkrttH-kwb2dE38m2PvIEu6yxbrrWmweAnqGOL4EkXLu-06WM8j_7HEYjJXHopIt193u6N4hvWPO8n1KO-yBwbC5js94HthjaPb1p-3-BC8Uggde9qg5bo1j14U1I64HTsTuKCHaf1knf5ZtHjE&t=AQI-nJfZqwcahrAcbN8"
         },
         {
           "ad_name": "November2026-Sub-Zero-Thermals-AI-Thermal-R68-Static-Creative-Flatlay-Internal-06.11.2026",
           "ad_id": "120250337186970298",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 33520.24,
-          "roas": 1.7818,
-          "conv_value": 59724.9,
-          "purchases": 29,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ5U_qQXM2QVFc4AiIeLoxADO6mKdArN_Uf8I-e5z3vVtaUeQ94Rr5uRMcf6ksIC5zUWdrMlldYakxURijeDuvuS3sIi_87v5r0fAPz3Nh6yZH7TKWPKN7E-dGpCu7p8m0rsODlsEgK_ERD63AWDexHiOJNXRmq2mflLGRNw1eZuHfD780-IlKQJWHj0-IeaDOJUao5our3Mi8LJ_y_dRPXWWoIjPp5KOWajK74BN-9CdnaAb9PVyARXVcXl4BrtVpv3InWHa4FBJHf8jjRe-ZtGi00gqYIq6k40pZUdVDsBY5PQhHXYEkxG-qTXnn1tS1FVzvDk5PoadQTT4CGWk2ClWVJZkOfYcoqUxbSjCzNXJhGbd4SBTsH8hgJEHZQDiJQZXxvqd6sE9l2IQr4KMh_67B8kLl5E-XO4pLxEOZx9Yerja7AgpsqvFdhPlJkAsU&t=AQLUKedtKEg7SjHx_-o"
+          "spend": 34448.31,
+          "roas": 1.7755,
+          "conv_value": 61163.03,
+          "purchases": 31,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ5-6FqrxV5bwg05i-idhe3st0dis153I0A2gpTy1Qy2G6_VCt7nVwrZmsHsD9QWue_wjs5MCaRXzLJcDyBqFE_-YBeu6aSIU4nqtRm9qvD1NOMVL84cNbHx5vOvTkSk73EbKXThAyd-jU14n7fNptxdVPcGrwFUyIMJT_Tl3dSW4B1v12oowCCL18b83HvhJYpkxfJpt_Iy6R-2M8P70f8tScIqgK2Czd8wyMawAXAqTPFgEvHz_XiEMSQbJ4jqcF_CcTfpeJ5RuorHGsRiW2q7U5as0Hu132_X24rcNe0HH0Bq-6XkMZfSqbbWtG__vDJlEMFLZVySqLMg8xsJILxKXrKBHwU_zoxHzejHuHRzyZytYXgJaxhQdu7sQz-QSIoX_h5iuS10aof-OG0gyvWQE6MG9KBXfOsm0I_Q_Q6f6UIEl_1mskNM46Zo2c2vFI&t=AQK7acgJER9uXDwoCOY"
         },
         {
           "ad_name": "December2026-Wear-Your-Sub-Zero-AI-Thermal-R68-Static-Creative-Flatlay-Internal-03.12.2026",
           "ad_id": "120250804348550298",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 23870.25,
-          "roas": 1.2635,
-          "conv_value": 30159.51,
-          "purchases": 18,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJROTBPSIQIt_cKtSQ1JU_xr7mHidhosVLarPTaYZvRRvT-OAz3zZ1rXMy-xzVhdgW_EiaQntsHS5WBo00TEcSM1If8swMwi89LMaUiZoRa4d2bPunPFes38LSdVZkqgUVj2KI7ghRC7JlCGEb8bvxEsUC9Wmc8TqADwm5bwXPJ7yTvXCDPKVwa_Alud-uFMoOr9xUr6j7lJ6d1xmI5RSwEIDc6j5tcsvIUxri8asXjm7C1hJ7Ekja0iJlACmoLk1wuA4_17i3UqDEQT1gRRMVbMW-4b2nn-eCArOZP-b6YWk4zotdIAgmjWfiKE9gYTQSnZ1SqpsceXkdUBt9AgJYBWoDAJ1HU3HquuvkXz964uk3Ev2diLk7efMgaHD3isOhRQzZ9VrvOk-ePj9pAETsb4gw-h3hnIghwNtjd4EiKJ9cUoJbitMZ5M2IIX2roGLk&t=AQIj5I_9-nYRYVNj4yg"
+          "spend": 25030.36,
+          "roas": 1.6651,
+          "conv_value": 41678.58,
+          "purchases": 24,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIrdorm5kkqUumG2uXWitD0CcyCHRb5gnEXd7wIccpx4FKTcTNPCTYYXRUaoLz1-R8D6okufwps3cUzF8_20ybQ0qxBfZhUQs5FyPc-7rJsZMEEE-Qyj7SMzJZxy0M505mTUGNLc6Z5hIZxvf8fOuEcMx_3ltZoEzAUOtADvbhBmPKyLqogzH8TZUozCppJfBK7Cvvsfh6wUwTbdWsGLPfNqJiEbbYSuSeVN4xIfKENImfK83Lat_05RGCRnT4o0p6hsQZeme6_V8os9V0JZaX0jqB_I0nxmuoN7MWjSbwaeMN9ffWjXpGdVDW2I5WmWACil_I67fAGpyOO-oen7TtLIyxM8tJ0XMvPTmcce8K46WM4bSvbkhcgs0mnJtQoYYqeKCuIRgwK_y4mwIVAcfq06cFd-t15Qpuo7HGC_MLXKaJjiNK-R38WGMPJ4qdnrN0&t=AQLUNRFf_ZCYLhW2o10"
         },
         {
           "ad_name": "November2026-Locks-In-The-Heat-AI-Thermal-R68-Static-Model-Internal-02.11.2026",
           "ad_id": "120250248643430298",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 18827.85,
-          "roas": 2.0035,
-          "conv_value": 37722.11,
-          "purchases": 15,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJMsMBzbohdzlyCODexotTw7-Zt86vgQjnnc5jlvfYyDIqD4NpcPioabWe6WCkQ4vFWrJMFAfO_iROtHGiGPVtoESJiSzRig3TNQ_qo2ZUqcVf3yMUFOusgFA8-o6inlHRLtt-ix9q0suAwH3lhgc2nEPaOBh-H6F7hx1BS6MyajLwPXM0mcmwrnSx04Abh2DsOt8dR5tdkYUn7mom2QMYo_zyiEBNPFZ-3wxVvzxaRUlcGE-wl4rOQMM419z4Wuj9r4Dq4b5r7Lv7I0L_3Vmea04ShNJ1naRrCkRgr9RQ6G20ZsJILzgUgY88MvvuM7eOrX0bi7-F-PXXxjjfLivSDo9nnndHhLZDURUA3w7AXXm8pCDK2aTu5Nj-TIXqW24j-koa2GrCyvrXryhI2yjtyLHwh5xHoxUJBGpeu1jJ-p6rrIuXg5jiCy47CytvBaS8&t=AQJqyznxkbl8zLB2By8"
+          "spend": 23759.38,
+          "roas": 1.439,
+          "conv_value": 34190.63,
+          "purchases": 17,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJbjFTr1DSviRktyOhYRuU99D4RoqCRbQzFv3ZB7DyKGS399AgyBkQHgZ0B9_wsbRYS_myBMQGmDXiBW5L3q8iWI5QE1e-2JBA83PCJSp2Qc-be_MStVtu6lR__dVrGnVXgVD2z79Q62UzVcpz-56vRJWAKDEb2_WNG0Te0nmmwPSnhqX5wtMevAKiVI9PVa2LEPTllX9DNYxh1O4uTFpErCeEGk-7QbHM9BHrjEJREhk05MZolha17Hgm-IFdlEoD17nCQY48JmYDK3jKma0w0WLnODQaMx8NMT6cJFEtvnsOkhvU_P25WluXHdlJIxIDfYZkn1wDxZ8lyhKJqnZ6wVo5VKBpq02LYHWF2zeZptn-I7TcInvjBUoYuc2_tdgnLKHWozCFKD9ylwDMca8GP9AdxT9d6ZSDTpEhAEJiY3jPXrjLMOHV9EYMIQJBwkQQ&t=AQLLvNwUdanxW4cfAZ0"
         },
         {
           "ad_name": "December2026-Made-For-All-Day-AI-Thermal-R68-Static-Product-Romance-Internal-03.12.2026",
           "ad_id": "120250802927820298",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 16494.75,
-          "roas": 0.6217,
-          "conv_value": 10254.77,
-          "purchases": 9,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJhrnM71lGjdcnOZ-tKQ4Z2i38pkSwJ0LLYgWof-aRXRgxUaJ6wcjzp9eYV7s7NUDySwql6Aw_F0nJpvMLzG4UuF14Qbdwoeux4L2buL5UPPiuQoICjLfiHVqgBZK8f9rcf0AiDGf-yeIHVuCNo73ZhPi0QiBWlkiL1_bIRGaalXIL-JngIbDzKb1CGWhhbTiEsBAS44DeVTaB1Jtkh8fk72bUGngpclkRucUBwvvuqBErnj_SPXH4T6G4s5yMwTBX7CaQZK7lHcv09M-QP32SOZY5CXoNxUdNfjnM8dpyZsvsrSPZTLCzcmlPUbjectgJDJrSf8zVhrwUhffwSfAnJ1uC0k3879j4oxCdiR9_4WaHokLYQh5Xhd2vXfBY5jAhExML1A2C25WzvwKNxPUH0mHFqXlxb4_oOWsEbwk4LLp8YjnSFj__oXI0fsGGnjE0&t=AQKxwYxol4rLLcfZie4"
+          "spend": 18609.28,
+          "roas": 0.8241,
+          "conv_value": 15335.03,
+          "purchases": 13,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJq7l6QFK5PaT3_YxgmRcqX3AdtX99JA1WbkCkl819BxT-FZMnobYt4COjFSdS1eoztLqfeuvI8C6NtPrNFct7ScmZzkTXhcXqcd6HE1CflBf02Itj1RWrDDZX-K5HmIlnYJX1gCynEATK_V6cg-lWA6wrb7RvdGYLgc1USwYn_3h3C59IOG5QOb_FmsRyj0_qx1tCM46-IL5Mw7KSeV8F41ver7lrcXGHlCbptN37_mzSl-QUgzsDd1qXfiMwPG3zEwJd93tw7XDtwd3itTX662oI_4k4SyHFpOXunQm0hJtVSHDcwt3TDNer1ZTRjAv04fkX4Y4TXV_EopMYLxL__NomYZCb193MPr1E5pVu1z_CLFCV8MNouCsueKFChHPiFKBZ3WAV6TUzOol2XnOb2Ad8e-Sg3YollK7vHEa2AnCAA-_JUZedoT4PCBPYXG1o&t=AQKpdvEC6-tBdhirGwY"
         },
         {
-          "ad_name": "October2026-Run-Your-Hand-Over-This-AI-Thermal-R68-Static-Model-Internal-21.10.2026",
-          "ad_id": "120250463131700298",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 15760.83,
-          "roas": 1.6192,
-          "conv_value": 25520.28,
-          "purchases": 11,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK_Q4gS8anKF0sxZn4M5yEfimByruMqQ7Dkd4TSpXOKAhM6m66W_WQXz2PPHTOJNXrplG9cP3jdCtNciky1yQUt95IMUekSmW3E8j2qNM0_pAAv9DALZf13RgmGiUY1f9MBtWETKxKISFzfj_baTfTgB_y3BSPbhCExyxIM5J8HY1_lpQgFYzLA1YNOWODYnH402-nnGFv8rARqN-AqjlMpHhnfXiQPcYPgWL29cSgituujBMEx1wIVFDlmxNSCC5pqcIrNtVyjmMaOK4_MAKCYIRptqGluBw9fcSiPqMWPn9SgDay7upMJ6fuGr-5_ffPCd5og59rp4NctUVWxTrrYQ1fMmcJACDEIWAkweYj7-Xz6K2DCovAbYa75Tx66kdUkuNi4CrUNor5SSs-iXkGP_rCSu-Lez1jFGGbuvZb5weL-FmNePVBu5x7juOvKqoU&t=AQIvaUFGEH23W-SWeBU"
+          "ad_name": "November2026-Since-Release-AI-Thermal-R68-Static-Product-Romance-Internal-02.11.2026",
+          "ad_id": "120250248672620298",
+          "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
+          "spend": 16098.42,
+          "roas": 0.9022,
+          "conv_value": 14524.22,
+          "purchases": 10,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIDJLqvJpsBRmsxigKHfETXsra9p5HAUu_02yWSU20kdiOuPRIThogHvzEjf6RUaVgwFj7TQ0dkqYJceb01zUuoyws8mAHq8-u5RBuKYC8m49lzXdJn1a3l-i5iZDmEpmLaqLbERx-I62wxWXBc8dd71U55UfpV_Uim4UHFVGeCe7_DoE2DNWuCxcyrNmiNNkEoOEJP4aPshIwefGEHzbiPHn-HJDKp2gtK-Rk0yh-19UJnXnOkGEMScqSHgdhLu7BPpE0ba-BIV-XoaGA1wOtlRbAiUG3_T88FgTawd4LYrxFE2S3IxofyVb5MlRKcas6Wioz9zfNiuDrc_xW2_rfaDW4y7AeDm8IWznJ741syoK6YZnQi26soCLshR3p49DECTJjqvp5g9fZzTCBqRKoFsafRSPCwh9cJGw7PmGxOFl3Z8f8-pVZVxF400vFdKTQ&t=AQJVVTVAP4uHo9kxXak"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 9,
-        "spend": 57090.33,
-        "share": 8.7,
+        "spend": 57167.1,
+        "share": 9.6,
         "best": {
-          "ad_name": "December2026-Cold-Out-Warmth-AI-Thermal-R68-Static-Model-Internal-03.12.2026",
-          "ad_id": "120250803730940298",
+          "ad_name": "December2026-Thats-The-New-Standard-AI-Thermal-R68-Static-Creative-Flatlay-Internal-07.12.2026",
+          "ad_id": "120250868001670298",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 6227.31,
-          "roas": 1.4664,
-          "conv_value": 9131.85,
-          "purchases": 6,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKJ_evzbE3T6WG40M5fkkcFbeMQkuG8aDuuYCju-UvmElM1XphUYVz04RJyvhwgkKjT10ZbVQ5keBcH0rg4huLUt1yxq3ADzPM3bDIsBcUo27PwPk2k3uBy00YZGJ4o7JttZTduy41GX6IpwaAyw5d3xseetRaYe_49qKPwhhmAw95O-_ZbhD23jZH97jzCgukHd16XHyiTTuQuVvoZvhE40fjomlSerS0ktVqVSHZkyeKvcBUF7CFHFOmvwjL7p-itRMdtUES8KfTOhoeIC11JR2jmMlVl0kdQt2STTuvBoauDJumXapW42HSZ5nRvGw1jKBgN-2ZggvgybXtbxfO0loOO1yjiUedX2XmBpEm3ynWR7VOc0Hsgqs4voq4CP9ZAfXZwQXcy4nQlfxadY9ltxM3tqtuyfrNKAigSeZ6Q_OC6f3tk6AQIMiq-8yulrIM&t=AQLyD_fJDazjDlVrdSM"
+          "spend": 2777.04,
+          "roas": 2.334,
+          "conv_value": 6481.52,
+          "purchases": 3,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKVAMkkBoXGg7Y45bYcQmWj9SoOogWmUv9cU7Q0v_H7_fZh64mzjXrdn7uZ0tDWDj9TGIwOeriEAma-0gqrC1pdMJ3kxcwcZBToU6jB6T6ETqegfsyAzCPCS5Wpj2bCtu2YSeTfd6ktjHieDhF4vgXQQk13laniRcaBhdQUPnpAkZKSbwIrkPdUr5oxruMh7qXXNQSlu-WcP8Uu77S2fZH6yglEMGrLqkWbGzmMrfRyZGFrKBCWQ1vKWscYQuxGQ34zztBvWciammmEdE6xQPSptJfsWv1YWQ70NRLc0w_qRYDy9Wswi8_22GbZxEkyqBxmB_VgHVd-jukIl1RskDJLEyzuN-47I0S33N4rgSlFWdvpWIK0F95bReDGt6nDcuN6NRaOOzGFDW0ZyExQ-TFkAZqLgWqki3XP9iUv1XdCU1jnrccHB1Q0168ANdfjOQw&t=AQIHwQUsTNftnh6r2Gg"
         },
         "best_all": {
-          "roas": 2.465,
+          "roas": 2.4751,
           "label": "OCT",
           "is_view": false,
           "ad_name": "October2026-Winter-Is-Coming-AI-Thermal-R68-Static-Product-Romance-Internal-21.10.2026"
@@ -1396,65 +1427,79 @@
         {
           "ad_name": "November2026-Warmth-Locked-In-AI-Thermal-R68-Static-Product-Romance-Internal-06.11.2026",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 4732.0,
-          "roas": 1.065,
+          "spend": 4738.19,
+          "roas": 1.0636,
           "purchases": 2
         },
         {
           "ad_name": "December2026-The-Warmth-Inside-AI-Thermal-R68-Static-Model-Internal-03.12.2026",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 3285.39,
-          "roas": 0.8078,
+          "spend": 3966.77,
+          "roas": 0.6691,
+          "purchases": 3
+        },
+        {
+          "ad_name": "December2026-Cold-Out-Warmth-AI-Thermal-R68-Static-Model-Internal-03.12.2026",
+          "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
+          "spend": 3177.81,
+          "roas": 1.7091,
+          "purchases": 3
+        },
+        {
+          "ad_name": "December2026-Thats-The-New-Standard-AI-Thermal-R68-Static-Creative-Flatlay-Internal-07.12.2026",
+          "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
+          "spend": 2777.04,
+          "roas": 2.334,
           "purchases": 3
         },
         {
           "ad_name": "December2026-All-Warmth-AI-Thermal-R68-Static-Product-Romance-Internal-03.12.2026",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 3125.82,
-          "roas": 0.9236,
-          "purchases": 2
-        },
-        {
-          "ad_name": "December2026-Thats-The-New-Standard-AI-Thermal-R68-Static-Creative-Flatlay-Internal-07.12.2026",
-          "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 2387.12,
-          "roas": 1.3152,
+          "spend": 1712.06,
+          "roas": 1.6864,
           "purchases": 2
         },
         {
           "ad_name": "November2026-Why-Fleece-Thermals-AI-Thermal-R68-Static-Model-Internal-02.11.2026",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 767.27,
+          "spend": 739.31,
+          "roas": 0.0362,
+          "purchases": 0
+        },
+        {
+          "ad_name": "December2026-Thats-What-Sub-Zero-Thermals-AI-Thermal-R68-Static-Model-Internal-07.12.2026",
+          "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
+          "spend": 642.4,
+          "roas": 2.7456,
+          "purchases": 1
+        },
+        {
+          "ad_name": "December2026-Dont-Settle-For-Bulky-AI-Thermal-R68-Static-Model-Internal-07.12.2026",
+          "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
+          "spend": 642.33,
           "roas": 0.0,
           "purchases": 0
         },
         {
           "ad_name": "October2026-Warmth-On-The-Inside-AI-Thermal-R68-Static-Creative-Flatlay-Internal-21.10.2026",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 696.38,
+          "spend": 626.53,
           "roas": 0.0,
           "purchases": 0
         },
         {
           "ad_name": "December2026-Zero-Extra-Bulk-AI-Thermal-R68-Static-Model-Internal-04.12.2026",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 623.92,
-          "roas": 0.0,
-          "purchases": 0
-        },
-        {
-          "ad_name": "December2026-Thats-What-Sub-Zero-Thermals-AI-Thermal-R68-Static-Model-Internal-07.12.2026",
-          "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 565.07,
-          "roas": 3.1213,
+          "spend": 609.05,
+          "roas": 4.9172,
           "purchases": 1
         },
         {
-          "ad_name": "December2026-Dont-Settle-For-Bulky-AI-Thermal-R68-Static-Model-Internal-07.12.2026",
+          "ad_name": "November2026-Sub-Zero-Thermals-AI-Thermal-R68-Static-Creative-Flatlay-Internal-02.11.2026",
           "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-          "spend": 510.7,
-          "roas": 0.0,
-          "purchases": 0
+          "spend": 572.75,
+          "roas": 6.6755,
+          "purchases": 2
         }
       ]
     },
@@ -1463,70 +1508,81 @@
       "group": "Winter Overview",
       "group_emoji": "\u2744\ufe0f",
       "order": 2008,
-      "total_ads": 9,
-      "total_purchases": 56,
+      "total_ads": 11,
+      "total_purchases": 60,
       "group_summary": true,
-      "total_spend": 63682.65,
-      "blended_roas": 1.63387029277205,
+      "total_spend": 64749.04,
+      "blended_roas": 1.9503402675931567,
       "top_ads": [
         {
           "ad_name": "November2026-Waffle-Knit-Texture-AI-Henley-Tee-MB47-Static-Model-Internal-03.11.2026",
           "ad_id": "120250266109740298",
           "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
-          "spend": 25585.36,
-          "roas": 1.7895,
-          "conv_value": 45785.11,
-          "purchases": 26,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLUHbTVDlvooaAvqdYG6L7SD5xYBj50enYXRJZzYmXNe63T8lEh0gT3J3J9F5WDAFAluuSeGjWDB5Z5munzY655uXIIaaiUJ2UUnQpws61_on4kvZnxImNJohX_m2NklYdgrfGl4SedzXdC3thbRr1Tom3nznfVne32F4RB2SULGnA6l_78uwbjA_hgaWed_rpd7pSj0aVdTbymG1xYFjl460U-Mpwh7XZuQZrJKHhkT05cMFmsbfMmYPIZMw3BrIC-heqIbskwZRdnWV0u6KObWyYM8FY7uyrI4jhwQz22OmCKqf12YxPVLVTkGtw6yZMwWQ-0MrrkQObI4-tXRbI41TJOeLyXixzgfbGf2BNdlNnfgj6jyH1dLUHfVx7yhhiboFzmwBGbKVtXRuDpMLmuuYvcSUlVe1Ch59vsqRbxTpsyLIex0EuaYtlAj3pxbI8&t=AQL-UBopvjm9Kwajtwc"
+          "spend": 25628.33,
+          "roas": 2.7092,
+          "conv_value": 69432.05,
+          "purchases": 32,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLvZcOwSDELYkpANClPQU0L0PGR8eAjY3ftrZFTi9LbToSZcW7pc4jRkP9kqhdmnyZqDHwCP7D8PAoIVoQKAjiUzSmtc3Wt6J3cT3sUCJ0J7MAUNE1CZzvSwF35PaJPxQ__HwrMVWXAUmNvI4kUlCwZ8n1SoOYx0A4TUuzdj4k97gozUZ916cMeleJLZ3d3RU0_S118Ebv_SLjdiaOsajJkKTfCdCyyUsG6amDDCxhRTWZJ9dKU1YdOhYSTLpe0HNxUZGDBNLTB4ghE0JmskMrjy2fgj7sxjoAv3C-gHisroaQuJ5yWAYjv8iFUCNT_1MvWq6t-qswnrztcZ_hcoPM3H1r_6TzTk0tce9T0lJtatGIN5eBjgdG6hHeadkGThXRUk0CWdmm3RD8uwAKL4n4dnU07vcLTMj-GmpdX-tFA0eBnbhTIShXNUyKCs5jHZQI&t=AQLauZxwewGRe66m4L4"
         },
         {
           "ad_name": "November2026-Four-Colours-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-02.11.2026",
           "ad_id": "120250248454260298",
           "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
-          "spend": 19037.71,
-          "roas": 1.405,
-          "conv_value": 26748.04,
-          "purchases": 13,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKZIr6-W47ZVJ6CyoUPjaQdXNTIL8axXN8IYHnH_B2zgC-6ZogzG71qzpCtiS-TZNN_-6bdf6PcTGOwil_yuqo0C9satiJa9QSqkDs8bWw2wFNxLYx2vwqHIheArXHl1n9naQc8cj4ifSlOScGdkc11AeXlJVtk6DfHwcqsvqR9SsUYLeEHyjdnbeJgpzwnIushVslZnhRNN9-b9XfdXrYytzWmZTUuT3JsT1aq-xg1j8dGJLWg6lBJ9mS2CtWnw2w-ReqVKvcZRNRq7k6FlXcdjP8DPdvA_YzBA8MEgtt6NRS0ZsUX2A9UGWg9AF4w__5J2uoB1bJjIO_KHybM_8KP7IIinl2gYP4SJoJC7Rt6jWPKOAteRWAbV5ueEd2Jc3erENw0_XsVBgh7dBZ-UfkMtBpubYl1tqTyJoxGcVzj9e0NI5HqPRJWzs7VLVtxQQM&t=AQKJsQLL8U9Cn7f9cPE"
-        },
-        {
-          "ad_name": "November2026-Trend-Alert-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-03.11.2026",
-          "ad_id": "120250265529710298",
-          "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
-          "spend": 6799.85,
-          "roas": 0.4422,
-          "conv_value": 3006.76,
-          "purchases": 2,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKkB_43Kjv2fx0s-PWnI5efhAiAQyZ5hUqBL8CV-7tWVMi4tLplkn7zVfsjZnPTM2FUvcyqAGguw1TAnJ5MJizCYPIX7SZTlx-T_XgDgLZtm1E6RAZUZoYiQc8T7HraDuDcXL_HLiGi1W7x_uEKJ69MrHR9cPzxgnfQT7aPIAEP_ArLRY5eKTSVdX1Vco9sdJ8LHOepI49AS6Ms3QXBppDK8bJiVnVU8Zt4cWa6rmSuojKgzD3b_jvYQmAsWZROtkOODSQ_HVgtmtVYDW-PCVbljMQVt39D62N9IaG5QPkDDfDZ5FUyIRnqOOmTEdOfr3MUogbBbvzL4rudS_hk8QoYftWclPvcurzdwKCJ4sDH9aVVp2QClkkB9Djm9mQnc2xiX1jnWvVl8gm1s05SdTtECQazFFfmgnQWnppmVQuPc6awXFBKWQGkI8GnGfpdlL4&t=AQIIAC-Nl_FK1oqyKk4"
+          "spend": 18698.81,
+          "roas": 1.5882,
+          "conv_value": 29697.77,
+          "purchases": 14,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJHsiEcSRAFeXeO9LYwFDO3wh4KsvplXYrH2V-SRFuXKBRs0PHgwKPK-uARLP4wuDsGe5rIRiiMa6jnTjvRSDPCLqSvr45uukfac4SiZBv3NCJ8YpOtgmvuBi8iRgv_ORzrLjr1h-gEoHZJoJTGa6admiL1ZAs5HxYYIUXoo_w7uB3zypliCs4VA37R_z1XsLjBVPK_-rITweZtyDt6Zfm7S2N19Req07K7kiKmb3UJym8hUJkE5h5nUAcytPAWHROyk9OjS9EFBEEfyYz5w0_jOzfkF0om5Do-1Iy46jM1q4nO6ENYIrTSIGuYqiqp1Hx5uSNYNsaxjiCBfEkhKIJQGtcyTuMvdpRxtGY3P7usAnP_v1SxUIkX7E4faPxcFaRKlCv4wWqVVCA5sjL0HMK-IaRgBhVGagLZP3bOolFJE5-o34Og-5YR-KZ8V4K0T3A&t=AQKf-Ky7pQ-cGwW9R5w"
         },
         {
           "ad_name": "November2026-Winters-Best-Colours-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-23.11.2026",
           "ad_id": "120250615701370298",
           "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
-          "spend": 6711.24,
-          "roas": 3.5997,
-          "conv_value": 24158.34,
-          "purchases": 12,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ3sBSdkxPI8j2EwwWWx4jfdMnMFKpjSZU1VuDlH3ypAJrQtpDcXuM_2RTic2WUd-CUxJdXQ6oye_YQT6DxM36MAuyGoUfMTfaH4WRG29TSjM14Nqvwexu70f1jVQIk4nsJvT_mnZf8bPFmkMTaqc1T351gm_glYQQvaddnR77SEC_CMisxSFq35JUIkJEeJFcS8-RmeDRgHUJ__XEA9eBKjgMSDV6pUAvui6EVsRXg9JndQ2hUSnQEYdGAVrcU45qWZY7H9spmlkTZLK9RHpQfop0hS1b37X31Cu7r0CzoPYBAm6Uw4rJ54rZBnCZm8VhT_uvEZkntDaTfiqzKSG2LrIWAYH0JAaSx331rQf1BzvgCjvvcIMd5oPJq7rGy4l3FyTNgpmDmjXQinuuaW8JZGbgbvEgK__zj0CRea83x3TevMfthOeL1RaMyVjm4m70&t=AQKFu3DrOmsXYERecXA"
+          "spend": 6881.67,
+          "roas": 2.8765,
+          "conv_value": 19795.14,
+          "purchases": 9,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJrLBAK5bfinp_Xco13Z_jBTRAmOc3rj6IHD3G7_9iZmwCrngxXm3VeY0WcwoTRECaAG2GiBBSaBvBvt_YqWIVma_g1k-frLhORCXAxhb1bej9iIIHRau1jFVpuJ3qnT1zhMhHiyX39NAWqgIlgtvQC79eNBT9o8OjNehZJ8PNb6rnSLwFNtb9dBAhZQBfvxUgh3cwc0Oo5aikHrww_uO_p0NI9MjKJB3hgUEKujQvucsPGBO8wxmPnRDTryVaIJ_C2Q0_eI0RCGcu8lHqyTPF2VaO8_VPcIS8GIJv4bH2b6kGgx2HE5ewsEudfwsiPMRFsNLLKTLNd5XnECET71pPmb_Ra7zOrQ_nMFdQzzYuqWTi3xI8gxMWIOxDk9yqMbBorysG30ozSQhrdGSaKZe5HBCCRVVESw-H3D7R3diC4sD2CwCrNSzK1DT7R8O7kh2s&t=AQKudoukTPj-6-yI_98"
+        },
+        {
+          "ad_name": "November2026-Trend-Alert-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-03.11.2026",
+          "ad_id": "120250265529710298",
+          "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
+          "spend": 5576.33,
+          "roas": 0.5392,
+          "conv_value": 3006.76,
+          "purchases": 2,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLdAAWaXGTbEaUIXJqiTKFDsgvB3HsbxmkGwI6JN_z_BBsUD0cWj7hluR93o_deXoRckoGuPOz4E67mCux3C0khbftWfXxtiBkjlpmEkBufMv1xS79nB-imflfqRzWYWaGtsyeCSg4fkTtmAm1vBLQhfBE0xtWex4QjHWCF8qYvIzFxNHGxtFXa5hlXMLhehvROyvZbDw650EDpeXVIVXDEryE1ZQAsMxYgCNtTjNgZBINkltvIaeTaotQpCjsTKWiI4Z15rllUq_BNPJGFgDyom9CZ20OSG04URGEr3QFA-xQmwbVt2QybX3vFHusIFWWXkwYPVzBD4aSkw60UatJl2tmJb9EgArDUw3P8B957lpeOGYLlv5Fe90CsiAcDay4LcsdpQdvYwWTBx3cHgb0nwOBvs9nr_yIz4h6_Z6JUl9E1TDQL5yuPXjTZQ1eHdKw&t=AQJWcmNlvjcmsr5lvp4"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
-        "ads": 2,
-        "spend": 1444.18,
-        "share": 2.3,
-        "best": null,
+        "ads": 4,
+        "spend": 4261.62,
+        "share": 6.6,
+        "best": {
+          "ad_name": "December2026-Winters-Best-Colours-Shot-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-10.12.2026",
+          "ad_id": "120250928163280298",
+          "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
+          "spend": 1742.12,
+          "roas": 1.636,
+          "conv_value": 2850.03,
+          "purchases": 2,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJkZBA_07IRlCv0d2B_fYW32ggr-cBE0PNk-9b00FUMyCzxHq3P0CJ-RpHcum_e9ZJcIKattTX67dw7ZrkcEOJ91aGPCQugwYjX5g4c8yZcLiHZJrLi481YrzGUMVBjKITc-9gNrRopadftPcP8sRZyy3yZHfZmkevTXZLhNkz56GOfWPHSNayAlZjtzv6tDTOSTX1pKCnNJhYLx6OZXsRxctODQnmL-3sEIlmssCbkgvWkiY_EopbvCjCORwDAscHMP_3ha1pEzL3CbktgBN4TUA7QRb1qU2oan1jG6T1ffU7ymgByl81SpoghYpQHLh603228tbs2QFWmRUh_pV87xi4qCXnMoMAZeKp1imYyBJHhkE-6h_8TZDt9M1nbKBXddhYQqYyqAhwDJvQj8PtVjcuar_a5leGaUsR1e4mMgI7PKv11swXoweidVpEOVV4&t=AQKfW_S-1oHYeCpvNnk"
+        },
         "best_all": {
-          "roas": 3.5997,
+          "roas": 2.8765,
           "label": "NOV",
           "is_view": false,
           "ad_name": "November2026-Winters-Best-Colours-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-23.11.2026"
@@ -1536,37 +1592,51 @@
         {
           "ad_name": "November2026-Pick-Your-Henley-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-24.11.2026",
           "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
-          "spend": 2419.04,
-          "roas": 0.0,
-          "purchases": 0
-        },
-        {
-          "ad_name": "October2026-The-Only-Waffle-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-26.10.2026",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 937.5,
-          "roas": 0.0,
-          "purchases": 0
-        },
-        {
-          "ad_name": "December2026-All-I-Want-For-Christmas-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-01.12.2026",
-          "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
-          "spend": 833.94,
-          "roas": 1.7998,
-          "purchases": 1
-        },
-        {
-          "ad_name": "October2026-Its-Always-A-Good-AI-Henley-Tee-MB47-Static-Model-Internal-26.10.2026",
-          "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
-          "spend": 747.77,
+          "spend": 2254.2,
           "roas": 0.0,
           "purchases": 0
         },
         {
           "ad_name": "December2026-Winters-Best-Colours-Shot-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-10.12.2026",
           "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
-          "spend": 610.24,
-          "roas": 4.6703,
+          "spend": 1742.12,
+          "roas": 1.636,
           "purchases": 2
+        },
+        {
+          "ad_name": "December2026-Most-Wanted-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-11.12.2026",
+          "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
+          "spend": 1163.36,
+          "roas": 0.0,
+          "purchases": 0
+        },
+        {
+          "ad_name": "October2026-The-Only-Waffle-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-26.10.2026",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 866.65,
+          "roas": 0.0,
+          "purchases": 0
+        },
+        {
+          "ad_name": "December2026-All-I-Want-For-Christmas-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-01.12.2026",
+          "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
+          "spend": 755.83,
+          "roas": 1.9858,
+          "purchases": 1
+        },
+        {
+          "ad_name": "December2026-The-Colour-That-Never-Misses-Shot-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-10.12.2026",
+          "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
+          "spend": 600.31,
+          "roas": 0.0,
+          "purchases": 0
+        },
+        {
+          "ad_name": "October2026-Its-Always-A-Good-AI-Henley-Tee-MB47-Static-Model-Internal-26.10.2026",
+          "adset_name": "Pros-Henley-Tshirt-TSQ-Broad-Statics-26.10.2026",
+          "spend": 581.43,
+          "roas": 0.0,
+          "purchases": 0
         }
       ]
     },
@@ -1576,22 +1646,22 @@
       "group_emoji": "\u2744\ufe0f",
       "order": 2010,
       "total_ads": 1,
-      "total_purchases": 25,
+      "total_purchases": 23,
       "group_summary": true,
-      "total_spend": 10903.47,
-      "blended_roas": 2.9574392372336513,
+      "total_spend": 10565.79,
+      "blended_roas": 2.5355955399454273,
       "top_ads": [
         {
           "ad_name": "Pros-TSQ-DPA-All-Winterwear-Products-Carousel-03.11.2026",
           "ad_id": "120250264352710298",
           "adset_name": "Pros-TSQ-DPA-All-Winterwear-03.11.2026",
-          "spend": 10903.47,
-          "roas": 2.9574,
-          "conv_value": 32246.35,
-          "purchases": 25,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI_glMseUDnBxaEgHam7BhGEZjzSi5SOuDDW2x2kY9Wdw017mdXp6yYAgNha0jpVM7HFOlkHGkHZhbjTffJeRgbSO5PpryTZ2B3OZo_j9tbkp8akvRP-T6wT9XseaXgndPj4XBxezN-a3m8-7LXGDjN4eDrQjFexowrlXH8bQI9EluW9ltbZdk5WTR72MCQOlgGGCC5PYgd9SnJWo8ngdC0ZhD_vTJKe3rMz2kMfQhLEUYAtTdFO3R7YtsorMIoTjZtqmgqDiQ6dOrsldbXxtFfne3kHvNYdo4ZnvopewAFz7ClmaOJrnaMETuBRUujE4bnHFJvcL9AoPBmhOglYD2uqqrObcrY-nyz-0YgAY1nkIpMylnvC11x64ulYkLH3kjKXlMBhI6bfuLkvva9izKi4vxafXDh1AeSvhAZKaZGiCYZEv5seZx1CVBJMxHl10g&t=AQL4v1PqZ9UnZk19aS8"
+          "spend": 10565.79,
+          "roas": 2.5356,
+          "conv_value": 26790.57,
+          "purchases": 23,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIeehEaqXVZpFkvMCdSWfL3ZtyXt3LRFKiaN7Bioica42uLkZVncSoyQP13FVlb_FwITnv4YB6FWJciZfvI_KilgJkYEf1cgHiWS5pzvqs3FEKtqUI3yThST4yr8E1RZjA1wAkB-mZpXLGtSNlt812mh6zFgY8nKngIaLFA13Hmx2Nd7QW_hTrRZp5yZHyg5f758kCQ-ArQNZzhsRfZ-g1vgv8IYqnWxd6Wjrt-rRF5vnkfIotK8Ba6Qmc_FVYC4iscXDdXQAGBb9ucdyukpGPh7n_hY_Sf8ELwdU6ToZePV9h6j3nZIaB8wDJFtbldYW-zEmYOpCXGrxy5cqI1-ehgSTGz4uU8iCgu6MtXoiIFbk8Bues9H3zRGGBeln1Lxh4btRSWUUKO14sZ17adDpcx9bvztIRPwKZgxf3rtTShtjPpNXMy00QA1k0tewn7O-0&t=AQL9tukYxp5OkBCMxZo"
         }
       ],
       "month": {
@@ -1611,57 +1681,57 @@
       "group_emoji": "\u2744\ufe0f",
       "order": 2009,
       "total_ads": 17,
-      "total_purchases": 41,
+      "total_purchases": 43,
       "group_summary": true,
-      "total_spend": 59864.95,
-      "blended_roas": 1.3313855603320475,
+      "total_spend": 57130.430000000015,
+      "blended_roas": 1.4129246007775538,
       "top_ads": [
         {
           "ad_name": "October2026-Half-Zip-AI-Half-Zip-Sweater-MB48-Static-Model-Internal-16.10.2026",
           "ad_id": "120250463166960298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 20366.16,
-          "roas": 0.6664,
-          "conv_value": 13571.62,
-          "purchases": 6,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIwZ1U6mLka-yCIc36XxvlZRLQyObWU0_lKtDpRFL1NlCzbms81vw3qfIe4kRcg8TWZxVq3gtNj8GYF3y2IDinwpsLtE-TS-F3qiVJrCxwidPmvXGDj2SFxaGFuaOv3XVq_bS7DdmxzQ9adCYYNe4EqzEhDObrXoe9eXmZJqljij96uFltJzh2sNhoNS38XvmlEN0T8zGaskz0qZaFXP2N80LXuZB9YTpWMUCxZ8Nq82ndAxRSi3-3jyblElSVwGQb8tZrz8wQUEMMPZkrFjsqgqoAOl26055H_5CsUq247jPxQJOojziu4RAGT5UH1q-Pyhnyz48W3uh-SHOijttxGbxwD6kgcVE6K8DV7DrUyUULoZa2c3hC8zipJA7MX3Pa61-m23E-g2JAwlUNT7sBQGdQ5fcXPbHLNwK9ph7n9WWn2qo4O54LknixFh_hhRs4&t=AQJfGYv5qJUsgB07JCo"
+          "spend": 18863.68,
+          "roas": 0.8178,
+          "conv_value": 15426.47,
+          "purchases": 8,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKd0bwdgiF0zkXYK8bKPN-kaxdP3jL5qCRbC280JGyGb_S7p4WGDW6IRbHgOLp5ktsLPugqONVcaYwLCM5gI_1axFwmP6LG5Yn6EjyEgdxgTQCNncX89h4LvhfcrE-sAqeMuyAr47RjBVjDE9G8RJN1U2GjfsOmTG1qTYk8kaErReBFvplGn_CE2hHdHNlqT3twjwWITNPN_KRpIwx7RwyY6DNcoNNtDTa_wOqNV7RR1LIu5BezxBpZIbIG1aXd3M7pX3rochEbojDJ-VE6zDB-9SwIIbRQpnKB1lhZWXFxqwmSDSrxS_Q14a7GBEQd6oDiFEwuipfHH8JV0Q9m5BkItJBiepYjKwQvbmYn9WzWdFGURa3FvV4gbmYb9yds0BLGpdUT4AEADPQe5Y-zcwxU--1yUp9amh5Ilr2pBsN3EtHnM0u1epDrs7k935zCdws&t=AQJu_5Wm8DbM5Bccgns"
         },
         {
           "ad_name": "November2026-Winter-Knits-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-02.11.2026",
           "ad_id": "120250463180610298",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 9575.09,
-          "roas": 1.7857,
-          "conv_value": 17097.76,
-          "purchases": 9,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL-VQezlV0mmPyFxMMxQF1tMZ6ijGCBxIt_BEMljHC23wIDh4sNCvD8CautcZET6Od5-GS7wD3dItQMNiqELtN8NYhwbm43B9Grkl2eeWMFxqHpsCON3B_pRVCnCJ7KTQFk0tfqZ3cTM4qSMZzhLxkVHb3f2x9p6byqxwvsRdeb61r__-flD815B-q1o1whyUFoT2d0Bu9_LEs2nNyC_gAmVd7jBsOOf_OCmOoSHwqVOiMid4eRhKBnYqIGxixNKf28lct1lLNflaszQAK8oh-kFJnz4a9TdFKZHWpJf6VWWLb2n1LnRjhlHLmeF8gW4m2dQPLAdxEdjDIpkE66oF3C4ni1goKCIwT-HcnZFpgVJudRxX-l2V8DnE8SS4JQRWnLKtfI_2xN5kT8j7csF3c2MHvY23vaszcdZ0oTO_QPih3fMIohOkQdBXAiaip3t5E&t=AQLTjyU-rDCmCD4FTGI"
+          "spend": 8573.96,
+          "roas": 1.7537,
+          "conv_value": 15036.38,
+          "purchases": 8,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK5B44_5z0UBej-eUVW18G5vYaQiWZIYkW-EoaBGf6QQuSQpMLX5wVoukXr0Md1P206MepBfEhaDdcOw6pAPkuVvNAoRMW3UT-kOV724yZKO_YfG7qQko8yGnjJiyJaLnKdLznrsxvwA0YbF9ngb0SUaQBmjJFEinaAt5m4UsrtfuHnBbByFn31CnJIX7YietO6ErhSmGXA4c89IZgx80aB1tel2HDsbapBYaC6-dVdpm0LMA0UnvQvLA4l9wk5VDLx5Lj1JSgqKi55STZNHv5Q0k3-YXI6UXt8nx7KvL0jAmejJ6HsGalAX_8442r5n50_YWK8PJfwaMAKrFfzDSdSJjFXhLALzaD9DgF4CKbtVQ1Y7S8RTpcqnNJKgygWcGcc55cp1OCeaKetPK0uVA8lDlnaLyZq6g-cyf9dVH5xS3607ookPL2P0ZAhlHN8F-g&t=AQJZfbeOK1FIGnsVExA"
         },
         {
           "ad_name": "November2026-Date-Night-AI-Half-Zip-Sweater-MB48-Static-Model-Internal-06.11.2026",
           "ad_id": "120250340340730298",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Statics-02.11.2026",
-          "spend": 8739.14,
-          "roas": 0.4346,
-          "conv_value": 3797.89,
-          "purchases": 2,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIAog4LytIiGFfxj98sNwdOzE7x_fHpSXo_gmBCkB4H9mzf5GB-o1EqMBZJRkNvZkE0Zs3VsMV076d167L2Me9wvgSfEh4-Lk5qxaDLmguCqvNXd-XzP0TOlXX8ikJhGJm9vZ0Ubz2NBhmpoFd9velsggFG-HSh0UnUlDMok1f6KiRQXe1N0f6bnjaWD3jXNUzbRVLG-uKVlXWnHcExkcObwHftoE85ykyBDpCBolP4xO63uHmjBg8bXwTbLlbvh422EwYZuAzRljS3w4lZzVu3qH7vhw9ywe210osbSlzZTKdyHzaA-1hv5auwk6s0vhGm3BJ9tJmqbO6jHgGEAvfFBcU2xVWI50jZo0yNB8WcFzi1sVP4cXAWfEaL6qoIrZWr7O0QpaoxjFuZDCTcz5cZ4ULS1Kjn_3BeImP75aSraod-k6WADULBGDxtT4-LCmI&t=AQImcLrtSVQ_VI5_83c"
+          "spend": 5445.67,
+          "roas": 0.959,
+          "conv_value": 5222.25,
+          "purchases": 3,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJU0kum25ffUze0xDvHL_ceXYyNWCAsEeobgkFca_9YtDrQdhiHJND2Ww3FPaytgsnffQegbt7fqfgy6FwzCk81_e0F65vCFX1ZnBXRXIWQO7-aR2JN72hfFBIBIl48Epr1vlSEj8ndUG05c9jkKLM3pjjV74RC01uHeht2n05yE98pmRA-c0t42mBkaGMUbDr2ieMMOm5l4LWWEdUNnjFvSUlzZCSnZEawKmpEVE63XZxbAePrPVVS6EXyfKpX8o2fwDd_yvUCJGNnFk5hExMnvFRYyCD3d-vrb0yP0XR_pWdUsoz4pS9ieoq2kjsdgnXm3EjQkLVL_sGBmklJ2Hl4urPkqOLNRSpfcJgaAUKYX7fG54jmYsWJfwXS_iLJNpaF1MKgoUfpXnuFL25NAQ2_eGz14-VgV95MYfgrCmGy3ugLVPKluu2axHsbv5l2b8M&t=AQJbUOEyi64sW5lIe9U"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 2,
-        "spend": 1341.03,
-        "share": 2.2,
+        "spend": 1613.93,
+        "share": 2.8,
         "best": null,
         "best_all": {
-          "roas": 1.7857,
+          "roas": 1.7537,
           "label": "NOV",
           "is_view": false,
           "ad_name": "November2026-Winter-Knits-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-02.11.2026"
@@ -1669,87 +1739,87 @@
       },
       "hidden_ads": [
         {
+          "ad_name": "November2026-The-Perfect-Christmas-AI-Half-Zip-Pullover-MB40-Static-Creative-Flatlay-Internal-30.11.2026",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 4755.9,
+          "roas": 0.9032,
+          "purchases": 2
+        },
+        {
           "ad_name": "November2026-Sweater-Weather-AI-Crewneck-Sweater-MB51-Static-Product-Romance-Internal-23.11.2026",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Statics-02.11.2026",
-          "spend": 3263.42,
-          "roas": 1.6175,
-          "purchases": 3
+          "spend": 3827.73,
+          "roas": 1.788,
+          "purchases": 4
         },
         {
           "ad_name": "November2026-Trend-Alert-Olive-Green-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-08.11.2026",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Statics-02.11.2026",
-          "spend": 3191.76,
-          "roas": 2.6321,
-          "purchases": 4
+          "spend": 3118.13,
+          "roas": 2.128,
+          "purchases": 3
         },
         {
           "ad_name": "November2026-Made-For-Men-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-24.11.2026",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Statics-02.11.2026",
-          "spend": 2903.28,
-          "roas": 0.6246,
+          "spend": 2741.19,
+          "roas": 0.6615,
           "purchases": 1
-        },
-        {
-          "ad_name": "November2026-The-Perfect-Christmas-AI-Half-Zip-Pullover-MB40-Static-Creative-Flatlay-Internal-30.11.2026",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 2134.81,
-          "roas": 2.0121,
-          "purchases": 2
-        },
-        {
-          "ad_name": "November2026-Half-Zip-Sweater-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-02.11.2026",
-          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 1958.73,
-          "roas": 1.4819,
-          "purchases": 2
         },
         {
           "ad_name": "October2026-Waffle-Knit-Texture-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-16.10.2026",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 1948.04,
-          "roas": 3.1326,
+          "spend": 1997.55,
+          "roas": 3.0549,
           "purchases": 4
         },
         {
-          "ad_name": "November2026-Clean-Colours-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-24.11.2026",
+          "ad_name": "November2026-Half-Zip-Sweater-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-02.11.2026",
+          "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
+          "spend": 1773.81,
+          "roas": 1.6364,
+          "purchases": 2
+        },
+        {
+          "ad_name": "December2026-A-Gift-Hell-Actually-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-01.12.2026",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Statics-02.11.2026",
-          "spend": 881.11,
-          "roas": 2.6171,
+          "spend": 1005.8,
+          "roas": 1.8522,
           "purchases": 1
         },
         {
           "ad_name": "November2026-Not-To-Pick-Favourites-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-19.11.2026",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Statics-02.11.2026",
-          "spend": 834.78,
-          "roas": 4.7517,
+          "spend": 890.3,
+          "roas": 4.4554,
           "purchases": 2
         },
         {
-          "ad_name": "November2026-Pitch-Black-AI-Half-Zip-Sweater-MB48-Static-Model-Internal-06.11.2026",
+          "ad_name": "November2026-Clean-Colours-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-24.11.2026",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Statics-02.11.2026",
-          "spend": 788.25,
-          "roas": 0.0,
-          "purchases": 0
+          "spend": 878.12,
+          "roas": 2.626,
+          "purchases": 1
         },
         {
           "ad_name": "November2026-Half-Zip-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-02.11.2026",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Statics-02.11.2026",
-          "spend": 786.15,
-          "roas": 2.3243,
+          "spend": 784.69,
+          "roas": 2.3287,
           "purchases": 1
         },
         {
-          "ad_name": "December2026-A-Gift-Hell-Actually-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-01.12.2026",
+          "ad_name": "November2026-Pitch-Black-AI-Half-Zip-Sweater-MB48-Static-Model-Internal-06.11.2026",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Statics-02.11.2026",
-          "spend": 732.9,
-          "roas": 2.5419,
-          "purchases": 1
+          "spend": 712.93,
+          "roas": 0.0,
+          "purchases": 0
         },
         {
           "ad_name": "November2026-Good-Luck-Picking-AI-Crewneck-Sweater-MB51-Static-Creative-Flatlay-Internal-09.11.2026",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Statics-02.11.2026",
-          "spend": 637.6,
-          "roas": 10.1632,
+          "spend": 637.69,
+          "roas": 10.1617,
           "purchases": 2
         },
         {
@@ -1762,7 +1832,7 @@
         {
           "ad_name": "November2026-A-Classic-For-Every-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-28.11.2026",
           "adset_name": "Pros-Sweaters-TSQ-Broad-Statics-02.11.2026",
-          "spend": 515.6,
+          "spend": 515.15,
           "roas": 0.0,
           "purchases": 0
         }
@@ -1773,58 +1843,58 @@
       "group": "Outerwear \u00b7 Topwear",
       "group_emoji": "\ud83d\udc55",
       "order": 3015,
-      "total_ads": 8,
-      "total_purchases": 17,
+      "total_ads": 7,
+      "total_purchases": 14,
       "group_summary": false,
-      "total_spend": 42304.64,
-      "blended_roas": 1.007821600656571,
+      "total_spend": 34958.13,
+      "blended_roas": 0.9724956683895851,
       "top_ads": [
         {
           "ad_name": "November2026-All-About-The-AI-Rugby-Polo-TShirt-CRW12-Static-Creative-Flatlay-Internal-19.11.2026",
           "ad_id": "120250575435380298",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Statics-02.11.2026",
-          "spend": 13275.19,
-          "roas": 1.3667,
-          "conv_value": 18142.96,
+          "spend": 11675.16,
+          "roas": 1.548,
+          "conv_value": 18072.7,
           "purchases": 8,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLvvbT5h15Ei8e4a4lSJWZK5fqazaYkvwhkIdyj74a4Xp9Pwj2YReZg1ToVOayQxzPpQ9XGADm1QTmugqSwqocG5NFOhFXKSdaZAuosLs38AsxxADCTjNuQGEVhCp8rhb3mYKizI3lAPNnGQXU8AdcHnVmxxJZV7NScnQmL23aIL94S_eO8-ekhKrRpJkLU4HoeDpOd3ce88qTAWRfINsJ89HP9BYZ5dlH4R7TgwfCZpr-WFBsTulh3aFcDUjhLreCmhAgW6Dw_out7z_t-GaMV1qztVzYnaNGlStfSbyYj5mduD3UcoLLdYPggbDH1KAu93PWp1sFLYZneGBH4fyny-L-LXvcFzUFNc_sYmCVv3QxnwcJablxzgx09aeF9k9bIVRZZ7UOfQiXZYPlCXDVKurTLVAyd3l4VFaEFP7w4Mjwa76uwW2x9_zuvigp478k&t=AQJ0yQSVWBo4Ydm_n3w"
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLYNdb5yE4mIiQ86qo5nchVicR1B3hZXDPDRlo0wRT5NQEEaH3kE278SNma80WlZZbBw8gEQPcsVWXkLh6xdN0cj1Wj-9EyZtWcqdRWgI-6D5lpL599o6wPGkeq27LNUkvXofP6KoPWgHEyWdhVtgOnWaV5p2bNJgyZPQ7Zf4TJElbwiYEhE4E5RZPugnC3ciiunQsdz8U-nLh_aEWL_GNqQ2fqBflBcnO2oyALd2E7O3AxACfn2q6fPnlAkbETe5rDPa6k22LR7ojYz9EwREzcY3IRXovcp8zQQ-Dxnx5MjR7RHVeuZqW0zKoyC9hOFqnkdlFSvwr0mr3LgAryrv1wBdoc_I7qbMvD0iYJNCSB6t5m0yW92CAW3Bpz9sU9u6nO_7il5sJMnEocUL-6BVIyy7bjy-rL_Cw4O9pAExrTc8rUAyOOJe-py1wd9CbZtT4&t=AQI0XKXPBAnFu3aeSik"
         },
         {
           "ad_name": "November2026-A-Throwback-That-AI-Rugby-Polo-TShirt-CRW12-Static-Creative-Flatlay-Internal-19.11.2026",
           "ad_id": "120250574629360298",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Statics-02.11.2026",
-          "spend": 9387.62,
-          "roas": 1.1882,
-          "conv_value": 11154.15,
-          "purchases": 4,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKTMnYq9ot6rkJrM1KcFOwuTrQK5ypKv3vf6lCKrJRvhHOCYtw__sEUGZF-61wmUtdrd1IcXQimlC_EE1__Vn54qYrwn8KSpOD8lor10g3Rnfsjzbm0NEv137_Tp859aTKEoAGy1tHV_SdHBNOj7kF5P86nC4IlAH26RmBHP-gD3apOlpJruZOqQf8dNHMtC-7suc6NleI4FCUlIwL-qpWxa4icXLRTsNJZmLJpq3f2eTSXlVW9-rAWAdsQSZYJgPtkdKziBHof4ti1cv1S8ZBKji2ITRpkubIGHdRCSegMGfzKNL4WWSk4iUtatFjbW3G-XI7fJOn_TdRkMIyj2COXdZij5QsPJR520JaCYXCaoV7MEYRlIXoQrOMvIuqB3sBn9dRF1U2VH-vIQYwXzjYPizkkyqiSugNHbfkxpqeSPJEhB69OTwsEtxdqJhHJwjw&t=AQL2G4CsOMHRYfXxmlg"
+          "spend": 7927.59,
+          "roas": 1.1845,
+          "conv_value": 9390.37,
+          "purchases": 3,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJIyWU6iCafiDhjVAzpHngV5Z49oZuaALk-F7q2rHcdIUpESjMMehzjBKBP1y22RubGCs1lG5CgBtNR10EvNUThbbBqqVpfH2Qm7J_z3lLP_MEuwzHzfFXCegSXqgjHHpIycKYnPAkhddY_xGdi008bn1Z7_WvNoqg135LA8hWnXCJcz1pl4obMZtVklQpi3XmljbdOgcnddP8rrakDMAi3uwfEa1mb1G690nmxxztxoJHm7xLT5hYj6kxNxSD3865_kkrpX8bvReLPScAweD_FzolTTMeq5hnbYHRkiL8EPEnHJ14RmzX4zQy1noBZXuhZH6QbhkLwsZSRRBK-TvMN4C1AEiuZA4fyDcJVfGe8SPTzIY7IUxQaAVygmkcr7HJ9OVxypPZlbSeLcsnewgkz1NXvyiVwSooVLX080_DT3ZqkCIEoXpbHxz0Raq70F2M&t=AQKXVBSQjB4yRa_Tg0I"
         },
         {
           "ad_name": "November2026-The-Game-Is-Timeless-AI-Rugby-Polo-TShirt-CRW12-Static-Model-Internal-19.11.2026",
           "ad_id": "120250575283050298",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Statics-02.11.2026",
-          "spend": 7972.63,
-          "roas": 0.6021,
-          "conv_value": 4800.35,
+          "spend": 6297.84,
+          "roas": 0.7133,
+          "conv_value": 4492.1,
           "purchases": 2,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLE1hHy7qyHvvTN4FnA7Adm6cj5CLKHspUl_TGxbQQRxG5Mxy-PjxutceXS2Yq8Hqo_W00FxrxqkH-Ra_27f9czuO2N29WI00J5ilI7KS7HE_tL31HziJsuKo67a9RaeNfQkSwB5TWNdU98qo41h4SQr30bhyy0qM8VDShDcMc8G5DOedYcDVCEbWaD3FuwMAwOPrRclIIdUynCTa9EFyc4lTmw7FfQdw971-WzFRa0SgLzrSOY7_TuykttL0bxmioZRPo97T_VcEJaN1J4mifMKzNAf17Wo1GERHAX_uoyxHSxFMSkgU1hlrJ3De2FN0XZUSeHyf33SQbP9mBiJDo_L__v7raB5jvzEgsIOiYxvFozgMvU5cVXfgTpMBgpALrjU3Lrkpy07QVnI8wG-QGtS02Nv9F7dZsZXfSRvvgBR9k5BpuM2ezWqEDArfE_aVE&t=AQLwf8-gjzPSXuef3Yw"
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJFiBc-MtfTUBPb9_u7sX5GSN3K69i7htKnsdakbnlXmlzy40cP8YDOSAAiCeA1Y3fAUxOBMXTxSlT5dRAvEjjqea3__mRa0ink8YTn2VTsSJjlSeLFCd2-W_tC4PFRXkuQLFuBKWd1-MdNqpjjOn6de8gEcRJ0Uh5B--AKVTe8MZjUk43VGvPFb0Hu6qAKCT3RT8lBFG6Ak7EywHfJOXuFwA3E3Zo2cGRZghKfty3cRQFTQLUOih9FV73tJxM2EgeF9Nydc-20e2mqe3Op83rNLG89H8fchxp0WhxuK0ncK5TOs0fhqC5z2tdEnxS5kXYsEFU7oy4x2XII4p_JYZ6giHl_kOlG7I2ia4r_vcd8eROPPKJsSesmQ1sJLlTrm6M98iNmd-XnSAdDGksj1kS1QVkGJpqfdTfGk3UkrjxqM67xJl_lrf_vn0u4XEv7oTI&t=AQK3uckk-UKpyb3yj0E"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 3,
-        "spend": 10112.23,
-        "share": 23.9,
+        "spend": 8388.96,
+        "share": 24.0,
         "best": null,
         "best_all": {
-          "roas": 1.3667,
+          "roas": 1.548,
           "label": "NOV",
           "is_view": false,
           "ad_name": "November2026-All-About-The-AI-Rugby-Polo-TShirt-CRW12-Static-Creative-Flatlay-Internal-19.11.2026"
@@ -1834,37 +1904,30 @@
         {
           "ad_name": "December2026-Worth-The-Hype-AI-Rugby-Polo-TShirt-CRW12-Static-Creative-Flatlay-Internal-04.12.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Statics-02.11.2026",
-          "spend": 4676.65,
-          "roas": 0.4325,
+          "spend": 4203.75,
+          "roas": 0.4196,
           "purchases": 1
         },
         {
           "ad_name": "December2026-A-Little-Rugby-AI-Rugby-Polo-TShirt-CRW12-Static-Creative-Flatlay-Internal-04.12.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Statics-02.11.2026",
-          "spend": 4499.73,
-          "roas": 0.9242,
-          "purchases": 1
+          "spend": 3508.68,
+          "roas": 0.0791,
+          "purchases": 0
         },
         {
           "ad_name": "December2026-Our-Bestseller-Rugby-AI-Rugby-Polo-TShirt-CRW12-Static-Model-Internal-04.12.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Statics-02.11.2026",
-          "spend": 935.85,
+          "spend": 676.53,
           "roas": 0.0,
           "purchases": 0
         },
         {
           "ad_name": "November2026-Always-In-Play-AI-Rugby-Polo-TShirt-CRW12-Static-Creative-Flatlay-Internal-19.11.2026",
           "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Statics-02.11.2026",
-          "spend": 899.45,
+          "spend": 668.58,
           "roas": 0.0,
           "purchases": 0
-        },
-        {
-          "ad_name": "October2026-Most-Loved-AI-Rugby-Polo-TShirt-CRW12-Static-Creative-Flatlay-Internal-16.10.2026",
-          "adset_name": "Pros-Rugby-Polo-TSQ-Broad-Statics-02.11.2026",
-          "spend": 657.52,
-          "roas": 3.5847,
-          "purchases": 1
         }
       ]
     },
@@ -1874,77 +1937,66 @@
       "group_emoji": "\u2744\ufe0f",
       "order": 2006,
       "total_ads": 4,
-      "total_purchases": 10,
+      "total_purchases": 9,
       "group_summary": true,
-      "total_spend": 4013.0500000000006,
-      "blended_roas": 4.737979840769489,
+      "total_spend": 3181.88,
+      "blended_roas": 5.646265729694393,
       "top_ads": [
         {
           "ad_name": "December2026-Most-Ordered-Overshirt-AI-Overshirt-MB49-Static-Creative-Flatlay-Internal-03.12.2026",
           "ad_id": "120250802375030298",
           "adset_name": "Pros-Outerwear-Overshirt-TSQ-Broad-Statics-02.11.2026",
-          "spend": 1798.39,
-          "roas": 2.5918,
-          "conv_value": 4661.11,
-          "purchases": 3,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
+          "spend": 978.31,
+          "roas": 3.6932,
+          "conv_value": 3613.1,
+          "purchases": 2,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
           "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJoqojzCbSvB1MQqpXBBKopUSZxpy1Q8LuukWMhd_lWMEhrrPPwKnlhrlY2PfYnnm_loVlm0kNhXA-epfaJWX1MuyapPeeq0zY_yF-cLjX28dDWaASwLoR-wKCyKZMFMwfH2G6dkwpgm00uAc0f_OCYx83ADQsDA7vUxGyrZ5GhHyBVTZdHc9-fIKk3F_Q7ly7y1iW72UR4etBKTQaLAp6nwsi9OThbnHOp9UuxYUmo2ivfRnB6amNl0RV-p7SdzOm-2fd5MIu5V1HStGBNq9F4j7Ady-6lPlQSh-LCngXrzDzSmDLM-DXcrJ-0P5fQsbSY-FmpEA6cLlxrnL-4bEcnVN_258QYaK3bBB0y8NrqxJjkpuWnmxHYzS7coTIzx0KSO-OzPDfSY4OVQB03QwvhPBomt9aABDkwl6D8dtrMa4d59kxmWarBDMYqhR7tClM&t=AQKlJITbhnvpFaeFOas"
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLU0TXsxjfWFV76LWGDQbBpmq37-DF4T6BmJfcVciYPyc4Dg7P7YX5A9-7rdi5BwFWqf4KtKlNVNH9QU6cp5gOnvnHTIGlnbjDed6oUpblArOglB8BPDKmNnmCHTR-3Jux7e3ZZedIyxESv-X0n0-4irUhvKnssB1uNlImV1OlMXcPDwX4Jv9hHeA2Sjl_BwzFQnr_P5UosghkbDdexzoGKcLncqVXuyblzs8ZDHipMnx3qqWzPCGeUOLBmBMTggxzwMWhxmqiirL4br7V7RCKhfeARcgdg7DEKMk0lqHwugHb7UUGKC_Q9iEv-VYa0DT5c51P2sACEtz7HxFIIefAGeCd5StleozTsQKwh7pS03KMbFNSG3deDwVKdUx2fTEPJtWiYotqP2T-6fpUAQ6mLg7ZLhLVOpcW_nJK9XWxd8MaC8MCcGq6141dHMLK6ieE&t=AQJfaFRlymHAOd5Tgkk"
         },
         {
           "ad_name": "December2026-Skip-The-Jacket-AI-Overshirt-MB49-Static-Model-Internal-02.12.2026",
           "ad_id": "120250778242400298",
           "adset_name": "Pros-Outerwear-Overshirt-TSQ-Broad-Statics-02.11.2026",
-          "spend": 846.97,
-          "roas": 2.6318,
+          "spend": 847.29,
+          "roas": 2.6308,
           "conv_value": 2229.04,
           "purchases": 5,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
           "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK0bNMhrjpDe8iiDp5spFeLIUNlZWUYH7m85wW2NYscLn9MeHdQEEE8nY_G2OZze2RXsLNu9eRKlvyqnOKwyKUy6I8jChtUbcyip056XMCcxdjWFK4UrX2Epqmmsw3IG3oxo6TLw4bizym_PyomCl97hWGBI3vZaWwGr-72E_8HDzfzMG7BXRsznpvFuGpZhZCqoFBvvIvRS0uomCoOuglYX0touC7YHw0sMYN5q4IfF5zrrdnK4sa3hQ9R8uNcQMYnavtC9f1k1wPeUfZVRWwzFk9d_xtvABmxTOGq9hSYzk4_uY6rtn3nhSQ7B0wtmohq2UaGmi61XHlKP_TGn47PCCcPsdv4RxMM0JOKRdChgq0P5gEGWlsVTvfY1awVF6OT3WGWk0mowqCvcEyUFeFzQAzKC3nZtedJDDkcDxgqmWG0FdUhYLnfjt4vHrZzLTU&t=AQJ6C7y872du0LKnZvY"
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIRR1J7VILz8Rk57gIegpRzBFeQgjCQAsLH7BIKDZomGSlY5R87fCnOChEJVX1Qr8FhvZZ8xrJzzA_EfAqSdSvnulF-NU32MegrqvRpdo2fa10ZSX1XwrYBYUH0D1wdbbH-jcIQu9wDHTBZ3N9pzKk3hCC9xv_Oywrv_Hr2gwrU3lh9lVuz-zrnJZNUeU4GyJhS2oXZ2tMyM6rQklaBvkohoriut_9YZuB0lq-wKCTIVVoOwv3E7Llbqh5YjlZzHdwvoBfX5K2Ww82E_au--feuCIh1En3jTLe3FXrnMVjUkaXupAmmjKyY5cG3E-AJevU_08y8GDQqX2Z9mTYsOeIGYE0hP1hUX_da2nxxFmMIrw-yK4iUg-e_mH9bqypLigK0yCZA8_pz-JJfkl6dhqrbMdI5C2zmIxE8JJiGVPxng20bzkv2VgiXZtu_gfa-bjU&t=AQJwsJFAscOQirMbuMk"
         },
         {
           "ad_name": "November2026-New-In-The-Shirt-AI-Overshirt-MB49-Static-Creative-Flatlay-Internal-02.11.2026",
           "ad_id": "120250247682140298",
           "adset_name": "Pros-Outerwear-Overshirt-TSQ-Broad-Statics-02.11.2026",
-          "spend": 718.62,
+          "spend": 718.46,
           "roas": 0.0,
           "conv_value": 0.0,
           "purchases": 0,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
           "below_floor": 5000,
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQILAQXcqRJ_7sAoiU4rBEXWFIBvzRP7wwAnwyYfW9qh6FCXUkX43FpArRAgLe_Nt7eqrIIlFlYJm0luyScZZlhrB5waSIS-CFcoSZP8fL-ughZG38Z9rBAe2-QmRXULH9QnO8M_XlgczD5Gd0oMmIjyijOo0hP2-nUaNlZyYSj2XK64ObsyCmzZqxsmhT2Rt3mMkXqVWuoEWm_jocLNe9CJDWzWjoY8jbUjg9h5yrW2-T87fOk2wmq5IG-R-DRdud_LlxLnkhyktGQqxnAp_ICT78vkCCYUOag9trq5cHWsoZGXOkFjuKFmjDMW7CCbEbi4Jb7lUQL6FhMBxxw70fXNYGELELO8HSGeU0EcENdruLLlv49wbAIrJCg4WZfwYp0wCPtXRZhQTRP6n_Q-TJ085PPiO1bFcYhudDsIfcIZ58b_si_sN6vHXEZCdL9A80c&t=AQLsM5EbwaZLfdWZI8A"
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKkkNIWWeEBlNxcpsTzxNFQbqk7YzYyw78CUnh6HcIoW9MkjqE8jUN5875r_s-O6qHEDvkk4F3Qa_ezxhRu1ctO71LKpFc99y927mssin2UMjxhRls8EPGcjMnCM3QkilKlsNDMsZHYdi7im3cosFJtbmbYEwdyrjsFJ5A-aPomzlzj_k8nVesT8urqyG1Le40Z6LUTG9Utg7K_taEyl3_gkq8hfqxSPsEl0NFcDGskev921_gyGpiFhR0-9hE8CGP9YKC4uAOBIQftqWdcF6xrsNb7WDpJ5LXww3HDbM0daXmBmLdzdbxaiHg8UNPDafhmGwxSu0-gw6d2M8iaFSaXG8Fo3zu48iDameA3gR2l0_tNLVXZOwZaGZ2yRYC1yC8JxK-svNMkJotF9Hj05YFK_x2BZHR505fPYspUyAjG4VfTe7Nui1Wb-UxHF5gDsOQ&t=AQLqPsAFtAMl1jY30P0"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
         "ads": 3,
-        "spend": 3294.43,
-        "share": 82.1,
-        "best": {
-          "ad_name": "December2026-Most-Ordered-Overshirt-AI-Overshirt-MB49-Static-Creative-Flatlay-Internal-03.12.2026",
-          "ad_id": "120250802375030298",
-          "adset_name": "Pros-Outerwear-Overshirt-TSQ-Broad-Statics-02.11.2026",
-          "spend": 1798.39,
-          "roas": 2.5918,
-          "conv_value": 4661.11,
-          "purchases": 3,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJoqojzCbSvB1MQqpXBBKopUSZxpy1Q8LuukWMhd_lWMEhrrPPwKnlhrlY2PfYnnm_loVlm0kNhXA-epfaJWX1MuyapPeeq0zY_yF-cLjX28dDWaASwLoR-wKCyKZMFMwfH2G6dkwpgm00uAc0f_OCYx83ADQsDA7vUxGyrZ5GhHyBVTZdHc9-fIKk3F_Q7ly7y1iW72UR4etBKTQaLAp6nwsi9OThbnHOp9UuxYUmo2ivfRnB6amNl0RV-p7SdzOm-2fd5MIu5V1HStGBNq9F4j7Ady-6lPlQSh-LCngXrzDzSmDLM-DXcrJ-0P5fQsbSY-FmpEA6cLlxrnL-4bEcnVN_258QYaK3bBB0y8NrqxJjkpuWnmxHYzS7coTIzx0KSO-OzPDfSY4OVQB03QwvhPBomt9aABDkwl6D8dtrMa4d59kxmWarBDMYqhR7tClM&t=AQKlJITbhnvpFaeFOas"
-        },
+        "spend": 2463.42,
+        "share": 77.4,
+        "best": null,
         "best_all": null
       },
       "hidden_ads": [
         {
           "ad_name": "December2026-Holiday-Plans-AI-Overshirt-MB49-Static-Creative-Flatlay-Internal-03.12.2026",
           "adset_name": "Pros-Outerwear-Overshirt-TSQ-Broad-Statics-02.11.2026",
-          "spend": 649.07,
-          "roas": 18.6784,
+          "spend": 637.82,
+          "roas": 19.0079,
           "purchases": 2
         }
       ]
@@ -1954,128 +2006,105 @@
       "group": "Winter Overview",
       "group_emoji": "\u2744\ufe0f",
       "order": 2005,
-      "total_ads": 11,
-      "total_purchases": 17,
+      "total_ads": 7,
+      "total_purchases": 16,
       "group_summary": true,
-      "total_spend": 37169.60999999999,
-      "blended_roas": 1.010386711079293,
+      "total_spend": 34234.39,
+      "blended_roas": 1.0609337569619322,
       "top_ads": [
         {
           "ad_name": "November2026-Soft-Hand-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-09.11.2026",
           "ad_id": "120250384807050298",
           "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
-          "spend": 13495.84,
-          "roas": 0.6444,
-          "conv_value": 8696.84,
-          "purchases": 5,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK_1pErQmvje2Q2OGYsSO56HFWCt2RUOb-9a3l4Z1BeGauW3mkEPOfSmmA8XmpPb5xa8ft_XEaHTute_deD1GJayId_pyzVxTS4o3DcTz_hrURR5O3kAAnEwZJpa6IjNcQmj5TPn1Hb4dGLz-pPoRRcSg9FxpRy06w2ZMa6a4fZvpTlpfAjDXxd00O74_MerqKoCmErHAIcI6yYBGdP6CMYmRupkXsonDGnKg9NHu00vFimflC2Y-_i8HO2GZalG89m45kyco2BYq5aHplC1WpPU-7NUGJf8nftvW1txhtwtRcSoPvNPmbotUH2IyXeADsFEwPNGbmm2g2My6Hza82g43iOzKxuCwkcG15obQy2zzRF7RI0dVdD1yJwCX7lyqnoA3DmgWm38Vv9R-UwAcF70QzW9USYqODYwyE3GGvz-PwxcGmilCTEA8fcainCXsw&t=AQI85VX5LNVq0ML4GXc"
+          "spend": 11663.91,
+          "roas": 0.5987,
+          "conv_value": 6983.24,
+          "purchases": 4,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKYNA3YsZEM3y_v02KDOCECQy7xh6U48WX73NokW4noFs7NYfSLTEaW2Vl95Xj7P9AwoDN_wpmpvHflQ0M2Pk_45bJulwc7obb6vvWNyYb2jeINGKiwd7B4nx9ctCdeKAfHrqC8q1PFkz8txKRP2TaVDGkjwayX9_cczkg053mVkqTHNoEfz3Qyl_nkBiQIEzDnSd4rtA-w-eC4I56KzJAEa83zB-ttM9nwi9_5_XQhQ35kqhsULRtTY9rxSXm0tsN4EqI1RE3MmL0hoRTHstKta_H4DsYU2luVWZnywsq1InPL68M886O2aJ5cNPrO2tcTKLH7EXQrj8o94_S0bmg4eW4C5OWcdLB8AH8Xav94j0mAgfOmjSwp-vQfMQmxKXJh__lDxrmSbWvxb20Ig3XVZfL0jaY4TGPjkasdI_RaP3hLAbyU0AQOhDmNC88mojA&t=AQLYZfpX0tZOhxl5_9I"
         },
         {
-          "ad_name": "November2026-Rating-Plaid-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-06.11.2026",
-          "ad_id": "120250337968910298",
+          "ad_name": "December2026-So-Soft-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-10.12.2026",
+          "ad_id": "120250925177080298",
           "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
-          "spend": 7007.9,
-          "roas": 1.1056,
-          "conv_value": 7747.95,
-          "purchases": 3,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKpqzqSo8zBqk0tTVpKcTa9CxSarljjcNiI8PuBcateU3WjYlZS6jLgSyT48mNb8x8y3Yce60O_tbSyqLHy8ECkcpaTthv8N-Qh3n2QeiQ9WrF0Zec2iUqY2JZoMjYg5BloxJAtIDh9P3VXmmQn6H0d9XgVsIggBDnEI3MSCN5WzCj_ukPRiQJLjkK5atJEapnk3rEXt9Z1BkWX9SCiW88wgrV6xCApAa97SrjoGfrwAZ94rp2alahQhl6vNcUegMF6OzLs5LgGuhX5rL-KaOe65y6z8Jhxfb1zdDNCMu7dQ8ZutSwD8IkKQ83NKf06upLKUfNNK9ChDff88-1osOMoh2g16BditoLkwTmNlzE7T6v1h0JfAbFR_HmA42uX98_U6paiu1t1SzoiDyURAlc5cY-xG1cnFYer5hbYb0WJ2KtYnOqZonJ6ySclLJESghI&t=AQJOI6mxiW4sS3MG7qg"
+          "spend": 6221.69,
+          "roas": 1.7355,
+          "conv_value": 10797.47,
+          "purchases": 5,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKd3h6gOy88TaVAhxCdkMaQIt2XkWR6wfK1l0QPE7YuUHrhGdm8KfTJUJewB_4IElJCHipvT6qmHjy7NCGPV4WRFzWeN3lEN50oO292dTCIo3erRscYWu_XAGeqKROY2MvIeBAI4ZyvD6nGM4BZ8Dd21hWE-RRQlSwxq338Vv3AkuWb7jjkuixs-M5KE_tEtOM_YcQnjsh3oWG4dGSFTF1w4ViFq9x9I8qGTRafO2BFGKTwLWwtrBPwovYlfI-SJQ0dfB9CtgWEjaRNyg_ELdb9A_Yxmq1suK1O8HNFbThuOIWEcPJYyNKxwpYMFbnwZfZ9Fxb9sv3oO03lV25aWAoH_8rHwK_oL-gKYsC0tBEQPDgTt8LtnE0SRFxf1fSKCkmZKm2leQCkzMGHEHYngJRBSQlSuy4ZjIu_dMCDKTAnMSN5TuFnpme9h96-H44XEdg&t=AQI1OUVAr4_JHaRa5ac"
         },
         {
           "ad_name": "November2026-Soft-Hand-Feel-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-06.11.2026",
           "ad_id": "120250337937940298",
           "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
-          "spend": 6773.76,
-          "roas": 0.9775,
+          "spend": 5747.66,
+          "roas": 1.1521,
           "conv_value": 6621.61,
           "purchases": 4,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQILW62MQrXpqapw6HWwBmDE4EAuzKSTeuXw9uUrubh66m6WXTRF6DGE0AWqTMre1s_R4alBlkoyGOyC40ObK-jqnqgDPLQYyAjg7Fofd0t2C_MskeRNVb2w6bRIAKQm9Os5Pj9FMUKCPwafl_kKUd0MrEfQRwsZPcZa34TkvNizxxzxok2s4AxGQL2lDgyqZG4EIexugQfjmw1ekQPqwlaaX7xUKy9r6LetSUJOvzEeUhwbX2R4LjlRC7IyQyykfKOY4WHLasDgvcgNRaU1MFatbI4_7isIxKJdMIBDMsW5KNBpaygoxOOj7BYjscGc0Nz_pJOECySStCogMfRT_DPXdK_nnAuahO5hiQEEeOWuvxWBu6YyEOSUBnQa935kwdlIfyzG9cH3ayC46_NJL0SBJxVFwzLlhgwSOFIXvFNlRMEwrhDR1iTTBa2tEkvos6w&t=AQK7bLJjnH_TQod5vG4"
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKN0GHrkznj9wPCESeWbY5rbru89qMc8VCrYZh9KkikOuVYeRgrn0tHT3KpJ5N3nZfsIimDeZNyHkzyn7yhvNkW_jFdu0iQNgfqm3lkGp19kuPzA6UtvllIYjBbLZsOQmPDUU06Wqvmf6BfykwPy74De0z2X-XnayyMqVg0GO0GbdXhi1PZ48_pfDWgwW9zeNRHa9MFgjtWaLhLa1PjReM3jHQruVkIIp24E8EVxKQc_m-Anp8CdYrO7BgBFmIlVUyLckxxUhx7OSYsjjhssP1ycTK9ZKIJP9QAlDw2S0Mh7UufkBCWHfr_E5YmFcaKZ_wu0puox5lN18rGdnnzKKZCDGjvVr007swTiILoB2urCpgdT5q7CO-CGHGSHDMk2pAqO4yZVSEMANGctvdJWB9ru1DJesoR2lkox9ykEBMAxomsIdPSn9yNqWuI458TWhY&t=AQKF7AZt1XHjPvaYq5A"
+        },
+        {
+          "ad_name": "November2026-Rating-Plaid-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-06.11.2026",
+          "ad_id": "120250337968910298",
+          "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
+          "spend": 5732.85,
+          "roas": 1.1676,
+          "conv_value": 6693.6,
+          "purchases": 2,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJzRKy907au1WjAvVjcrwIkGRnLktN70vUOjMKJteTbeZ3GxZjEwlGN5vahWONz1huvfgkk64PXD6xMCcEOooq5LCY5_46kdyPCOpSzFQ_X4x6ifORZGp2P6wk2Jk9xuBFci64Tu78gSk2Qu1wTn6CzISQE4qTn4o93Vv_-454Oidbv2hRpXu9gEY9RaytDVQxs-0-plXUObkRtNdtAQVXL4az6uR2Cf1hHE1shGBt55T705sxqcCQXgdcuM69zMRmz9Int4SZAU04kVLbVEULFyw6wsJiGn6I3fyjDJszohrz6GDWmvmavs44G9PopFTg-8ENp65Rx4zNe3b2NvmEW8WQ2r8SZJx62rrzOdPdBvP17d5StyX6pdWezA6wMc3YRhy4UGXrTrBkhC0tDrBVh0sbCHd_K71gyCTqyGNw-iYM5TSbxzZ5eIHdXKDgfDUo&t=AQI96PrKVoO-ySOf9Lo"
         }
       ],
       "month": {
         "name": "December",
         "abbr": "DEC",
-        "ads": 4,
-        "spend": 4384.17,
-        "share": 11.8,
+        "ads": 2,
+        "spend": 6943.9,
+        "share": 20.3,
         "best": {
           "ad_name": "December2026-So-Soft-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-10.12.2026",
           "ad_id": "120250925177080298",
           "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
-          "spend": 2307.57,
-          "roas": 3.2932,
-          "conv_value": 7599.25,
-          "purchases": 3,
-          "date_since": "2026-12-03",
-          "date_until": "2026-12-09",
-          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ5ymFYjmg-VZX1xQ53tFPI7xbPp_l8yOc2o2TzcC_zDga3CDPBwvIdPtFv0Apz36I8zoEb51VhOHolARZXEMnfruiE92rlmWeHafP3iDs9aRt46MYm0qLi0TdWNLJVKbawKmRH8_khHWK0gNzXcywbD5_pppPyZ7vpSUSoy5KnWI2or1fqwpf_zQbvBS6kiBQq4H6mEVoaLGNVU4pwZZn4KUfiXXAsTo4zu-tS2R_f_AI3Q-Ane790iff8bMXt4DMu2ZVMRLpLAd_1zMxoaI_84j8C4iMSVMaAQyKSTETOW4jFjBgoagrvEwKQfrjo4i2oDrvNYZWIZNPYwfak8piUGT7diIpTHfZRq9D1-BjTFw40FobKEq_aUf1MisItAimp38doLbn2YcD8CKu8n00E8eFrGaF1-usj-s3q0RQpcfNI1B-1AYZByAkp8OMUA24&t=AQL5pAgz-DltKniAk_g"
+          "spend": 6221.69,
+          "roas": 1.7355,
+          "conv_value": 10797.47,
+          "purchases": 5,
+          "date_since": "2026-12-04",
+          "date_until": "2026-12-10",
+          "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKd3h6gOy88TaVAhxCdkMaQIt2XkWR6wfK1l0QPE7YuUHrhGdm8KfTJUJewB_4IElJCHipvT6qmHjy7NCGPV4WRFzWeN3lEN50oO292dTCIo3erRscYWu_XAGeqKROY2MvIeBAI4ZyvD6nGM4BZ8Dd21hWE-RRQlSwxq338Vv3AkuWb7jjkuixs-M5KE_tEtOM_YcQnjsh3oWG4dGSFTF1w4ViFq9x9I8qGTRafO2BFGKTwLWwtrBPwovYlfI-SJQ0dfB9CtgWEjaRNyg_ELdb9A_Yxmq1suK1O8HNFbThuOIWEcPJYyNKxwpYMFbnwZfZ9Fxb9sv3oO03lV25aWAoH_8rHwK_oL-gKYsC0tBEQPDgTt8LtnE0SRFxf1fSKCkmZKm2leQCkzMGHEHYngJRBSQlSuy4ZjIu_dMCDKTAnMSN5TuFnpme9h96-H44XEdg&t=AQI1OUVAr4_JHaRa5ac"
         },
         "best_all": {
-          "roas": 1.1056,
-          "label": "NOV",
-          "is_view": false,
-          "ad_name": "November2026-Rating-Plaid-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-06.11.2026"
+          "roas": 1.7355,
+          "label": "DEC",
+          "is_view": true,
+          "ad_name": "December2026-So-Soft-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-10.12.2026"
         }
       },
       "hidden_ads": [
         {
           "ad_name": "November2026-Good-Taste-Comes-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-09.11.2026",
           "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
-          "spend": 3205.58,
-          "roas": 1.6157,
+          "spend": 2955.13,
+          "roas": 1.7679,
           "purchases": 1
-        },
-        {
-          "ad_name": "December2026-So-Soft-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-10.12.2026",
-          "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
-          "spend": 2307.57,
-          "roas": 3.2932,
-          "purchases": 3
         },
         {
           "ad_name": "October2026-The-Overshirt-Has-Landed-AI-Flannel-Overshirt-MB28-Static-Model-Internal-19.10.2026",
           "adset_name": "Pros-Winter-Master-TSQ-30.10.2026",
-          "spend": 1151.27,
+          "spend": 1190.94,
           "roas": 0.0,
           "purchases": 0
         },
         {
           "ad_name": "December2026-The-December-Shirt-AI-Flannel-Shirt-MB46-Static-Product-Romance-Internal-04.12.2026",
           "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
-          "spend": 1030.98,
-          "roas": 0.0,
-          "purchases": 0
-        },
-        {
-          "ad_name": "November2026-The-New-Flannel-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-06.11.2026",
-          "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
-          "spend": 649.66,
-          "roas": 0.0,
-          "purchases": 0
-        },
-        {
-          "ad_name": "December2026-Our-Most-Ordered-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-01.12.2026",
-          "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
-          "spend": 542.74,
-          "roas": 3.0038,
-          "purchases": 1
-        },
-        {
-          "ad_name": "December2026-Fastest-Selling-Shirt-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-01.12.2026",
-          "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
-          "spend": 502.88,
-          "roas": 0.1599,
-          "purchases": 0
-        },
-        {
-          "ad_name": "November2026-The-Shirt-That-Starts-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-09.11.2026",
-          "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
-          "spend": 501.43,
+          "spend": 722.21,
           "roas": 0.0,
           "purchases": 0
         }
@@ -2091,29 +2120,29 @@
     "name": "December",
     "ym": "2026-12",
     "summary": {
-      "spending": 52,
-      "spend": 535368.19,
-      "share": 18.3,
-      "roas": 1.7689,
-      "older_roas": 1.9395,
-      "units": 374
+      "spending": 56,
+      "spend": 588123.19,
+      "share": 19.7,
+      "roas": 1.7256,
+      "older_roas": 1.9671,
+      "units": 431
     },
     "tiers": {
       "scaling": {
-        "count": 4,
-        "spend": 215517.81
+        "count": 3,
+        "spend": 140085.07
       },
       "early": {
-        "count": 4,
-        "spend": 9629.09
+        "count": 2,
+        "spend": 5031.89
       },
       "proving": {
-        "count": 34,
-        "spend": 217309.84
+        "count": 44,
+        "spend": 352964.5
       },
       "notworking": {
-        "count": 10,
-        "spend": 92911.45
+        "count": 7,
+        "spend": 90041.73
       }
     }
   },
@@ -2121,20 +2150,20 @@
   "card_min_spend": 5000,
   "card_min_cards": 3,
   "hidden_by_card_floor": {
-    "ads": 157,
-    "spend": 255537.92
+    "ads": 160,
+    "spend": 261989.08
   },
   "audit": {
-    "rows_fetched": 2563,
-    "rows_this_format": 949,
-    "creatives_counted": 261,
+    "rows_fetched": 2616,
+    "rows_this_format": 964,
+    "creatives_counted": 265,
     "below_min_spend": {
-      "ads": 666,
-      "spend": 70355.94
+      "ads": 677,
+      "spend": 73430.46
     },
     "ignored": {
       "ad_rows": 1,
-      "spend": 3609.58
+      "spend": 3581.91
     },
     "unmapped": {
       "ads": 0,
