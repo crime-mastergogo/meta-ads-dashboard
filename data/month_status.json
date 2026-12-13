@@ -1,1 +1,1 @@
-{"ok": true, "error": null, "at": "2026-12-12T18:59:39.378196"}
+{"ok": false, "error": "MetaAPIError: Meta API 400 (code 2/1504044): Service temporarily unavailable", "at": "2026-12-13T18:24:30.213575"}
