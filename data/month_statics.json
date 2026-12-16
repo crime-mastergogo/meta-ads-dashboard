@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:53:42.495269",
+  "generated_at": "2026-12-16T14:56:46.965944",
   "today": "2026-12-16",
   "views": {
     "current": {
@@ -10,32 +10,35 @@
       "until": "2026-12-15",
       "example_prefix": "December2026",
       "has_data": true,
-      "uploaded": null,
+      "uploaded": {
+        "count": 278,
+        "no_spend": 27
+      },
       "analysis": {
         "summary": {
           "spending": 251,
-          "spend": 1842021.5,
+          "spend": 1842748.76,
           "share": 26.6,
-          "roas": 1.8938,
-          "older_roas": 1.9113,
+          "roas": 1.8931,
+          "older_roas": 1.9107,
           "units": 2069
         },
         "tiers": {
           "scaling": {
             "count": 10,
-            "spend": 554941.72
+            "spend": 555409.38
           },
           "early": {
             "count": 23,
-            "spend": 79011.46
+            "spend": 79033.89
           },
           "proving": {
             "count": 197,
-            "spend": 752612.59
+            "spend": 752830.8
           },
           "notworking": {
             "count": 21,
-            "spend": 455455.73
+            "spend": 455474.69
           }
         },
         "categories": [
@@ -44,11 +47,11 @@
             "group": "Winter Overview",
             "emoji": "\ud83e\udde5",
             "order": 2004,
-            "uploaded": null,
+            "uploaded": 84,
             "spending": 82,
-            "spend": 953700.87,
-            "roas": 2.2225,
-            "older_roas": 1.7234,
+            "spend": 954302.49,
+            "roas": 2.2211,
+            "older_roas": 1.7227,
             "best": {
               "roas": 14.8251,
               "ad_name": "December2026-Your-Second-Jacket-Canvas-Jackets-MB43-B1G1-Winter-Wishlist-Sale-Static-Creative-Flatlay-Internal-12.12.2026",
@@ -66,11 +69,11 @@
             "group": "Winter Overview",
             "emoji": "\ud83c\udf21\ufe0f",
             "order": 2002,
-            "uploaded": null,
+            "uploaded": 20,
             "spending": 20,
-            "spend": 367855.72,
-            "roas": 1.4939,
-            "older_roas": 1.6339,
+            "spend": 367909.72,
+            "roas": 1.4937,
+            "older_roas": 1.6334,
             "best": {
               "roas": 6.1475,
               "ad_name": "December2026-Winter-Wishlist-Thermal-R68-B1G1-Winter-Wishlist-Sale-GIF-Product-Romance-Internal-12.12.2026",
@@ -88,18 +91,18 @@
             "group": "Winter Overview",
             "emoji": "\ud83d\udfe5",
             "order": 2005,
-            "uploaded": null,
+            "uploaded": 10,
             "spending": 10,
-            "spend": 24939.8,
-            "roas": 1.5266,
-            "older_roas": 1.0444,
+            "spend": 24944.59,
+            "roas": 1.5263,
+            "older_roas": 1.0443,
             "best": {
-              "roas": 3.4771,
+              "roas": 3.4768,
               "ad_name": "December2026-Fastest-Selling-Shirt-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-01.12.2026",
-              "spend": 3094.35
+              "spend": 3094.59
             },
             "best_all": {
-              "roas": 1.9422,
+              "roas": 1.9421,
               "label": "NOV",
               "is_view": false,
               "ad_name": "November2026-Rating-Plaid-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-06.11.2026"
@@ -110,15 +113,15 @@
             "group": "Winter Overview",
             "emoji": "\ud83e\uddf6",
             "order": 2007,
-            "uploaded": null,
+            "uploaded": 36,
             "spending": 36,
-            "spend": 14130.64,
-            "roas": 0.443,
-            "older_roas": 1.505,
+            "spend": 14157.21,
+            "roas": 0.4422,
+            "older_roas": 1.5049,
             "best": {
-              "roas": 2.6232,
+              "roas": 2.6105,
               "ad_name": "December2026-Two-Shades-AI-Half-Zip-Pullover-MB40-Static-Creative-Flatlay-Internal-14.12.2026",
-              "spend": 1608.76
+              "spend": 1616.6
             },
             "best_all": {
               "roas": 1.7068,
@@ -132,7 +135,7 @@
             "group": "Outerwear \u00b7 Topwear",
             "emoji": "\ud83d\udc55",
             "order": 3015,
-            "uploaded": null,
+            "uploaded": 10,
             "spending": 5,
             "spend": 10734.96,
             "roas": 0.5758,
@@ -150,11 +153,11 @@
             "group": "Winter Overview",
             "emoji": "\ud83e\udde3",
             "order": 2009,
-            "uploaded": null,
+            "uploaded": 24,
             "spending": 24,
-            "spend": 10078.87,
-            "roas": 1.8833,
-            "older_roas": 1.7989,
+            "spend": 10084.65,
+            "roas": 1.8822,
+            "older_roas": 1.7986,
             "best": {
               "roas": 7.8151,
               "ad_name": "December2026-Winter-Wishlist-Crewneck-Sweater-MB51-B1G1-Winter-Wishlist-Sale-Static-Creative-Flatlay-V3-Internal-12.12.2026",
@@ -172,18 +175,18 @@
             "group": "Winter Overview",
             "emoji": "\ud83d\udc55",
             "order": 2008,
-            "uploaded": null,
+            "uploaded": 10,
             "spending": 10,
             "spend": 8729.15,
             "roas": 1.7458,
-            "older_roas": 1.8905,
+            "older_roas": 1.8903,
             "best": {
               "roas": 3.5079,
               "ad_name": "December2026-All-I-Want-For-Christmas-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-01.12.2026",
               "spend": 3230.65
             },
             "best_all": {
-              "roas": 2.5271,
+              "roas": 2.527,
               "label": "NOV",
               "is_view": false,
               "ad_name": "November2026-Waffle-Knit-Texture-AI-Henley-Tee-MB47-Static-Model-Internal-03.11.2026"
@@ -194,18 +197,18 @@
             "group": "Innerwear",
             "emoji": "\ud83e\uddba",
             "order": 1012,
-            "uploaded": null,
+            "uploaded": 26,
             "spending": 21,
-            "spend": 7749.2,
-            "roas": 1.6983,
-            "older_roas": 1.6862,
+            "spend": 7765.99,
+            "roas": 1.6947,
+            "older_roas": 1.6851,
             "best": {
-              "roas": 2.3287,
+              "roas": 2.3266,
               "ad_name": "December2026-Back-In-Stock-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-07.12.2026",
-              "spend": 3583.13
+              "spend": 3586.42
             },
             "best_all": {
-              "roas": 2.4999,
+              "roas": 2.4952,
               "label": "SEP",
               "is_view": false,
               "ad_name": "September2026-White-Beige-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-30.09.2026"
@@ -216,15 +219,15 @@
             "group": "Winter Overview",
             "emoji": "\ud83d\udc54",
             "order": 2006,
-            "uploaded": null,
+            "uploaded": 10,
             "spending": 10,
-            "spend": 7271.49,
-            "roas": 4.0073,
-            "older_roas": 2.4087,
+            "spend": 7272.24,
+            "roas": 4.0069,
+            "older_roas": 2.4079,
             "best": {
-              "roas": 11.3169,
+              "roas": 11.3147,
               "ad_name": "December2026-Holiday-Plans-AI-Overshirt-MB49-Static-Creative-Flatlay-Internal-03.12.2026",
-              "spend": 1163.89
+              "spend": 1164.11
             },
             "best_all": null
           },
@@ -233,18 +236,18 @@
             "group": "Innerwear",
             "emoji": "\ud83e\uddf4",
             "order": 1013,
-            "uploaded": null,
+            "uploaded": 10,
             "spending": 5,
             "spend": 3924.6,
             "roas": 2.7587,
-            "older_roas": 2.271,
+            "older_roas": 2.2704,
             "best": {
               "roas": 2.4425,
               "ad_name": "December2026-Faster-Drying-AI-Tactel-Underwear-TB3-Static-Model-Internal-07.12.2026",
               "spend": 2076.01
             },
             "best_all": {
-              "roas": 2.281,
+              "roas": 2.2794,
               "label": "AUG",
               "is_view": false,
               "ad_name": "August2026-These-Undies-Wont-Break-A-Sweat-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-05.08.2026"
@@ -255,18 +258,18 @@
             "group": "Outerwear \u00b7 Bottomwear",
             "emoji": "\ud83d\udc56",
             "order": 4020,
-            "uploaded": null,
+            "uploaded": 10,
             "spending": 5,
-            "spend": 3365.14,
-            "roas": 2.8555,
-            "older_roas": 2.279,
+            "spend": 3368.31,
+            "roas": 2.8528,
+            "older_roas": 2.2775,
             "best": {
-              "roas": 4.1796,
+              "roas": 4.1745,
               "ad_name": "December2026-We-Tried-To-Wrinkle-AI-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-09.12.2026",
-              "spend": 1953.8
+              "spend": 1956.19
             },
             "best_all": {
-              "roas": 4.3862,
+              "roas": 4.3854,
               "label": "JUN",
               "is_view": false,
               "ad_name": "June2026-Never-Wrinkles-Never-Late-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-13.06.2026"
@@ -277,18 +280,31 @@
             "group": "Winter Overview",
             "emoji": "\ud83e\uddd8",
             "order": 2003,
-            "uploaded": null,
+            "uploaded": 10,
             "spending": 10,
-            "spend": 2260.65,
-            "roas": 1.9999,
-            "older_roas": 2.0641,
+            "spend": 2274.44,
+            "roas": 1.9878,
+            "older_roas": 2.0635,
             "best": null,
             "best_all": {
-              "roas": 3.6465,
+              "roas": 3.645,
               "label": "NOV",
               "is_view": false,
               "ad_name": "November2026-Good-Colours-AI-Sweatpants-MB18-Static-Creative-Flatlay-Internal-19.11.2026"
             }
+          },
+          {
+            "category": "Barrel Pants",
+            "group": "Winter Overview",
+            "emoji": "\ud83d\udee2\ufe0f",
+            "order": 2000,
+            "uploaded": 5,
+            "spending": 0,
+            "spend": 0,
+            "roas": 0,
+            "older_roas": null,
+            "best": null,
+            "best_all": null
           }
         ],
         "cards": [
@@ -302,19 +318,19 @@
             "purchases": 5,
             "category": "Jackets",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLTlD-j95tgTxTAdSjyR7PltVzf-GN_1gWsAJplEgI-Ah5QS7PnRjy8GY2T5vs-JwwxSMWoAbE4ng1Iy1Sdg-x_om40oGQtEB4efr3NzZNNhzUToP2KGoqorXmy3khNt_eigNZu2YWex5yhYzcvu4wMf_qjp0svp4TcLHm7Ky3QZlf9zfeeo4QwVjzJjvLYDl2RHD32fecnUDHj03aaberwukQoWTyYVD3YdqqpmdTFyLvY932wqfFxGajjCh6smHej2YuBj784F2odNjWwYTkCBDeMVKE0JqbPZR7AYYyncC66xGPRSXh9zpDOs8u8N2GIw8qjL7KcKq7kyuhLC_rth2nksS6Zl9fe0zC1-T5NSf4952rxX6oz4fzBRocPCniQ24unoXTT9KUy6daLaQt1eRNaZqLa56zFkTfFcwXaK45AM9RTqxBzmdcalcX5NKs&t=AQLdftTyeSy3Pc-gtwc"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLzvGIX8bDcAOxV6Ik3bZR1TK5Gw9PnzjZ6UNaOmPagyQuKVvxGhN45rF-tfe-wobk11rD3enjeYmHHMGpmarQ6Q4-EcNDUefi0DE-LgWdA0vmrygs8H_CbNgz3hlSJFPgO3akc4dlAl4IV8pMaxQ2r7P5uVJLYzqMogFzPhZSBFO3j0E4LDjmM-jgCH0CVWfUTfawPbPKNUgzKWCW17f0Pt0nq44NkN9cWHClTPY8OQSnvoGrfGLv-eLQ5cgZvbbkcejS_nA3xY2rOc7rEEaj1LWdBqlOBJWZGT_Ym8bszND-FVDZjHO89epy3UbbMaCicdKNQ5FiKyviMRnqNOAy3ySibE5bMJyB2J_3T2dH1EdcgsQqH_z8vzU_WIjq_I0YF5Rl_q5Lf3L3Y1t7rLt87l9MzV9ZR9QcY2DWqi7U0PyRQzFOOEh9tdI8Z66Esudk&t=AQKPxsKddgAfJWtS5Yg"
           },
           {
             "ad_id": "120250802589840298",
             "ad_name": "December2026-Holiday-Plans-AI-Overshirt-MB49-Static-Creative-Flatlay-Internal-03.12.2026",
             "adset_name": "Pros-Outerwear-Overshirt-TSQ-Broad-Statics-02.11.2026",
-            "spend": 1163.89,
-            "roas": 11.3169,
+            "spend": 1164.11,
+            "roas": 11.3147,
             "conv_value": 13171.61,
             "purchases": 3,
             "category": "Overshirt",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ_1FV74-89FbMrvURdUF1iE2cbF3T3Ud2hs9V7MDVEogdSKMZ3EyCu-yzIyyyAlTU_pIcAPp3XApPz0WRgJBEBaCj6251pIRJfOUNMc4lq89g35e0NDrK4g2MwSbsLjvs7v5U0YAkBk4cq-v9tYWJcq3VJkKrSBYQmLFKNK1dqRdFAJUf0T5awGUIZSXCjfnIssYErP9uClMJnfwcktmsW91siKztS7eaVkx1pwyELrr7muprOWwkKZQ5iyya1FpkYPmBkmFvfqKY4R-8IZgeP1goKyVZ04okbmPTrBn3FVqtViHKF88_TKjDOl5tBEEqzOmQYwOYdEv7KyiX2j1Dhx4jVMZRKGd4MutZ4f3lNhTOumyg_qdMITKI__278pTfC3k_HT32xKYrHSpCaDrLnhw8j-oSjTXR8TM8OX88H2ezaecGeGyq-Xz1QMWXZ1j4&t=AQIBx2EQPCdpjhIF2Z8"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQK013VV4NDC8B2mssi1oZcTxUL_2y-NplfNNkRiC8DUzMwlFEwe78RbO-hfjvv7ZAOHvveZ89AK8g4h5qjMg8iF9tFIpNwJir9ABv2KFChpxUaycXmo_B4ZojXd5DxN6Lr7ubmc1b9tbxZ7ea1yIaN874r9chjUWsaBMc6OMBjeQ2MadAFWrp8bzPHmoFEaeUcQAadVDPab3Euw0f8shp6d0a_YM020MexTqXiVyMZHueZlaqUKnHmxaap1C91giEsJvOtB_Aekark9SBB5w3l9C3IIHWF49uOC5dQyMdAUbDvl-eX4_tjm-saUwOi_vMc3f_FKqFFJB4OZt2SNBfx3yc_L4Vz9fTFz4VJ5o4ihfharNbrrmk_WtsHyYVuiN3rtgPZiBX1L5OVUZ2UF2KgINgI9weiPlb_8ZbLjHDdZksDuTr4vO-DQAdU-SnVBf_A&t=AQKutVzPRJ--HqDqIq8"
           },
           {
             "ad_id": "120250946281550298",
@@ -326,7 +342,7 @@
             "purchases": 7,
             "category": "Jackets",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLkODmVCGcFHQIITAmvbl4hSKBlXPwV0LeJonGEt8WbF0cVWuZec1YeQQA67h89kC0XO0NRkbsQX2S60wop5neZak7yBPcuyaIqTIp39NAHIqTSYDSKXPVoAy50wdUtqfAEdYxKgisULZTCKJSR5ljwEwJmsLU8cOq_6z_K7opZUf34ZkTYeNxwLBkheWX_abWqdCWKYzJTiqJciJzrtzEK33LlA5pXHYXEy_AEdSPjap-F09pFDLZmJoaRtDqC2c7OcrdakPChYklLKf4o4gkrjB7iYsktEIkApaEx3p9y5mbhyxe6u6dkmYGgdt-2ySqYN0WwXzdgsHMsNQOrE3S-j-CUt_r9W_TkASaJRieWWYT0MtxjbGtz0-Ao6Iuv1PIofDKg9epE_k2y_MLqedq6g7qkT-sZL34DrIPovA78XA7tJAbAKD18HZPZi4g4Gtk&t=AQKWNtLh0Aj8VTZIgLI"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLISJjbFAl1TzQ_UtXpSSjN_B11hkIz3TRF0d3U7mc5CMuu3zZUPug8PPcdWKTEJk6Pnay4w6j7vJlcLT12E0qAUwB31CIsk5zOtejpJEtXwwC2ohLLMR6sSxGys7kWLHlYFyMIW7Uy0_1beL3aYVUhm1agXZNnLQqb3tWEDWEMuH7QX0K4r_ftimwUxzFoilo6aC5J82-E-Thiz3AMjROOSNFYbFSA-L-Wjt-4AIlCAXa5sbY_0-yfTjjz0cQvWFNgeJfNVPa69jFe-EYpA5x0CeAXDigAfhyn-QpbJqNoaJA1TLWi0amATJ7qytlJlI8aOVI9gC8bt3TppGIRjiApyCiRITiNXZUs2bJ4Z2B0nblTSxXjShHESgajO1XMfy6LiGuvAU_B3UcOe1Fw0U_94iL_Ayd-DEpMqA9KBv3Y5laOuwDDI9yhxHIINjQBn70&t=AQLW06MMY99JkbyB5-w"
           },
           {
             "ad_id": "120250946663590298",
@@ -338,7 +354,7 @@
             "purchases": 6,
             "category": "Sweaters",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKsJB_lZnCcC5YT0H8NnsqQ-vPBvRAAdNfJ1fFTSVo0t0qB4VpTXnYyIXN46R0CcQLW_vMADHKby2Woxeh6vQmkL7-quxtFNqIrqV6ESczzFBCNKb7J11ebG4WyOMR0NBe9tYooiprkhhYnui3khwRLe0_yJUDckD_otKf-41Th85__F6COBhDfKChBR72vNU556JFz8-xPIMMVWk-bxj8711ul7o5ad_jiuP_n3KXJ6MdiGKKaDkH6w6x5W8bIishEXbyMPB4SlPuCOGZo9Yfei0ZRCvU0UIZohwb7nljOOdqt82NjLnl7BMT2LReQVHumoe2vyCri4jqvpUGEcgDb4LI4o4-Lwk_dmkuZNgRDvrmPMXwAIseIqRgK_toct9XHR0MHaOEmhoBhqI2kbpeFNadeXg6FLTk05gUaieBUt38Hm_QLdipsTQ9kzk3wq3M&t=AQKCVTZfpz5RenlOTDk"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKv1M3yMxvQkyLsJ8b-bNsQn0M_hc9t1f85b-InMr94KWxT8e-jmtnmORR6ksOkL1uF6hW7ZGtCTId-kAIzEDSCYe_Ddl5u31IjEUmFUhejulNhWwAOwxcDrYCBurGp5TwfqhnkUm9a9XiwXHo3W0vhDaIDmWIpgT0bv3eZqC4d92fynZFC9c8B1s5rGB74IuzWioQ_hpoaNRV30lqsodE2ZZbYmbDdqadX5jHHjN5sp4vE5pEnWDfVhiUNWM_Fytip0Uvlenv9OG3frenZ8R5PcRz1K2LcUMUNASyhwZY063ybjND1FpYczzZ9bQRUjjDM2ReZu5a6nFTswOo7RjsELt59RSjdJgF4uMAzAs5kur3dswKrFJqXRqNAITmcL1RdBgYYhP6hyeV-Q1fO31vWaVlFurjAIlCFzQswtk2lpzBQn8bYHRMWJf2TFBQQyf0&t=AQLSMMO6G5OqcZgvtS4"
           },
           {
             "ad_id": "120250949577070298",
@@ -350,7 +366,7 @@
             "purchases": 49,
             "category": "Thermals",
             "tier": "scaling",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLjYbIzr5Hro2uKn1sHZQG2UrvT8QSb037m6x0xyc8EonDLgCgyVv-G2JExS6xh5qrBPD8q7vWSTk9osZRjXyl2XqZ0Kx_Yc9w8ZYR394Rj7yZgAdGsyOAdeai2XAqc3PWA0KrcdcwM7DTq8BbJ7m5-Yscg_95_N_NVLV4U1qjaPJLurO-vv77XUkTDZDsqf4TCYApGKku9lsyBg82JUKuPZzb6i0rTfdKAPqyHQ6Lu5GcY-fGsBl1nipnauTIRANbKulwbPvC3vApCqHn7U9UzmfSkr-MQlOl0SBrKzjUMh8ybjzoiOOEP79kgmSrwC9f3DT09y5Qr-NwqmNaLD3J_s9BlUCAFybDzh04e-zY0mWdTq-tU5VwvR3CxrpYWSlxx64Oq9YQSXIPx2rvX4ypTEMwXUGP3461YiWE47MoHPIjws1GRRx9lzcnd7E3Hm4M&t=AQLn-0drmGBkzT3VHVU"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKW_RVqR8weHzRFujHOYKW7akEMxos1leVKNVoQ4zJnRE8ULxMzhcwa2-62iHK8G2-nKAQCrCavtRCe9eAdJX4Xz2k9IXhkPV35_k7WkOLlzZjAHBoRwsHG4D-j84aLnpNx7KtmJjZkFvvTK_4lCbSPRjgVoJRkrZTKrvihjJBTjRwK2B3ABDGrH7OpKD32QPOLs82OBznRLlkuKEaJN6ETRiLO1KOkNhoW6DzXKN2kYVIxi3xImqKsK2e1z3RafyFV8vGiuMEcwQ6G68scVd7Mm8RIGRLLjMk138coygmRM1z7rGznsr_s5QaWoM_1WNu6PYtD6k-OcyPzcsL3gPWcgbNL_vorOTa4LhGxwS5GuBs9W822GUl97de8nps66AYMewJxJRtPF0wZHr9bxRmXg5D6Zm1DW1B-mo_8fJCv4j3K7hfdxo3GbUcXRUDSoXI&t=AQIly3ezCbCHtNdp7m4"
           },
           {
             "ad_id": "120250949523810298",
@@ -362,7 +378,7 @@
             "purchases": 107,
             "category": "Jackets",
             "tier": "scaling",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ2moIZSjTDmaef5Lb5jCKhW3-iIORXZdLEiIWYi3rktoHcV5xDMAIjZ3Y7m13X4q_cFur926X5kEQIKZaTex3wQziD-9Jdd6gXiaOcftITxbVi1X-SSyJAP8yUW4qgxhuV_lgzuAcL7baruwm5KpjRcd9NSIgZf-XGs5DOANb9DqKMhDvf4DfAQt1YWjpsayrlB0uuOJEKSDGjGqDUoHRJ6Yp_lcsIPoX-QVjHA2RFnWcWILUYmxhgWGXDGrHg_CQ2FCnAMKxXC3GebrJtjp0K2Jgi4VQIwVNs3CJM3IHoSfiUS1-HawL5_o5MbYlgqxLmnzL-HnADwCvsAW4AYlY0gxxcVIS5qJFaQpAo5uRdkrPhRchHP6FtLGNHDxL2c1z7VFFvzGrofe_KZJ52Bd1ukHbwGEHcsom8zEfa3cTOjWm4krTaCq21k-JTJyZYwbs&t=AQLD6xENG8LwvZBL0e8"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIhotYHsGzo3QJBRDHIiJHJ_wnnzmj_t34RNITSj5MUTlzRo2oObSaugdsoVsD1mQI8o2lZYEXQaGIdxpT2sG4KABzvC1YtwenGjvv211buglH7S4rx-N8AV9fckbnsdVYRReIAIBZN6mjQcKEbSvooTS9LAE8eoYZhCaA6oyPaqosoQNdqSsVcJbZXAA0iQTmvcEUUaLLsqYG4LALHjS6r01CHy0lHLEXkB_hyJWGHgqNYcbRY9kkxLdKrKY3AAxwEV8e0GPcEY5jjSC2wf6zFyBpLkSPgfNIL2uqinPzxbQn3C7zlC-mDuhP9a5cLeCeUOOO9V9FyLsuONYVpEqFhycWBgr104s1FCxp5_mAdoGVuTYEXMQg8ksV_Z764S6BYVUrAtYfuKzoAnF1h6BPxBMMdeooIkURQ1ZmxSmN5ZhGUoNTeRbmrx42_DVTv6Lc&t=AQKcP-UlM1xSbuD-jKk"
           }
         ],
         "decisions": [
@@ -403,7 +419,7 @@
             "ad_id": "120250822941680298",
             "ad_name": "December2026-The-Devils-In-The-145-East-AI-Denim-Jackets-MB33-Static-Creative-Flatlay-Internal-04.12.2026",
             "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
-            "spend": 30417.8,
+            "spend": 30418.73,
             "roas": 1.2037,
             "conv_value": 36615.03,
             "purchases": 13,
@@ -414,9 +430,9 @@
             "ad_id": "120250802927820298",
             "ad_name": "December2026-Made-For-All-Day-AI-Thermal-R68-Static-Product-Romance-Internal-03.12.2026",
             "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-            "spend": 21705.09,
-            "roas": 1.0636,
-            "conv_value": 23085.49,
+            "spend": 21706.33,
+            "roas": 1.0635,
+            "conv_value": 23085.51,
             "purchases": 19,
             "category": "Thermals",
             "tier": "notworking"
@@ -458,8 +474,8 @@
             "ad_id": "120250945867950298",
             "ad_name": "December2026-Denim-Christmas-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-11.12.2026",
             "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
-            "spend": 10797.61,
-            "roas": 0.8319,
+            "spend": 10801.91,
+            "roas": 0.8316,
             "conv_value": 8982.43,
             "purchases": 7,
             "category": "Jackets",
@@ -469,42 +485,42 @@
             "ad_id": "120250778583360298",
             "ad_name": "December2026-Made-For-Temperatures-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-02.12.2026",
             "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
-            "spend": 9511.38,
-            "roas": 1.2426,
+            "spend": 9518.54,
+            "roas": 1.2417,
             "conv_value": 11818.86,
             "purchases": 7,
             "category": "Jackets",
             "tier": "notworking"
           }
         ],
-        "all_spend": 6927166.43,
+        "all_spend": 6929597.32,
         "tier_ads": {
           "scaling": [
             {
               "n": "December2026-Folds-Into-Its-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-02.12.2026",
               "c": "Jackets",
-              "s": 190816,
+              "s": 191023,
               "r": 2.01,
               "u": 145
             },
             {
               "n": "December2026-When-Its-Puffer-Jacket-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-04.12.2026",
               "c": "Jackets",
-              "s": 132937,
+              "s": 133043,
               "r": 2.13,
               "u": 113
             },
             {
               "n": "December2026-Were-Cool-With-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-02.12.2026",
               "c": "Jackets",
-              "s": 81620,
-              "r": 2.27,
+              "s": 81684,
+              "r": 2.26,
               "u": 76
             },
             {
               "n": "December2026-The-Puffer-That-Fits-AI-Puffer-Jackets-MB52-Static-Creative-Flatlay-Internal-02.12.2026",
               "c": "Jackets",
-              "s": 40295,
+              "s": 40385,
               "r": 2.03,
               "u": 35
             },
@@ -576,7 +592,7 @@
             {
               "n": "December2026-Top-Of-The-Trend-AI-Denim-Jackets-MB44-Static-Model-Internal-04.12.2026",
               "c": "Jackets",
-              "s": 5878,
+              "s": 5880,
               "r": 2.16,
               "u": 7
             },
@@ -590,7 +606,7 @@
             {
               "n": "December2026-Your-Plus-One-For-AI-Polar-Fleece-Jacket-MB13-Static-Creative-Flatlay-Internal-04.12.2026",
               "c": "Jackets",
-              "s": 5011,
+              "s": 5012,
               "r": 3.34,
               "u": 10
             },
@@ -604,7 +620,7 @@
             {
               "n": "December2026-Back-In-Stock-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-07.12.2026",
               "c": "Shapewear & Vest",
-              "s": 3583,
+              "s": 3586,
               "r": 2.33,
               "u": 7
             },
@@ -618,7 +634,7 @@
             {
               "n": "December2026-Fastest-Selling-Shirt-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-01.12.2026",
               "c": "Flannel Shirt",
-              "s": 3094,
+              "s": 3095,
               "r": 3.48,
               "u": 3
             },
@@ -653,8 +669,8 @@
             {
               "n": "December2026-We-Tried-To-Wrinkle-AI-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-09.12.2026",
               "c": "Pants & Cargos",
-              "s": 1954,
-              "r": 4.18,
+              "s": 1956,
+              "r": 4.17,
               "u": 7
             },
             {
@@ -667,8 +683,8 @@
             {
               "n": "December2026-Two-Shades-AI-Half-Zip-Pullover-MB40-Static-Creative-Flatlay-Internal-14.12.2026",
               "c": "Hoodies",
-              "s": 1609,
-              "r": 2.62,
+              "s": 1617,
+              "r": 2.61,
               "u": 4
             },
             {
@@ -689,14 +705,14 @@
               "n": "December2026-Holiday-Plans-AI-Overshirt-MB49-Static-Creative-Flatlay-Internal-03.12.2026",
               "c": "Overshirt",
               "s": 1164,
-              "r": 11.32,
+              "r": 11.31,
               "u": 3
             },
             {
               "n": "December2026-Zero-Extra-Bulk-AI-Thermal-R68-Static-Model-Internal-04.12.2026",
               "c": "Thermals",
-              "s": 1156,
-              "r": 2.59,
+              "s": 1161,
+              "r": 2.58,
               "u": 2
             },
             {
@@ -718,7 +734,7 @@
             {
               "n": "December2026-Sold-Out-Twice-AI-Polar-Fleece-Jacket-MB13-Static-Creative-Flatlay-Internal-04.12.2026",
               "c": "Jackets",
-              "s": 201980,
+              "s": 202064,
               "r": 1.61,
               "u": 200
             },
@@ -739,14 +755,14 @@
             {
               "n": "December2026-Wear-Your-Sub-Zero-AI-Thermal-R68-Static-Creative-Flatlay-Internal-03.12.2026",
               "c": "Thermals",
-              "s": 57631,
+              "s": 57664,
               "r": 1.79,
               "u": 71
             },
             {
               "n": "December2026-Contrast-Suede-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-04.12.2026",
               "c": "Jackets",
-              "s": 47691,
+              "s": 47696,
               "r": 1.65,
               "u": 27
             },
@@ -760,7 +776,7 @@
             {
               "n": "December2026-So-Soft-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-10.12.2026",
               "c": "Flannel Shirt",
-              "s": 15928,
+              "s": 15932,
               "r": 1.61,
               "u": 14
             },
@@ -809,35 +825,35 @@
             {
               "n": "December2026-Our-Most-Ordered-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-01.12.2026",
               "c": "Flannel Shirt",
-              "s": 2753,
+              "s": 2754,
               "r": 0.59,
               "u": 1
             },
             {
               "n": "December2026-Pick-One-AI-Half-Zip-Pullover-MB17-Static-Creative-Flatlay-Internal-01.12.2026",
               "c": "Hoodies",
-              "s": 2637,
+              "s": 2640,
               "r": 0.0,
               "u": 0
             },
             {
               "n": "December2026-The-Most-Wanted-AI-Polar-Fleece-Jacket-MB13-Static-Product-Romance-Internal-04.12.2026",
               "c": "Jackets",
-              "s": 2341,
+              "s": 2342,
               "r": 1.21,
               "u": 2
             },
             {
               "n": "December2026-Youre-Dressed-For-It-AI-Thermal-R68-Static-Product-Romance-Internal-14.12.2026",
               "c": "Thermals",
-              "s": 2207,
+              "s": 2215,
               "r": 0.08,
               "u": 1
             },
             {
               "n": "December2026-A-Gift-Hell-Actually-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-01.12.2026",
               "c": "Sweaters",
-              "s": 2191,
+              "s": 2193,
               "r": 1.62,
               "u": 2
             },
@@ -851,8 +867,8 @@
             {
               "n": "December2026-For-The-Kind-AI-Puffer-Jackets-MB50-Static-Model-Internal-03.12.2026",
               "c": "Jackets",
-              "s": 1918,
-              "r": 2.42,
+              "s": 1922,
+              "r": 2.41,
               "u": 1
             },
             {
@@ -879,7 +895,7 @@
             {
               "n": "December2026-The-Denim-Upgrade-Shot-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-11.12.2026",
               "c": "Jackets",
-              "s": 1340,
+              "s": 1341,
               "r": 0.0,
               "u": 0
             },
@@ -900,14 +916,14 @@
             {
               "n": "December2026-Weve-Got-You-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-01.12.2026",
               "c": "Jackets",
-              "s": 1207,
+              "s": 1208,
               "r": 0.0,
               "u": 0
             },
             {
               "n": "December2026-The-Oversized-Fit-AI-Oversized-Hoodie-MB16-Static-Creative-Flatlay-Internal-15.12.2026",
               "c": "Hoodies",
-              "s": 1137,
+              "s": 1152,
               "r": 0.0,
               "u": 0
             },
@@ -921,7 +937,7 @@
             {
               "n": "December2026-All-I-Want-For-AI-Puffer-Jackets-MB52-Static-Creative-Flatlay-Internal-01.12.2026",
               "c": "Jackets",
-              "s": 1060,
+              "s": 1061,
               "r": 0.0,
               "u": 0
             },
@@ -989,6 +1005,13 @@
               "u": 1
             },
             {
+              "n": "December2026-Turns-Out-Men-AI-Shapewear-Vest-SW01-Static-Product-Romance-Internal-15.12.202",
+              "c": "Shapewear & Vest",
+              "s": 842,
+              "r": 0.0,
+              "u": 0
+            },
+            {
               "n": "December2026-Denim-Jackpot-Denim-Jackets-MB44-B1G1-Winter-Wishlist-Sale-Static-Creative-Flatlay-Internal-12.12.2026",
               "c": "Jackets",
               "s": 839,
@@ -1001,13 +1024,6 @@
               "s": 838,
               "r": 2.11,
               "u": 1
-            },
-            {
-              "n": "December2026-Turns-Out-Men-AI-Shapewear-Vest-SW01-Static-Product-Romance-Internal-15.12.202",
-              "c": "Shapewear & Vest",
-              "s": 834,
-              "r": 0.0,
-              "u": 0
             },
             {
               "n": "December2026-Dressed-For-The-Cold-AI-Puffer-Jackets-MB52-Static-Model-Internal-10.12.2026",
@@ -1026,8 +1042,8 @@
             {
               "n": "December2026-Winter-Is-Here-AI-Thermal-R68-Static-Product-Romance-Internal-14.12.2026",
               "c": "Thermals",
-              "s": 722,
-              "r": 2.35,
+              "s": 727,
+              "r": 2.33,
               "u": 1
             },
             {
@@ -1082,8 +1098,8 @@
             {
               "n": "December2026-The-Puffer-You-Notice-AI-Puffer-Jackets-MB53-Static-Model-Internal-15.12.2026",
               "c": "Jackets",
-              "s": 648,
-              "r": 5.88,
+              "s": 654,
+              "r": 5.83,
               "u": 2
             },
             {
@@ -1103,7 +1119,7 @@
             {
               "n": "December2026-Weightless-Warmth-Shot-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-14.12.2026",
               "c": "Jackets",
-              "s": 589,
+              "s": 594,
               "r": 0.0,
               "u": 0
             },
@@ -1131,7 +1147,7 @@
             {
               "n": "December2026-Shapewear-Review-AI-Shapewear-Vest-SW01-Static-Model-Internal-15.12.2026",
               "c": "Shapewear & Vest",
-              "s": 554,
+              "s": 557,
               "r": 0.0,
               "u": 0
             },
@@ -1143,14 +1159,14 @@
               "u": 4
             },
             {
-              "n": "December2026-Bring-Fun-Back-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-03.12.2026",
+              "n": "December2026-Pick-Your-Puffer-Shot-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-14.12.2026",
               "c": "Jackets",
-              "s": 500,
+              "s": 501,
               "r": 0.0,
               "u": 0
             },
             {
-              "n": "December2026-Pick-Your-Puffer-Shot-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-14.12.2026",
+              "n": "December2026-Bring-Fun-Back-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-03.12.2026",
               "c": "Jackets",
               "s": 500,
               "r": 0.0,
@@ -1271,14 +1287,14 @@
             {
               "n": "December2026-Your-Vibe-Shot-Sweatpants-CRW11-Static-Creative-Flatlay-Internal-15.12.2026",
               "c": "Sweatpants",
-              "s": 343,
+              "s": 354,
               "r": 0.0,
               "u": 0
             },
             {
               "n": "December2026-Time-Is-The-Real-Luxury-AI-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-07.12.2026",
               "c": "Pants & Cargos",
-              "s": 332,
+              "s": 333,
               "r": 0.0,
               "u": 0
             },
@@ -1313,8 +1329,8 @@
             {
               "n": "December2026-Full-Holiday-Ready-AI-Half-Zip-Sweater-MB48-Static-Model-Internal-10.12.2026",
               "c": "Sweaters",
-              "s": 291,
-              "r": 3.44,
+              "s": 294,
+              "r": 3.4,
               "u": 1
             },
             {
@@ -1334,14 +1350,14 @@
             {
               "n": "December2026-Your-Plus-One-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-15.12.2026",
               "c": "Jackets",
-              "s": 271,
+              "s": 275,
               "r": 0.0,
               "u": 0
             },
             {
               "n": "December2026-This-Christmas-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-15.12.2026",
               "c": "Jackets",
-              "s": 271,
+              "s": 272,
               "r": 0.0,
               "u": 0
             },
@@ -1542,15 +1558,15 @@
               "u": 0
             },
             {
-              "n": "December2026-Its-Not-The-AI-Shapewear-Vest-SW01-Static-Model-Internal-14.12.2026",
-              "c": "Shapewear & Vest",
-              "s": 142,
+              "n": "December2026-Track-Record-AI-Sweatpants-CRW6-Static-Model-Internal-15.12.2026",
+              "c": "Sweatpants",
+              "s": 145,
               "r": 0.0,
               "u": 0
             },
             {
-              "n": "December2026-Track-Record-AI-Sweatpants-CRW6-Static-Model-Internal-15.12.2026",
-              "c": "Sweatpants",
+              "n": "December2026-Its-Not-The-AI-Shapewear-Vest-SW01-Static-Model-Internal-14.12.2026",
+              "c": "Shapewear & Vest",
               "s": 142,
               "r": 0.0,
               "u": 0
@@ -1566,13 +1582,13 @@
               "n": "December2026-Trend-Alert-Shot-Overshirt-MB49-Static-Creative-Flatlay-Internal-10.12.2026",
               "c": "Overshirt",
               "s": 138,
-              "r": 7.6,
+              "r": 7.59,
               "u": 1
             },
             {
               "n": "December2026-Thats-Puffer-Weather-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-15.12.2026",
               "c": "Jackets",
-              "s": 134,
+              "s": 135,
               "r": 0.0,
               "u": 0
             },
@@ -1698,7 +1714,7 @@
             {
               "n": "December2026-Finally-Shapewear-AI-Shapewear-Vest-SW01-Static-Model-Internal-15.12.2026",
               "c": "Shapewear & Vest",
-              "s": 76,
+              "s": 77,
               "r": 0.0,
               "u": 1
             },
@@ -1761,7 +1777,7 @@
             {
               "n": "December2026-12-Hours-In-AI-Shapewear-Vest-SW01-Static-Model-Internal-15.12.2026",
               "c": "Shapewear & Vest",
-              "s": 56,
+              "s": 57,
               "r": 0.0,
               "u": 0
             },
@@ -2120,14 +2136,14 @@
             {
               "n": "December2026-The-Devils-In-The-145-East-AI-Denim-Jackets-MB33-Static-Creative-Flatlay-Internal-04.12.2026",
               "c": "Jackets",
-              "s": 30418,
+              "s": 30419,
               "r": 1.2,
               "u": 13
             },
             {
               "n": "December2026-Made-For-All-Day-AI-Thermal-R68-Static-Product-Romance-Internal-03.12.2026",
               "c": "Thermals",
-              "s": 21705,
+              "s": 21706,
               "r": 1.06,
               "u": 19
             },
@@ -2155,14 +2171,14 @@
             {
               "n": "December2026-Denim-Christmas-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-11.12.2026",
               "c": "Jackets",
-              "s": 10798,
+              "s": 10802,
               "r": 0.83,
               "u": 7
             },
             {
               "n": "December2026-Made-For-Temperatures-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-02.12.2026",
               "c": "Jackets",
-              "s": 9511,
+              "s": 9519,
               "r": 1.24,
               "u": 7
             },
@@ -2176,7 +2192,7 @@
             {
               "n": "December2026-The-Warmth-Inside-AI-Thermal-R68-Static-Model-Internal-03.12.2026",
               "c": "Thermals",
-              "s": 6670,
+              "s": 6672,
               "r": 1.16,
               "u": 5
             },
@@ -2211,14 +2227,14 @@
             {
               "n": "December2026-This-Is-Your-Sign-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-04.12.2026",
               "c": "Jackets",
-              "s": 3989,
+              "s": 3992,
               "r": 0.74,
               "u": 1
             },
             {
               "n": "December2026-One-Puffer-Jacket-AI-Puffer-Jackets-MB50-Static-Model-Internal-03.12.2026",
               "c": "Jackets",
-              "s": 3776,
+              "s": 3778,
               "r": 1.13,
               "u": 1
             },
@@ -2243,6 +2259,116 @@
               "r": 0.0,
               "u": 0
             }
+          ],
+          "nospend": [
+            {
+              "n": "December2026-14-Hours-Later-AI-Zero-Pants-MB20-Static-Model-Internal-16.12.2026",
+              "c": "Pants & Cargos"
+            },
+            {
+              "n": "December2026-A-Collar-That-Calls-AI-Rugby-Polo-TShirt-CRW12-Static-Model-Internal-10.12.2026",
+              "c": "Polos"
+            },
+            {
+              "n": "December2026-Adulting-Is-Already-Expensive-AI-Zero-Pants-MB20-Static-Model-Internal-16.12.2026",
+              "c": "Pants & Cargos"
+            },
+            {
+              "n": "December2026-Barrel-Without-AI-Barrel-Pants-MB39-Static-Model-Internal-15.12.2026",
+              "c": "Barrel Pants"
+            },
+            {
+              "n": "December2026-Dressed-Like-Youre-Shot-Rugby-Polo-TShirt-CRW12-Static-Model-Internal-10.12.2026",
+              "c": "Polos"
+            },
+            {
+              "n": "December2026-Extreme-Warmth-AI-Puffer-Jackets-MB50-Static-Model-Internal-16.12.2026",
+              "c": "Jackets"
+            },
+            {
+              "n": "December2026-Faster-Drying-AI-Tactel-Underwear-TB3-Static-Model-Internal-16.12.2026",
+              "c": "Modal / Tactel UW"
+            },
+            {
+              "n": "December2026-Finally-Undies-AI-Tactel-Underwear-TB3-Static-Model-Internal-16.12.2026",
+              "c": "Modal / Tactel UW"
+            },
+            {
+              "n": "December2026-Her-Type-Apparently-Shot-Rugby-Polo-TShirt-CRW12-Static-Creative-Flatlay-Internal-10.12.2026",
+              "c": "Polos"
+            },
+            {
+              "n": "December2026-Ironing-Thats-Someone-AI-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-16.12.2026",
+              "c": "Pants & Cargos"
+            },
+            {
+              "n": "December2026-Its-Whats-Underneath-AI-Tactel-Underwear-TB3-Static-Model-Internal-16.12.2026",
+              "c": "Modal / Tactel UW"
+            },
+            {
+              "n": "December2026-Keep-It-Cool-AI-Tactel-Underwear-TB3-Static-Model-Internal-16.12.2026",
+              "c": "Modal / Tactel UW"
+            },
+            {
+              "n": "December2026-No-Awkward-Lines-AI-Invisible-Vest-MB23-Static-Model-Internal-16.12.2026",
+              "c": "Shapewear & Vest"
+            },
+            {
+              "n": "December2026-Not-Every-Polo-AI-Rugby-Polo-TShirt-CRW12-Static-Creative-Flatlay-Internal-10.12.2026",
+              "c": "Polos"
+            },
+            {
+              "n": "December2026-Not-Wide-Not-Skinny-AI-Barrel-Pants-MB39-Static-Creative-Flatlay-Internal-15.12.2026",
+              "c": "Barrel Pants"
+            },
+            {
+              "n": "December2026-Respectfully-You-Need-Shot-Barrel-Pants-MB39-Static-Creative-Flatlay-Internal-10.12.2026",
+              "c": "Barrel Pants"
+            },
+            {
+              "n": "December2026-So-Which-One-Are-You-Shot-Rugby-Polo-TShirt-CRW12-Static-Creative-Flatlay-Internal-10.12.2026",
+              "c": "Polos"
+            },
+            {
+              "n": "December2026-Sweating-With-This-AI-Tactel-Underwear-TB3-Static-Model-Internal-16.12.2026",
+              "c": "Modal / Tactel UW"
+            },
+            {
+              "n": "December2026-Thats-The-Right-Shot-Barrel-Pants-MB39-Static-Creative-Flatlay-Internal-15.12.2026",
+              "c": "Barrel Pants"
+            },
+            {
+              "n": "December2026-The-Brick-Pattern-AI-Puffer-Jackets-MB50-Static-Model-Internal-16.12.2026",
+              "c": "Jackets"
+            },
+            {
+              "n": "December2026-The-Difference-AI-Invisible-Vest-MB23-Static-Model-Internal-16.12.2026",
+              "c": "Shapewear & Vest"
+            },
+            {
+              "n": "December2026-The-Fit-Checklist-AI-Barrel-Pants-MB39-Static-Model-Internal-16.12.2026",
+              "c": "Barrel Pants"
+            },
+            {
+              "n": "December2026-Two-Colours-AI-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-16.12.2026",
+              "c": "Pants & Cargos"
+            },
+            {
+              "n": "December2026-Wear-White-Shirts-AI-Invisible-Vest-MB23-Static-Model-Internal-16.12.2026",
+              "c": "Shapewear & Vest"
+            },
+            {
+              "n": "December2026-Zero-Creases-AI-Zero-Pants-MB20-Static-Model-Internal-16.12.2026",
+              "c": "Pants & Cargos"
+            },
+            {
+              "n": "December2026-Zero-Seams-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-16.12.2026",
+              "c": "Shapewear & Vest"
+            },
+            {
+              "n": "December2026-Zero-Show-AI-Invisible-Vest-MB23-Static-Model-Internal-16.12.2026",
+              "c": "Shapewear & Vest"
+            }
           ]
         },
         "tier_mix": [
@@ -2251,12 +2377,13 @@
             "group": "Innerwear",
             "emoji": "\ud83e\uddba",
             "order": 1012,
-            "spend": 7749.2,
+            "spend": 7765.99,
             "counts": {
               "scaling": 0,
               "early": 1,
               "proving": 20,
-              "notworking": 0
+              "notworking": 0,
+              "nospend": 5
             }
           },
           {
@@ -2264,12 +2391,13 @@
             "group": "Outerwear \u00b7 Bottomwear",
             "emoji": "\ud83d\udc56",
             "order": 4020,
-            "spend": 3365.14,
+            "spend": 3368.31,
             "counts": {
               "scaling": 0,
               "early": 1,
               "proving": 4,
-              "notworking": 0
+              "notworking": 0,
+              "nospend": 5
             }
           },
           {
@@ -2282,7 +2410,8 @@
               "scaling": 0,
               "early": 1,
               "proving": 4,
-              "notworking": 0
+              "notworking": 0,
+              "nospend": 5
             }
           },
           {
@@ -2290,7 +2419,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83e\uddd8",
             "order": 2003,
-            "spend": 2260.65,
+            "spend": 2274.44,
             "counts": {
               "scaling": 0,
               "early": 0,
@@ -2303,7 +2432,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83e\uddf6",
             "order": 2007,
-            "spend": 14130.64,
+            "spend": 14157.21,
             "counts": {
               "scaling": 0,
               "early": 1,
@@ -2316,12 +2445,13 @@
             "group": "Winter Overview",
             "emoji": "\ud83e\udde5",
             "order": 2004,
-            "spend": 953700.87,
+            "spend": 954302.49,
             "counts": {
               "scaling": 9,
               "early": 9,
               "proving": 56,
-              "notworking": 8
+              "notworking": 8,
+              "nospend": 2
             }
           },
           {
@@ -2329,7 +2459,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83c\udf21\ufe0f",
             "order": 2002,
-            "spend": 367855.72,
+            "spend": 367909.72,
             "counts": {
               "scaling": 1,
               "early": 2,
@@ -2355,7 +2485,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83e\udde3",
             "order": 2009,
-            "spend": 10078.87,
+            "spend": 10084.65,
             "counts": {
               "scaling": 0,
               "early": 1,
@@ -2373,7 +2503,8 @@
               "scaling": 0,
               "early": 0,
               "proving": 3,
-              "notworking": 2
+              "notworking": 2,
+              "nospend": 5
             }
           },
           {
@@ -2381,7 +2512,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83d\udc54",
             "order": 2006,
-            "spend": 7271.49,
+            "spend": 7272.24,
             "counts": {
               "scaling": 0,
               "early": 2,
@@ -2394,7 +2525,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83d\udfe5",
             "order": 2005,
-            "spend": 24939.8,
+            "spend": 24944.59,
             "counts": {
               "scaling": 0,
               "early": 1,
@@ -2414,12 +2545,26 @@
               "proving": 5,
               "notworking": 5
             }
+          },
+          {
+            "category": "Barrel Pants",
+            "group": "Winter Overview",
+            "emoji": "\ud83d\udee2\ufe0f",
+            "order": 2000,
+            "spend": 0,
+            "counts": {
+              "scaling": 0,
+              "early": 0,
+              "proving": 0,
+              "notworking": 0,
+              "nospend": 5
+            }
           }
         ]
       },
       "no_prefix": {
         "ads": 1,
-        "spend": 21809.07,
+        "spend": 21814.36,
         "examples": [
           "Pros-MB23-Invisible-Vest-Creative-Flatlay-Under-Everything-Static-18.03.2026"
         ]
@@ -2437,7 +2582,7 @@
             {
               "n": "December2026-Youre-Dressed-For-It-AI-Thermal-R68-Static-Product-Romance-Internal-14.12.2026",
               "c": "Thermals",
-              "s": 2207,
+              "s": 2215,
               "r": 0.08,
               "from": null,
               "to": "proving"
@@ -2445,15 +2590,15 @@
             {
               "n": "December2026-Two-Shades-AI-Half-Zip-Pullover-MB40-Static-Creative-Flatlay-Internal-14.12.2026",
               "c": "Hoodies",
-              "s": 1609,
-              "r": 2.62,
+              "s": 1617,
+              "r": 2.61,
               "from": null,
               "to": "early"
             },
             {
               "n": "December2026-The-Oversized-Fit-AI-Oversized-Hoodie-MB16-Static-Creative-Flatlay-Internal-15.12.2026",
               "c": "Hoodies",
-              "s": 1137,
+              "s": 1152,
               "r": 0.0,
               "from": null,
               "to": "proving"
@@ -2469,7 +2614,7 @@
             {
               "n": "December2026-Turns-Out-Men-AI-Shapewear-Vest-SW01-Static-Product-Romance-Internal-15.12.202",
               "c": "Shapewear & Vest",
-              "s": 834,
+              "s": 842,
               "r": 0.0,
               "from": null,
               "to": "proving"
@@ -2477,23 +2622,23 @@
             {
               "n": "December2026-Winter-Is-Here-AI-Thermal-R68-Static-Product-Romance-Internal-14.12.2026",
               "c": "Thermals",
-              "s": 722,
-              "r": 2.35,
+              "s": 727,
+              "r": 2.33,
               "from": null,
               "to": "proving"
             },
             {
               "n": "December2026-The-Puffer-You-Notice-AI-Puffer-Jackets-MB53-Static-Model-Internal-15.12.2026",
               "c": "Jackets",
-              "s": 648,
-              "r": 5.88,
+              "s": 654,
+              "r": 5.83,
               "from": null,
               "to": "proving"
             },
             {
               "n": "December2026-Weightless-Warmth-Shot-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-14.12.2026",
               "c": "Jackets",
-              "s": 589,
+              "s": 594,
               "r": 0.0,
               "from": null,
               "to": "proving"
@@ -2509,7 +2654,7 @@
             {
               "n": "December2026-Shapewear-Review-AI-Shapewear-Vest-SW01-Static-Model-Internal-15.12.2026",
               "c": "Shapewear & Vest",
-              "s": 554,
+              "s": 557,
               "r": 0.0,
               "from": null,
               "to": "proving"
@@ -2517,7 +2662,7 @@
             {
               "n": "December2026-Pick-Your-Puffer-Shot-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-14.12.2026",
               "c": "Jackets",
-              "s": 500,
+              "s": 501,
               "r": 0.0,
               "from": null,
               "to": "proving"
@@ -2541,7 +2686,7 @@
             {
               "n": "December2026-Your-Vibe-Shot-Sweatpants-CRW11-Static-Creative-Flatlay-Internal-15.12.2026",
               "c": "Sweatpants",
-              "s": 343,
+              "s": 354,
               "r": 0.0,
               "from": null,
               "to": "proving"
@@ -2549,7 +2694,7 @@
             {
               "n": "December2026-Your-Plus-One-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-15.12.2026",
               "c": "Jackets",
-              "s": 271,
+              "s": 275,
               "r": 0.0,
               "from": null,
               "to": "proving"
@@ -2557,7 +2702,7 @@
             {
               "n": "December2026-This-Christmas-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-15.12.2026",
               "c": "Jackets",
-              "s": 271,
+              "s": 272,
               "r": 0.0,
               "from": null,
               "to": "proving"
@@ -2619,6 +2764,14 @@
               "to": "proving"
             },
             {
+              "n": "December2026-Track-Record-AI-Sweatpants-CRW6-Static-Model-Internal-15.12.2026",
+              "c": "Sweatpants",
+              "s": 145,
+              "r": 0.0,
+              "from": null,
+              "to": "proving"
+            },
+            {
               "n": "December2026-Its-Not-The-AI-Shapewear-Vest-SW01-Static-Model-Internal-14.12.2026",
               "c": "Shapewear & Vest",
               "s": 142,
@@ -2627,17 +2780,9 @@
               "to": "proving"
             },
             {
-              "n": "December2026-Track-Record-AI-Sweatpants-CRW6-Static-Model-Internal-15.12.2026",
-              "c": "Sweatpants",
-              "s": 142,
-              "r": 0.0,
-              "from": null,
-              "to": "proving"
-            },
-            {
               "n": "December2026-Thats-Puffer-Weather-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-15.12.2026",
               "c": "Jackets",
-              "s": 134,
+              "s": 135,
               "r": 0.0,
               "from": null,
               "to": "proving"
@@ -2685,7 +2830,7 @@
             {
               "n": "December2026-Finally-Shapewear-AI-Shapewear-Vest-SW01-Static-Model-Internal-15.12.2026",
               "c": "Shapewear & Vest",
-              "s": 76,
+              "s": 77,
               "r": 0.0,
               "from": null,
               "to": "proving"
@@ -2709,7 +2854,7 @@
             {
               "n": "December2026-12-Hours-In-AI-Shapewear-Vest-SW01-Static-Model-Internal-15.12.2026",
               "c": "Shapewear & Vest",
-              "s": 56,
+              "s": 57,
               "r": 0.0,
               "from": null,
               "to": "proving"
@@ -2759,7 +2904,7 @@
             {
               "n": "December2026-Top-Of-The-Trend-AI-Denim-Jackets-MB44-Static-Model-Internal-04.12.2026",
               "c": "Jackets",
-              "s": 5878,
+              "s": 5880,
               "r": 2.16,
               "from": "notworking",
               "to": "early"
@@ -2783,8 +2928,8 @@
             {
               "n": "December2026-We-Tried-To-Wrinkle-AI-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-09.12.2026",
               "c": "Pants & Cargos",
-              "s": 1954,
-              "r": 4.18,
+              "s": 1956,
+              "r": 4.17,
               "from": "proving",
               "to": "early"
             },
@@ -2800,15 +2945,15 @@
               "n": "December2026-Holiday-Plans-AI-Overshirt-MB49-Static-Creative-Flatlay-Internal-03.12.2026",
               "c": "Overshirt",
               "s": 1164,
-              "r": 11.32,
+              "r": 11.31,
               "from": "proving",
               "to": "early"
             },
             {
               "n": "December2026-Zero-Extra-Bulk-AI-Thermal-R68-Static-Model-Internal-04.12.2026",
               "c": "Thermals",
-              "s": 1156,
-              "r": 2.59,
+              "s": 1161,
+              "r": 2.58,
               "from": "proving",
               "to": "early"
             }
@@ -2817,7 +2962,7 @@
             {
               "n": "December2026-Made-For-Temperatures-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-02.12.2026",
               "c": "Jackets",
-              "s": 9511,
+              "s": 9519,
               "r": 1.24,
               "from": "proving",
               "to": "notworking"
@@ -2825,7 +2970,7 @@
             {
               "n": "December2026-This-Is-Your-Sign-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-04.12.2026",
               "c": "Jackets",
-              "s": 3989,
+              "s": 3992,
               "r": 0.74,
               "from": "proving",
               "to": "notworking"
@@ -2833,7 +2978,7 @@
             {
               "n": "December2026-One-Puffer-Jacket-AI-Puffer-Jackets-MB50-Static-Model-Internal-03.12.2026",
               "c": "Jackets",
-              "s": 3776,
+              "s": 3778,
               "r": 1.13,
               "from": "proving",
               "to": "notworking"
@@ -2851,7 +2996,7 @@
             {
               "n": "December2026-So-Soft-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-10.12.2026",
               "c": "Flannel Shirt",
-              "s": 15928,
+              "s": 15932,
               "r": 1.61,
               "from": "notworking",
               "to": "proving"
@@ -2872,28 +3017,28 @@
       "analysis": {
         "summary": {
           "spending": 639,
-          "spend": 6636741.52,
+          "spend": 6637580.81,
           "share": 29.9,
-          "roas": 2.1813,
-          "older_roas": 2.4508,
+          "roas": 2.1811,
+          "older_roas": 2.4506,
           "units": 9365
         },
         "tiers": {
           "scaling": {
             "count": 53,
-            "spend": 3044549.32
+            "spend": 3044873.28
           },
           "early": {
             "count": 80,
-            "spend": 265782.08
+            "spend": 265817.73
           },
           "proving": {
             "count": 456,
-            "spend": 2640096.53
+            "spend": 2640521.03
           },
           "notworking": {
             "count": 50,
-            "spend": 686313.59
+            "spend": 686368.77
           }
         },
         "categories": [
@@ -2904,9 +3049,9 @@
             "order": 2004,
             "uploaded": null,
             "spending": 156,
-            "spend": 2884615.75,
-            "roas": 1.9793,
-            "older_roas": 1.9012,
+            "spend": 2885183.57,
+            "roas": 1.9789,
+            "older_roas": 1.9008,
             "best": {
               "roas": 7.2783,
               "ad_name": "November2026-Colour-Crush-Of-The-Season-AI-Canvas-Jackets-MB43-Static-Model-Internal-16.11.2026",
@@ -2926,13 +3071,13 @@
             "order": 11,
             "uploaded": null,
             "spending": 44,
-            "spend": 921541.56,
-            "roas": 2.6045,
-            "older_roas": 2.6111,
+            "spend": 921630.95,
+            "roas": 2.6043,
+            "older_roas": 2.611,
             "best": {
-              "roas": 4.0288,
+              "roas": 4.0286,
               "ad_name": "November2026-Box-Full-Of-Good-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-25.11.2026",
-              "spend": 28631.52
+              "spend": 28633.42
             },
             "best_all": {
               "roas": 5.0899,
@@ -2948,9 +3093,9 @@
             "order": 2002,
             "uploaded": null,
             "spending": 15,
-            "spend": 761771.99,
-            "roas": 1.7455,
-            "older_roas": 1.7949,
+            "spend": 761875.24,
+            "roas": 1.7453,
+            "older_roas": 1.7945,
             "best": {
               "roas": 2.9788,
               "ad_name": "November2026-Why-Fleece-Thermals-AI-Thermal-R68-Static-Model-Internal-02.11.2026",
@@ -2970,7 +3115,7 @@
             "order": 2008,
             "uploaded": null,
             "spending": 22,
-            "spend": 480556.98,
+            "spend": 480566.74,
             "roas": 1.8249,
             "older_roas": 2.0162,
             "best": {
@@ -2992,9 +3137,9 @@
             "order": 1013,
             "uploaded": null,
             "spending": 35,
-            "spend": 393830.6,
+            "spend": 393832.0,
             "roas": 4.3764,
-            "older_roas": 3.3681,
+            "older_roas": 3.368,
             "best": {
               "roas": 7.3289,
               "ad_name": "November2026-Your-Mornings-Just-AI-Modal-Underwear-R8-Static-Product-Romance-Internal-17.11.2026",
@@ -3014,7 +3159,7 @@
             "order": 3015,
             "uploaded": null,
             "spending": 43,
-            "spend": 257269.81,
+            "spend": 257270.86,
             "roas": 1.5158,
             "older_roas": 2.8985,
             "best": {
@@ -3036,9 +3181,9 @@
             "order": 2009,
             "uploaded": null,
             "spending": 83,
-            "spend": 254610.01,
-            "roas": 2.246,
-            "older_roas": 1.8716,
+            "spend": 254624.48,
+            "roas": 2.2458,
+            "older_roas": 1.8714,
             "best": {
               "roas": 9.4573,
               "ad_name": "November2026-Good-Luck-Picking-AI-Crewneck-Sweater-MB51-Static-Creative-Flatlay-Internal-09.11.2026",
@@ -3058,13 +3203,13 @@
             "order": 2005,
             "uploaded": null,
             "spending": 11,
-            "spend": 225947.77,
-            "roas": 1.5987,
+            "spend": 225953.55,
+            "roas": 1.5986,
             "older_roas": 0.5596,
             "best": {
               "roas": 1.9544,
               "ad_name": "November2026-Rating-Plaid-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-06.11.2026",
-              "spend": 47607.3
+              "spend": 47608.03
             },
             "best_all": {
               "roas": 1.9544,
@@ -3080,16 +3225,16 @@
             "order": 2007,
             "uploaded": null,
             "spending": 55,
-            "spend": 135719.6,
-            "roas": 1.5,
-            "older_roas": 1.7505,
+            "spend": 135723.9,
+            "roas": 1.4999,
+            "older_roas": 1.7504,
             "best": {
               "roas": 3.8889,
               "ad_name": "November2026-Zip-Up-AI-Hoodie-Jacket-CRW4-Static-Model-Internal-04.11.2026",
               "spend": 1827.65
             },
             "best_all": {
-              "roas": 2.2961,
+              "roas": 2.296,
               "label": "NOV",
               "is_view": true,
               "ad_name": "November2026-Fair-Warning-AI-Half-Zip-Pullover-MB17-Static-Creative-Flatlay-Internal-20.11.2026"
@@ -3102,9 +3247,9 @@
             "order": 2003,
             "uploaded": null,
             "spending": 68,
-            "spend": 113664.38,
-            "roas": 2.8669,
-            "older_roas": 2.8745,
+            "spend": 113691.12,
+            "roas": 2.8663,
+            "older_roas": 2.8744,
             "best": {
               "roas": 6.0928,
               "ad_name": "November2026-Good-Luck-Choosing-One-AI-All-Season-Sweatpants-MB42-Static-Creative-Flatlay-Internal-20.11.2026",
@@ -3146,13 +3291,13 @@
             "order": 2006,
             "uploaded": null,
             "spending": 20,
-            "spend": 62528.21,
-            "roas": 2.8937,
+            "spend": 62530.69,
+            "roas": 2.8935,
             "older_roas": null,
             "best": {
-              "roas": 3.9648,
+              "roas": 3.9621,
               "ad_name": "November2026-Trend-Alert-Brick-Brown-AI-Overshirt-MB49-Static-Creative-Flatlay-Internal-06.11.2026",
-              "spend": 1938.7
+              "spend": 1940.04
             },
             "best_all": {
               "roas": 3.1699,
@@ -3190,9 +3335,9 @@
             "order": 1012,
             "uploaded": null,
             "spending": 32,
-            "spend": 16487.01,
-            "roas": 1.6785,
-            "older_roas": 2.3053,
+            "spend": 16499.41,
+            "roas": 1.6772,
+            "older_roas": 2.305,
             "best": {
               "roas": 3.0055,
               "ad_name": "November2026-Kurta-You-Own-AI-Shapewear-Vest-SW01-Static-Model-Internal-05.11.2026",
@@ -3212,9 +3357,9 @@
             "order": 4020,
             "uploaded": null,
             "spending": 13,
-            "spend": 6558.93,
-            "roas": 3.5309,
-            "older_roas": 2.5329,
+            "spend": 6559.38,
+            "roas": 3.5307,
+            "older_roas": 2.5324,
             "best": {
               "roas": 11.6212,
               "ad_name": "November2026-We-Tried-To-Crush-AI-Zero-Pants-MB20-Static-Creative-Flatlay-Internal-23.11.2026",
@@ -3293,7 +3438,7 @@
             "purchases": 7,
             "category": "Pants & Cargos",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLn-uugKtg3zYpNoAozimd6DvKl3P2YBU924ySCJVuTSPUKrel_6CcLVmr7jh0zwKr3NiT4LwhfZPPB7HvQvIgo1FkK3Q7aTsLT8GTnTY-_yPh6gJZaHCgcUOg6eW8nLzIuo5NmTAwpA_QWz-xHvySqAbBPT8SXlvah-DKzTc90z4pR0Y2ZkNTlRiEx-lYRFxRtKz_84l8dJTnGxqlq0D2bvz3RQRZB0xo9qusCyP9KnrqsGpw4NOWcBoD4ZoBsfXOdgnhVULez0rphzuU8iyNMngbBn-weHRxaeFDBQnwcz430sjbm_nt7qic1xAaWf6tCazcQAsdl1RVuPsOl0iyR4P13--Ww_FL6NoVVeq-cGM0pUqUCFrcg7gwmYkDY5fRTrJk_aABVKGxeLLOccMWP5t26V_4lBhzv7vsA9EX5i_wuLhg1eP3HcDXf6Y8LcZY&t=AQJS2vFT1fCQ1ryMGJ4"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLLHHCIXsSKCM8tqL3177lxPj-9ZwReNR_qCy1JWurH7r6_N_5AG8PDJXpUFFcaQfmCFmqRR24LR-Eh8ty0HUN75bonZtFR2horcnGitZZbYrNJkWM5fWAY1u4t4sHZGN0Awqs4Ejdhid5-m2Fkj-rlcY0VebIiDqjNkKmIBgZyA1oDR5SDQA72VUNYdXjsAnzE8WVbQYEdo_KkZ7dL1aiPeWv1_okGjn_lyASHEb-B9_FlRjkNc96ERl-qJwz8MAcX3_jTnR1rmZ10wErg9h0NJ27yvAxN4YY3umxnxk6GsFFD1sOUDPGyUFfqXmGrlj53FP-XTLawFziz1oUle18BeUa4uQlA_9eANeVQDqZ8DGBzloU4DcCooL83llWi0fnvPkIGGGUICFFUB-tW8d79UJSjEjxX5dIlA8M23XU-OKYEdMD7d0QiiHrCqs-mV_s&t=AQKeBEbVGN8_4o7efYs"
           },
           {
             "ad_id": "120250384276410298",
@@ -3305,7 +3450,7 @@
             "purchases": 6,
             "category": "Sweaters",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLsDQgF9AQTPfLpkbuLHUUw9Br8dX1gSrDwTpNq5bH4Wq20v3xq46Je5KqgL7CeuThkXwT-sJcWDyR2Z8TQpcbdYx8AvYdCDO5uiAe1Y27Xn-Thik9OMXGfGhPYA11U-AcSXjDkKV1AqOeWaoRaOPngbWbQ9AuS7SK7U4PqEpRgkfPfFKYw92h-Rd4q-QGBuMyOjfnstKKon88LmiETFcEtGJeHLyny6tcBqfUU7-RgFwFV34d__YDhLmrLGm8QJe5BmCpyH3HrMvNpTGqQzrfPF_Ph-_2EQVSts8ZfFh3OlyyiVm2VsJ0FueXqm0BWwsj6jsjAF5NhCdVeinenWscVJEc9S_XfGkvjxMd4aKnTfaks_fUysuBAFxSCjJN9PBqijPSSPdZHgBQ0_l_zJfgpFwMiMgWVn_K5yOD8u-9eKg5IQ2RAf56UzoanzlZyCfs&t=AQIqJINonFoBa2T5MI4"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLy9O4mRF2qNOdL_gE7rfDHdk3tXAr-_--226dmZtWsXkj2fXB7dH7vSepp7tj8sZVrn2DSyNM6sNNm-KsaaCkmwLM_VedQQNcgiESx6V7MPw_YvBxdNRfqTaIV1tcxz332rYMeedFlcaAj7xa1S97fquuL3DkbIHUKwrhCUYL1FYCLIwvA8jXCHEkj3dmaYZ-sz_66XzoD9No7hdyt2VK0PPsnVFUfz6zRstccK5lKEjGBQ0pT4-y9K_Cimyl-IkCERcFEInY0vDGqpDUjVwmlZepuSmALtgN9wFu_oorChnu4RggEgt_qbFGPpwtu0Z-XqXlyjCErmblET164bOLwfqhRUzyOwUSp1brxXB4NIbTsDg6ZbS1ZbLXa3XR8TpFjlUcv2cf6PCeLFoJsjE036HZLAoDblISQa1dANOaIX6MKiwpGZaIR7iEWkq3VI7w&t=AQLbhtaDNWnZo76M2Jw"
           },
           {
             "ad_id": "120250526178970298",
@@ -3317,7 +3462,7 @@
             "purchases": 17,
             "category": "Modal / Tactel UW",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJLNKEP9U4SlSMdPQB1auDF9VYw1E08kBjwWAfoKwXVnKGjf4qCCBvmNuW2hdJBV9KANmqCFzaKIG64Z5Yh2eW43zZexZBHMPevrd_cUPQjpxnknq6UNfG91LrOkYAOVDdCmJx5bERtqEtvoGpgtybTayxr3m5gRGdc8nev9vHjdBnVkM1fTsJUec6iW30F823anOq44786hlc43rYJORiROROAYETLmgqTeQSs3UTw3_XHrh69tRtKcJ7b6HP6p9KA4k2jJUne8hXkefJTXSNvDcnBKMfWlo4zGtopSx8_2dnODYXUe5h7aP8TC1btX8v0ckaHRq4Gx6LG1DR16B8Ij4AEu6A76_711vhzRvqSSW543helbzjRcTylYCFa1cbi9X2fFlbAUNrMWaixWwiZbFspzmRyeBO9wxJYEiJ8cKk8TlXQSVPG44KmHn4U3OI&t=AQI8jhWiidjer8lmJ6U"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLYQ9c8gh2JDiRideA2u1TjXnHi-fXiWsqmTjl3uy82HA1koWMCWt6RUGeWVccvguMwdvCiy1hRCeTHQ2gGpfM8YzUOmpfbeOJlKsdihCHvq2Gb-nfmefvxv21vewiIcKhe5--y7HwXYgmHnt5XPwV0qzHG4pcR0GDHBufCVB1_-6Q7NbPaqpIB3gmrPrqkJ3vWzjFOGaDva6XVUSLrJ98E_p52P4Vcf9zsXFdWdvw3JBxcD0HO1HsG17RsnD91JLKpgoKjNh_JyFS8lbgW4JbZ4Enlo3k8uXrgRaHQkhGPbCX-Z_Ko93x4o2WQtYPQ4Bn1l1nKuEfzYSFA0F2mD0rWaJncvx33I-Juh5FoiJqSS8Y0hgIwKmd_TWEdWnYVrfcYQo-AkUQL4QeJELxGunMIbilHBZafrnZUN66mM8C2IT7EfuHMWXMBGcnaBSk1xDw&t=AQKKhNT7mWkM3UApRts"
           },
           {
             "ad_id": "120250505917020298",
@@ -3329,7 +3474,7 @@
             "purchases": 6,
             "category": "Jackets",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJ6566DapbGRUc9w1DAj_39odvDZuSR0VCwIrfQ_CdKRusF4czIx9Ko5iRFES2NSAbC3j2GwltufjLhCThEze50G5tIxVnaK18_ilv2iBmGa1i4tMQfRy-m7hO2Rgvp5_sG0QYvFcLss51fqDwY_vI3lXPvCv4l55mpOzCCiSNT3ShNgJ8KIVLN8ENpWTUvuhB4WLx9LXl5mPCcTZd7arBwnTZM3Wr_ExRb4OqcDz5MCENMgklcWAIh2g7hAO5HQsnANEPmROrtvXNHZNeyxJlZRW_BRUMsQT9_ecNofNYyQNNETqLgGDErqmyfO2w34nEX52ZkxZq9Nl3fIvOCuUDrHaMQPk_Ijei7FxwoFX0z_9wXKos_sOcJGFgGVZC4QLtEkSiQ4p1hm4rOADbXVA4GTBW5o8KltX6Wx1CNVBASr4Hj6dALEv93Z-NyQX0OSZk&t=AQJxsscIG57I1KM3eoM"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQI7aNPVez4pGTGYDvHn9vPgQwY0bH6V5l77qrQoUy5gndn57OhmlI6k_NkGIh9qwowVwxUPM1cT7RkuUKVEBel23emk6M_6p0bdIgZfSHjkehRhe-ux6NwJtAKeT9CPiirSdxYl8AqoXgFPRg7dT_lNCU9vUCyZOs1VNmA9laMO57HQchB8v02S_-DJGw_4g_3NleLCDRTPz0dkC5BHkN2ow9qW9qTDbfSOoyIqWhaTMET0jCrZrSi81bYc5lfr9N-hJcHZ6OID30P-M-mkmhz0IJyIL0wHHjoi3OXwFiIF5qVG-4MQlDoCbJbzyKp2SQu37wBB-xk7qZw4EZlnoDmNtb1CsZLw3WBQ_zD_tbxO_Msl6g_3uBF7dZZGCNbf1Suo1U6fVLEYTPsPoh4HIvB2DFHeLvW1B1WMHhyiB3RKCx1QhBPV0dd0IDc5TO0ZOnk&t=AQLD91nnu7MhRotu-KQ"
           },
           {
             "ad_id": "120250272289930298",
@@ -3341,7 +3486,7 @@
             "purchases": 5,
             "category": "Polos",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIhvb2MiXMjq4-vG_aWdHDtly1uKwPJVMECdOZavgWYLaz-bARPpqT86OojLsjOdax3qcaQOfQrA-35EhLl1sze5pab68P9ztAnnb48jWZdcsUtFR_F5jcYtRWbwlWed_pKOI8Z-xICpWSguMj4xqEDzkgUZwfRJrciX3yg98WWNkAaQviZ8UhV51jyYq0Gq98ShH5A2iCiUZAgdJoDoU8N_IZxmRUA49IVNkKuYX2QyekH10u0lnTMcWcOAeaqRx9rFtSyGQHdqvhCvEGPTcRyinfH96DgUio8nNnYgWTN-99OWZ-uYYJOS6sztwRQL72VXeyFIvIxO1aE7DGU6P7VsLwhCpANqUnIH3xW2Q0HZ3nl0_OodzdVTRXqYpyTuPrHpT6qOZZZ9oajASYJvhVU2vHutA_reRlL-7IYrXTsBv-lzIXutr1U7VAje9uDSKk&t=AQLf2fLXZ9H7nU-mEo4"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKF20KY63hsNwBTJ-L6HN0hw0VuNVsW5yRp7sWm2DYS3RqXYzip9BL8Nvla8cUoQ4-w2zUZu28kTCRlpoT5AuoFupUmbS1VNuVVRTn_m_cAMOu559sY-GVQavxu0Co4Bser2JAzOUjn-JCAhjFArb_cAvChSfhWQkk7IDuCXnxzBhtYKlt_hgA3ooXEXCalS-rFji0qqmg3-RMxMVZdmkLXojItBRYvlZkC-j_vsUftk-TV_1JJRlHTStHop8QeaE4LyVBTjDQaKuCtEqOg0lP9wOkowOrPt1lb6cR6Hy6MeaVR95dlhvysTGKESi6pYWVtI3U6YzTgCulIm7R8_xCf5obhMNBnd248e_iYbG_mhHGjnbAkUfvJ-fJkaIkVAAmnQf6I0NlKw3tSq5PpiL3xvuKnstWm5hf6Y0ZdJnfoWn4rTA7SquXwc6cl2onbvA4&t=AQI0Byym4Hd_jpQeLP0"
           },
           {
             "ad_id": "120250651079530298",
@@ -3353,7 +3498,7 @@
             "purchases": 23,
             "category": "Modal / Tactel UW",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKfY5IXM7-eFh-m-QQqBg5U8Eg_6UeLbYjjpxNP1IbygG11UhH_u9QxnID4rzBEeaDvXzt4RtHmTq3XtFwCpOCrPxipf6wGfcEP523_akIEAK2wp0L2QW729CIfG-bHQTWBXwWdvdJuJT5J_GgZngZNSheYmO7Un1P3kAorJDi3KX3SGJh9OA1dYPQYoPm-p4nJqwd-QEVOql5SCmODJhjJDTqFCgQzAOrE3Ju3kVAN5uUJiFjW-aIVZ8-sMObmvHQQLCNuwT9BHtDm2tTO1D5fjNRfjlm490ioVpHF3EN9CTiyW9QZ2QtgylKCoK3lWzHYB3y67pbjAabO3AsBlvF_HACTjKUq99wvm95mLN99jmzFKn3JHVj9LHdX5whxQLSd7LXG7UYJff9iFZFX3kN-4_5P_h1BVIKp0iQZy1vkQARjtCWOimjI88diZFlGUtU&t=AQKiPocF5HKUBHuyLoQ"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLD29y0AKaFgPDtGgUTDvC8ICnOmha_Ob_WUspN5x71lKoQS9m1dS-vKkxUnxd0iG6JAropjoQD1z4shJT3L5is6Iz1dDTx_sAHZvcN8yStfK7nTJ9ax9uEMy-JNkkgxGqB4ruKD-Y46SL5JSb7x4YFaDhUbW2MzrV01VNFmuRX2PG7fvYXlAyGY4a6GlnmIRR5WhMxTthrFf9TXxxWg3SInGC4qi4ZWSraXxIMsMUvtAhOkhrRT3mFqSIiAhHgYSLvoXWPGxgdZKveVzd5GzvpRhHFwaW6wBEUyHVcIPyvIK-rW3MGeSzu8pJd0nyPSfmjZoHZRsUbHyY5Gvsx4Gq6nmEb_BXhHo5RrbUuuHeo7CGUNCVBsKJT7HTMADtySPG39xmfQZyMZ6s-4HgIa1cAJ-mOWkvPA4wvncFVW8-IY4CGKyI3y5Jsr_Pvl2ZwoiI&t=AQIockocsYwRCirdk-I"
           }
         ],
         "decisions": [
@@ -3372,8 +3517,8 @@
             "ad_id": "120250336952170298",
             "ad_name": "November2026-The-Winter-Essential-AI-Thermal-R68-Static-Model-Internal-06.11.2026",
             "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-            "spend": 72482.27,
-            "roas": 1.4712,
+            "spend": 72491.39,
+            "roas": 1.471,
             "conv_value": 106632.7,
             "purchases": 63,
             "category": "Thermals",
@@ -3383,9 +3528,9 @@
             "ad_id": "120250504385690298",
             "ad_name": "November2026-Premium-Insulated-Puffer-Jackets-MB53-Static-Product-Romance-Internal-16.11.2026",
             "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
-            "spend": 69806.17,
-            "roas": 1.4873,
-            "conv_value": 103822.37,
+            "spend": 69817.54,
+            "roas": 1.4871,
+            "conv_value": 103822.35,
             "purchases": 37,
             "category": "Jackets",
             "tier": "notworking"
@@ -3394,9 +3539,9 @@
             "ad_id": "120250384807050298",
             "ad_name": "November2026-Soft-Hand-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-09.11.2026",
             "adset_name": "Pros-Flannel-Shirt-TSQ-Broad-Statics-06.11.2026",
-            "spend": 65307.03,
-            "roas": 1.3777,
-            "conv_value": 89973.52,
+            "spend": 65311.24,
+            "roas": 1.3776,
+            "conv_value": 89973.53,
             "purchases": 48,
             "category": "Flannel Shirt",
             "tier": "notworking"
@@ -3405,9 +3550,9 @@
             "ad_id": "120250248643430298",
             "ad_name": "November2026-Locks-In-The-Heat-AI-Thermal-R68-Static-Model-Internal-02.11.2026",
             "adset_name": "Pros-Thermals-TSQ-Broad-Statics-21.10.2026",
-            "spend": 43027.27,
-            "roas": 1.4781,
-            "conv_value": 63599.88,
+            "spend": 43050.47,
+            "roas": 1.4773,
+            "conv_value": 63599.85,
             "purchases": 34,
             "category": "Thermals",
             "tier": "notworking"
@@ -3427,9 +3572,9 @@
             "ad_id": "120250615449400298",
             "ad_name": "November2026-Three-Colours-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-23.11.2026",
             "adset_name": "Pros-Puffer-Jacket-TSQ-Broad-Statics-04.11.2026",
-            "spend": 30421.94,
-            "roas": 1.322,
-            "conv_value": 40216.33,
+            "spend": 30424.05,
+            "roas": 1.3219,
+            "conv_value": 40216.34,
             "purchases": 14,
             "category": "Jackets",
             "tier": "notworking"
@@ -3449,7 +3594,7 @@
             "ad_id": "120250685992970298",
             "ad_name": "November2026-One-Collab-145-East-AI-Denim-Jackets-MB32-Static-Creative-Flatlay-Internal-27.11.2026",
             "adset_name": "Pros-Denim-Jacket-TSQ-Broad-Statics-13.11.2026",
-            "spend": 14901.59,
+            "spend": 14902.27,
             "roas": 1.2503,
             "conv_value": 18631.75,
             "purchases": 6,
@@ -3468,48 +3613,48 @@
             "tier": "notworking"
           }
         ],
-        "all_spend": 22192409.91,
+        "all_spend": 22194840.8,
         "tier_ads": {
           "scaling": [
             {
               "n": "November2026-Denim-Outside-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-13.11.2026",
               "c": "Jackets",
-              "s": 565532,
+              "s": 565598,
               "r": 2.18,
               "u": 415
             },
             {
               "n": "November2026-Which-Colour-AI-Polar-Fleece-Jacket-MB13-Static-Creative-Flatlay-Internal-24.11.2026",
               "c": "Jackets",
-              "s": 245113,
+              "s": 245173,
               "r": 2.05,
               "u": 295
             },
             {
               "n": "November2026-Not-Grabbing-This-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-06.11.2026",
               "c": "5@999 Cotton UW",
-              "s": 194901,
+              "s": 194914,
               "r": 2.53,
               "u": 514
             },
             {
               "n": "November2026-Stocking-Up-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-24.11.2026",
               "c": "5@999 Cotton UW",
-              "s": 190559,
-              "r": 2.78,
+              "s": 190602,
+              "r": 2.77,
               "u": 616
             },
             {
               "n": "November2026-Waffle-Knit-Texture-AI-Henley-Tee-MB47-Static-Model-Internal-03.11.2026",
               "c": "Henley",
-              "s": 153775,
+              "s": 153776,
               "r": 2.13,
               "u": 153
             },
             {
               "n": "November2026-Dont-Let-This-One-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-16.11.2026",
               "c": "5@999 Cotton UW",
-              "s": 152035,
+              "s": 152049,
               "r": 2.94,
               "u": 491
             },
@@ -3530,35 +3675,35 @@
             {
               "n": "November2026-The-Layering-Combo-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-16.11.2026",
               "c": "Jackets",
-              "s": 75241,
+              "s": 75260,
               "r": 2.07,
               "u": 47
             },
             {
               "n": "November2026-Built-For-The-Freeze-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-06.11.2026",
               "c": "Jackets",
-              "s": 73685,
+              "s": 73697,
               "r": 2.66,
               "u": 58
             },
             {
               "n": "November2026-Its-Ultra-Light-AI-Puffer-Jackets-MB52-Static-Creative-Flatlay-Internal-04.11.2026",
               "c": "Jackets",
-              "s": 66278,
-              "r": 2.61,
+              "s": 66287,
+              "r": 2.6,
               "u": 57
             },
             {
               "n": "November2026-Canvas-Jacket-Now-Live-AI-Canvas-Jackets-MB43-Static-Creative-Flatlay-Internal-13.11.2026",
               "c": "Jackets",
-              "s": 62923,
+              "s": 62936,
               "r": 2.01,
               "u": 42
             },
             {
               "n": "November2026-More-Colours-AI-Puffer-Jackets-MB53-Static-Creative-Flatlay-Internal-05.11.2026",
               "c": "Jackets",
-              "s": 60915,
+              "s": 60918,
               "r": 2.61,
               "u": 51
             },
@@ -3579,14 +3724,14 @@
             {
               "n": "November2026-Two-Colours-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-18.11.2026",
               "c": "Jackets",
-              "s": 45153,
+              "s": 45158,
               "r": 2.62,
               "u": 37
             },
             {
               "n": "November2026-You-Can-Never-Go-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-13.11.2026",
               "c": "Jackets",
-              "s": 41890,
+              "s": 41892,
               "r": 2.39,
               "u": 38
             },
@@ -3614,7 +3759,7 @@
             {
               "n": "November2026-Youd-Be-Crazy-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-06.11.2026",
               "c": "5@999 Cotton UW",
-              "s": 31012,
+              "s": 31016,
               "r": 2.81,
               "u": 97
             },
@@ -3642,7 +3787,7 @@
             {
               "n": "November2026-Box-Full-Of-Good-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-25.11.2026",
               "c": "5@999 Cotton UW",
-              "s": 28632,
+              "s": 28633,
               "r": 4.03,
               "u": 116
             },
@@ -3663,14 +3808,14 @@
             {
               "n": "November2026-Warmth-Locked-In-AI-Thermal-R68-Static-Product-Romance-Internal-06.11.2026",
               "c": "Thermals",
-              "s": 28112,
+              "s": 28114,
               "r": 2.23,
               "u": 28
             },
             {
               "n": "November2026-Date-Night-AI-Half-Zip-Sweater-MB48-Static-Model-Internal-06.11.2026",
               "c": "Sweaters",
-              "s": 26736,
+              "s": 26739,
               "r": 2.09,
               "u": 26
             },
@@ -3684,14 +3829,14 @@
             {
               "n": "November2026-New-In-Denim-Jacket-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-13.11.2026",
               "c": "Jackets",
-              "s": 25741,
+              "s": 25742,
               "r": 3.19,
               "u": 29
             },
             {
               "n": "November2026-Half-Zip-AI-Half-Zip-Sweater-MB48-Static-Creative-Flatlay-Internal-02.11.2026",
               "c": "Sweaters",
-              "s": 24141,
+              "s": 24145,
               "r": 2.04,
               "u": 28
             },
@@ -3705,28 +3850,28 @@
             {
               "n": "November2026-Winters-Best-Colours-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-23.11.2026",
               "c": "Henley",
-              "s": 23805,
+              "s": 23813,
               "r": 2.34,
               "u": 28
             },
             {
               "n": "November2026-The-New-Puffer-Has-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-16.11.2026",
               "c": "Jackets",
-              "s": 22959,
-              "r": 2.94,
+              "s": 22978,
+              "r": 2.93,
               "u": 22
             },
             {
               "n": "November2026-Good-Colours-AI-Sweatpants-MB18-Static-Creative-Flatlay-Internal-19.11.2026",
               "c": "Sweatpants",
-              "s": 22789,
+              "s": 22795,
               "r": 3.82,
               "u": 62
             },
             {
               "n": "November2026-Salary-Credited-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-03.11.2026",
               "c": "5@999 Cotton UW",
-              "s": 22709,
+              "s": 22710,
               "r": 2.13,
               "u": 50
             },
@@ -3747,14 +3892,14 @@
             {
               "n": "November2026-Skip-Now-Regret-AI-Cotton-Underwear-Static-Product-Romance-Internal-24.11.2026",
               "c": "5@999 Cotton UW",
-              "s": 19040,
+              "s": 19041,
               "r": 2.67,
               "u": 54
             },
             {
               "n": "November2026-The-Collar-Makes-AI-Canvas-Jackets-MB43-Static-Creative-Flatlay-Internal-13.11.2026",
               "c": "Jackets",
-              "s": 18487,
+              "s": 18488,
               "r": 2.17,
               "u": 16
             },
@@ -3782,8 +3927,8 @@
             {
               "n": "November2026-100p-Fleece-Sweatpants-AI-Sweatpants-MB18-Static-Model-Internal-19.11.2026",
               "c": "Sweatpants",
-              "s": 14656,
-              "r": 3.99,
+              "s": 14668,
+              "r": 3.98,
               "u": 33
             },
             {
@@ -3854,7 +3999,7 @@
             {
               "n": "November2026-Suede-Collar-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-13.11.2026",
               "c": "Jackets",
-              "s": 9284,
+              "s": 9288,
               "r": 2.52,
               "u": 7
             },
@@ -3882,7 +4027,7 @@
             {
               "n": "November2026-984-Pieces-Gone-AI-Puffer-Jackets-MB52-Static-Creative-Flatlay-Internal-04.11.2026",
               "c": "Jackets",
-              "s": 7937,
+              "s": 7939,
               "r": 3.71,
               "u": 9
             },
@@ -3917,21 +4062,21 @@
             {
               "n": "November2026-Its-Time-To-Make-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-16.11.2026",
               "c": "5@999 Cotton UW",
-              "s": 6055,
+              "s": 6056,
               "r": 3.09,
               "u": 23
             },
             {
               "n": "November2026-Over-5-Million-Sold-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-25.11.2026",
               "c": "5@999 Cotton UW",
-              "s": 5699,
+              "s": 5700,
               "r": 2.33,
               "u": 14
             },
             {
               "n": "November2026-Zero-Bad-Choices-AI-Sweatpants-MB18-Static-Creative-Flatlay-Internal-04.11.2026",
               "c": "Sweatpants",
-              "s": 5655,
+              "s": 5657,
               "r": 3.04,
               "u": 11
             },
@@ -3945,7 +4090,7 @@
             {
               "n": "November2026-Time-To-Update-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-03.11.2026",
               "c": "5@999 Cotton UW",
-              "s": 5490,
+              "s": 5495,
               "r": 2.06,
               "u": 12
             },
@@ -3966,8 +4111,8 @@
             {
               "n": "November2026-Stays-Invisible-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-05.11.2026",
               "c": "Shapewear & Vest",
-              "s": 4511,
-              "r": 2.11,
+              "s": 4522,
+              "r": 2.1,
               "u": 7
             },
             {
@@ -3980,15 +4125,15 @@
             {
               "n": "November2026-Pattern-Play-Warmth-AI-Puffer-Jackets-MB53-Static-Creative-Flatlay-Internal-06.11.2026",
               "c": "Jackets",
-              "s": 4420,
+              "s": 4422,
               "r": 2.72,
               "u": 3
             },
             {
               "n": "November2026-Flannel-Under-Puffer-Over-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-16.11.2026",
               "c": "Jackets",
-              "s": 4388,
-              "r": 3.05,
+              "s": 4389,
+              "r": 3.04,
               "u": 4
             },
             {
@@ -4050,7 +4195,7 @@
             {
               "n": "November2026-The-Forecast-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-28.11.2026",
               "c": "Jackets",
-              "s": 3455,
+              "s": 3456,
               "r": 3.25,
               "u": 3
             },
@@ -4092,7 +4237,7 @@
             {
               "n": "November2026-Friday-Night-Ready-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-13.11.2026",
               "c": "Jackets",
-              "s": 2683,
+              "s": 2684,
               "r": 3.37,
               "u": 4
             },
@@ -4106,7 +4251,7 @@
             {
               "n": "November2026-You-Cannot-Go-To-The-AI-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-25.11.2026",
               "c": "Modal / Tactel UW",
-              "s": 2644,
+              "s": 2645,
               "r": 4.81,
               "u": 12
             },
@@ -4141,8 +4286,8 @@
             {
               "n": "November2026-Delhi-Winter-Handled-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-14.11.2026",
               "c": "Jackets",
-              "s": 2389,
-              "r": 5.39,
+              "s": 2391,
+              "r": 5.38,
               "u": 5
             },
             {
@@ -4218,7 +4363,7 @@
             {
               "n": "November2026-Trend-Alert-Brick-Brown-AI-Overshirt-MB49-Static-Creative-Flatlay-Internal-06.11.2026",
               "c": "Overshirt",
-              "s": 1939,
+              "s": 1940,
               "r": 3.96,
               "u": 3
             },
@@ -4409,70 +4554,70 @@
             {
               "n": "November2026-Outrun-The-Wind-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-05.11.2026",
               "c": "Jackets",
-              "s": 263742,
+              "s": 263743,
               "r": 1.64,
               "u": 171
             },
             {
               "n": "November2026-Warmth-Stays-In-AI-Thermal-R68-Static-Model-Internal-06.11.2026",
               "c": "Thermals",
-              "s": 251545,
+              "s": 251566,
               "r": 1.69,
               "u": 298
             },
             {
               "n": "November2026-The-Cold-Doesnt-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-23.11.2026",
               "c": "Jackets",
-              "s": 206873,
+              "s": 206962,
               "r": 1.92,
               "u": 143
             },
             {
               "n": "November2026-Four-Colours-AI-Henley-Tee-MB47-Static-Creative-Flatlay-Internal-02.11.2026",
               "c": "Henley",
-              "s": 194315,
+              "s": 194317,
               "r": 1.63,
               "u": 155
             },
             {
               "n": "November2026-Sub-Zero-Thermals-AI-Thermal-R68-Static-Creative-Flatlay-Internal-06.11.2026",
               "c": "Thermals",
-              "s": 177388,
+              "s": 177415,
               "r": 1.93,
               "u": 172
             },
             {
               "n": "November2026-Winter-Is-Coming-AI-Polar-Fleece-Jacket-MB13-Static-Product-Romance-Internal-24.11.2026",
               "c": "Jackets",
-              "s": 149396,
-              "r": 1.76,
+              "s": 149457,
+              "r": 1.75,
               "u": 182
             },
             {
               "n": "November2026-Trend-Alert-Caramel-Brown-AI-Canvas-Jackets-MB43-Static-Creative-Flatlay-Internal-13.11.2026",
               "c": "Jackets",
-              "s": 142524,
-              "r": 1.83,
+              "s": 142626,
+              "r": 1.82,
               "u": 93
             },
             {
               "n": "November2026-Since-Release-AI-Thermal-R68-Static-Product-Romance-Internal-02.11.2026",
               "c": "Thermals",
-              "s": 111556,
+              "s": 111576,
               "r": 1.81,
               "u": 97
             },
             {
               "n": "November2026-Winter-Without-AI-Puffer-Jackets-MB53-Static-Product-Romance-Internal-05.11.2026",
               "c": "Jackets",
-              "s": 93233,
+              "s": 93235,
               "r": 1.81,
               "u": 66
             },
             {
               "n": "November2026-The-Rsvp-Ready-AI-Canvas-Jackets-MB43-Static-Creative-Flatlay-Internal-13.11.2026",
               "c": "Jackets",
-              "s": 61111,
+              "s": 61115,
               "r": 1.72,
               "u": 43
             },
@@ -4486,7 +4631,7 @@
             {
               "n": "November2026-Classic-Blue-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-13.11.2026",
               "c": "Jackets",
-              "s": 56714,
+              "s": 56715,
               "r": 1.98,
               "u": 39
             },
@@ -4500,14 +4645,14 @@
             {
               "n": "November2026-The-Perfect-Christmas-AI-Half-Zip-Pullover-MB40-Static-Creative-Flatlay-Internal-30.11.2026",
               "c": "Hoodies",
-              "s": 53153,
+              "s": 53155,
               "r": 1.61,
               "u": 50
             },
             {
               "n": "November2026-Rating-Plaid-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-06.11.2026",
               "c": "Flannel Shirt",
-              "s": 47607,
+              "s": 47608,
               "r": 1.95,
               "u": 49
             },
@@ -4535,42 +4680,42 @@
             {
               "n": "November2026-The-Game-Is-Timeless-AI-Rugby-Polo-TShirt-CRW12-Static-Model-Internal-19.11.2026",
               "c": "Polos",
-              "s": 36684,
+              "s": 36685,
               "r": 1.56,
               "u": 26
             },
             {
               "n": "November2026-The-New-Puffer-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-14.11.2026",
               "c": "Jackets",
-              "s": 35277,
+              "s": 35311,
               "r": 1.99,
               "u": 28
             },
             {
               "n": "November2026-The-Hoodie-AI-Hoodie-Jacket-CRW4-Static-Creative-Flatlay-Internal-20.11.2026",
               "c": "Hoodies",
-              "s": 30023,
+              "s": 30024,
               "r": 1.63,
               "u": 30
             },
             {
               "n": "November2026-New-In-Corduroy-Canvas-AI-Canvas-Jackets-MB43-Static-Creative-Flatlay-Internal-16.11.2026",
               "c": "Jackets",
-              "s": 29674,
+              "s": 29677,
               "r": 1.86,
               "u": 22
             },
             {
               "n": "November2026-Collar-Up-Zip-AI-Polar-Fleece-Jacket-MB13-Static-Model-Internal-24.11.2026",
               "c": "Jackets",
-              "s": 29224,
+              "s": 29240,
               "r": 1.58,
               "u": 33
             },
             {
               "n": "November2026-Youre-Almost-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-24.11.2026",
               "c": "5@999 Cotton UW",
-              "s": 23494,
+              "s": 23499,
               "r": 1.83,
               "u": 46
             },
@@ -4591,7 +4736,7 @@
             {
               "n": "November2026-Good-Taste-Comes-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-09.11.2026",
               "c": "Flannel Shirt",
-              "s": 19667,
+              "s": 19668,
               "r": 1.59,
               "u": 15
             },
@@ -4654,7 +4799,7 @@
             {
               "n": "November2026-Meet-Your-To-Be-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-14.11.2026",
               "c": "Jackets",
-              "s": 4394,
+              "s": 4395,
               "r": 1.68,
               "u": 2
             },
@@ -4724,7 +4869,7 @@
             {
               "n": "November2026-Insulated-Warmth-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-23.11.2026",
               "c": "Jackets",
-              "s": 2606,
+              "s": 2608,
               "r": 0.0,
               "u": 0
             },
@@ -4759,7 +4904,7 @@
             {
               "n": "November2026-Sweat-All-You-Want-AI-Tactel-Underwear-TB3-Static-Creative-Flatlay-Internal-25.11.2026",
               "c": "Modal / Tactel UW",
-              "s": 2363,
+              "s": 2364,
               "r": 1.81,
               "u": 7
             },
@@ -4892,14 +5037,14 @@
             {
               "n": "November2026-1016-Pieces-Gone-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-24.11.2026",
               "c": "Jackets",
-              "s": 1700,
+              "s": 1701,
               "r": 2.42,
               "u": 1
             },
             {
               "n": "November2026-Most-Wanted-Fit-AI-Sweatpants-CRW11-Static-Product-Romance-Internal-20.11.2026",
               "c": "Sweatpants",
-              "s": 1661,
+              "s": 1662,
               "r": 0.94,
               "u": 3
             },
@@ -4911,18 +5056,18 @@
               "u": 1
             },
             {
+              "n": "November2026-Zip-It-Style-It-AI-Zipper-Hoodie-CRW5-Static-Creative-Flatlay-Internal-09.11.2026",
+              "c": "Hoodies",
+              "s": 1654,
+              "r": 1.19,
+              "u": 1
+            },
+            {
               "n": "November2026-Strong-Base-To-Start-AI-Thermal-R68-Static-Model-Internal-06.11.2026",
               "c": "Thermals",
               "s": 1654,
               "r": 0.33,
               "u": 0
-            },
-            {
-              "n": "November2026-Zip-It-Style-It-AI-Zipper-Hoodie-CRW5-Static-Creative-Flatlay-Internal-09.11.2026",
-              "c": "Hoodies",
-              "s": 1653,
-              "r": 1.19,
-              "u": 1
             },
             {
               "n": "November2026-One-Wont-Cut-AI-Sweatpants-CRW11-Static-Creative-Flatlay-Internal-20.11.2026",
@@ -4948,7 +5093,7 @@
             {
               "n": "November2026-New-Warmth-With-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-16.11.2026",
               "c": "Jackets",
-              "s": 1583,
+              "s": 1585,
               "r": 0.0,
               "u": 0
             },
@@ -5088,7 +5233,7 @@
             {
               "n": "November2026-Winter-Just-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-23.11.2026",
               "c": "Jackets",
-              "s": 1151,
+              "s": 1152,
               "r": 0.0,
               "u": 0
             },
@@ -5109,7 +5254,7 @@
             {
               "n": "November2026-Gift-Him-His-Next-AI-Puffer-Jackets-MB50-Static-Creative-Flatlay-Internal-27.11.2026",
               "c": "Jackets",
-              "s": 1124,
+              "s": 1126,
               "r": 0.0,
               "u": 0
             },
@@ -5135,17 +5280,17 @@
               "u": 2
             },
             {
+              "n": "November2026-The-Warmest-Gift-AI-Crewneck-Sweater-MB51-Static-Creative-Flatlay-Internal-28.11.2026",
+              "c": "Sweaters",
+              "s": 1055,
+              "r": 0.0,
+              "u": 1
+            },
+            {
               "n": "November2026-Your-Wardrobe-Wont-AI-Cotton-Underwear-Static-Creative-Flatlay-Internal-24.11.2026",
               "c": "5@999 Cotton UW",
               "s": 1051,
               "r": 1.0,
-              "u": 1
-            },
-            {
-              "n": "November2026-The-Warmest-Gift-AI-Crewneck-Sweater-MB51-Static-Creative-Flatlay-Internal-28.11.2026",
-              "c": "Sweaters",
-              "s": 1051,
-              "r": 0.0,
               "u": 1
             },
             {
@@ -5541,18 +5686,18 @@
               "u": 1
             },
             {
+              "n": "November2026-Walking-Away-From-AI-Hoodie-Jacket-CRW4-Static-Creative-Flatlay-Internal-20.11.2026",
+              "c": "Hoodies",
+              "s": 630,
+              "r": 0.0,
+              "u": 0
+            },
+            {
               "n": "November2026-Oversized-AI-Oversized-Hoodie-MB16-Static-Model-Internal-04.11.2026",
               "c": "Hoodies",
               "s": 629,
               "r": 1.73,
               "u": 1
-            },
-            {
-              "n": "November2026-Walking-Away-From-AI-Hoodie-Jacket-CRW4-Static-Creative-Flatlay-Internal-20.11.2026",
-              "c": "Hoodies",
-              "s": 629,
-              "r": 0.0,
-              "u": 0
             },
             {
               "n": "November2026-Ski-Season-AI-Polar-Fleece-Jacket-MB13-Static-Model-Internal-23.11.2026",
@@ -5564,7 +5709,7 @@
             {
               "n": "November2026-Kasol-To-Kashmir-AI-Puffer-Jackets-MB50-Static-Model-Internal-26.11.2026",
               "c": "Jackets",
-              "s": 621,
+              "s": 622,
               "r": 0.0,
               "u": 0
             },
@@ -5670,7 +5815,7 @@
               "n": "November2026-Olive-Green-Looks-Good-AI-Half-Zip-Sweater-MB48-Static-Model-Internal-08.11.2026",
               "c": "Sweaters",
               "s": 543,
-              "r": 13.36,
+              "r": 13.35,
               "u": 1
             },
             {
@@ -5781,8 +5926,8 @@
             {
               "n": "November2026-Most-Loved-Drop-Of-AI-Overshirt-MB49-Static-Creative-Flatlay-Internal-08.11.2026",
               "c": "Overshirt",
-              "s": 468,
-              "r": 3.52,
+              "s": 469,
+              "r": 3.51,
               "u": 1
             },
             {
@@ -5837,7 +5982,7 @@
             {
               "n": "November2026-Men-Ditch-Jeans-AI-All-Season-Sweatpants-MB42-Static-Creative-Flatlay-Internal-23.11.2026",
               "c": "Sweatpants",
-              "s": 440,
+              "s": 442,
               "r": 0.0,
               "u": 0
             },
@@ -6300,7 +6445,7 @@
               "n": "November2026-Unnoticeable-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-04.11.2026",
               "c": "Shapewear & Vest",
               "s": 234,
-              "r": 5.73,
+              "r": 5.71,
               "u": 1
             },
             {
@@ -6465,6 +6610,13 @@
               "u": 0
             },
             {
+              "n": "November2026-Currently-Crushing-AI-Canvas-Jackets-MB43-Static-Model-Internal-13.11.2026",
+              "c": "Jackets",
+              "s": 189,
+              "r": 0.0,
+              "u": 0
+            },
+            {
               "n": "November2026-Thats-What-Puffers-AI-Puffer-Jackets-MB50-Static-Product-Romance-Internal-28.11.2026",
               "c": "Jackets",
               "s": 186,
@@ -6481,13 +6633,6 @@
             {
               "n": "November2026-Stay-2-Degree-AI-Active-Coolmax-Tshirt-AT02-Static-Model-Internal-19.11.2026",
               "c": "Active Tees",
-              "s": 185,
-              "r": 0.0,
-              "u": 0
-            },
-            {
-              "n": "November2026-Currently-Crushing-AI-Canvas-Jackets-MB43-Static-Model-Internal-13.11.2026",
-              "c": "Jackets",
               "s": 185,
               "r": 0.0,
               "u": 0
@@ -7039,15 +7184,15 @@
               "u": 0
             },
             {
-              "n": "November2026-Units-Sold-In-The-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-05.11.2026",
-              "c": "Shapewear & Vest",
-              "s": 70,
+              "n": "November2026-Pick-These-Over-AI-All-Season-Sweatpants-MB42-Static-Creative-Flatlay-Internal-23.11.2026",
+              "c": "Sweatpants",
+              "s": 71,
               "r": 0.0,
               "u": 0
             },
             {
-              "n": "November2026-Pick-These-Over-AI-All-Season-Sweatpants-MB42-Static-Creative-Flatlay-Internal-23.11.2026",
-              "c": "Sweatpants",
+              "n": "November2026-Units-Sold-In-The-AI-Invisible-Vest-MB23-Static-Creative-Flatlay-Internal-05.11.2026",
+              "c": "Shapewear & Vest",
               "s": 70,
               "r": 0.0,
               "u": 0
@@ -7218,28 +7363,28 @@
             {
               "n": "November2026-The-Winter-Essential-AI-Thermal-R68-Static-Model-Internal-06.11.2026",
               "c": "Thermals",
-              "s": 72482,
+              "s": 72491,
               "r": 1.47,
               "u": 63
             },
             {
               "n": "November2026-Premium-Insulated-Puffer-Jackets-MB53-Static-Product-Romance-Internal-16.11.2026",
               "c": "Jackets",
-              "s": 69806,
+              "s": 69818,
               "r": 1.49,
               "u": 37
             },
             {
               "n": "November2026-Soft-Hand-AI-Flannel-Shirt-MB46-Static-Creative-Flatlay-Internal-09.11.2026",
               "c": "Flannel Shirt",
-              "s": 65307,
+              "s": 65311,
               "r": 1.38,
               "u": 48
             },
             {
               "n": "November2026-Locks-In-The-Heat-AI-Thermal-R68-Static-Model-Internal-02.11.2026",
               "c": "Thermals",
-              "s": 43027,
+              "s": 43050,
               "r": 1.48,
               "u": 34
             },
@@ -7253,7 +7398,7 @@
             {
               "n": "November2026-Three-Colours-AI-Puffer-Jackets-MB52-Static-Product-Romance-Internal-23.11.2026",
               "c": "Jackets",
-              "s": 30422,
+              "s": 30424,
               "r": 1.32,
               "u": 14
             },
@@ -7295,7 +7440,7 @@
             {
               "n": "November2026-Faux-Suede-Collar-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-18.11.2026",
               "c": "Jackets",
-              "s": 11593,
+              "s": 11594,
               "r": 1.41,
               "u": 6
             },
@@ -7456,7 +7601,7 @@
             {
               "n": "November2026-Your-Wardrobes-Next-AI-All-Season-Sweatpants-MB42-Static-Model-Internal-20.11.2026",
               "c": "Sweatpants",
-              "s": 4684,
+              "s": 4686,
               "r": 0.58,
               "u": 3
             },
@@ -7566,7 +7711,7 @@
             "group": "Innerwear",
             "emoji": "\ud83e\uddf4",
             "order": 1013,
-            "spend": 393830.6,
+            "spend": 393832.0,
             "counts": {
               "scaling": 8,
               "early": 8,
@@ -7579,7 +7724,7 @@
             "group": "Outerwear \u00b7 Topwear",
             "emoji": "\ud83d\udc55",
             "order": 3015,
-            "spend": 257269.81,
+            "spend": 257270.86,
             "counts": {
               "scaling": 0,
               "early": 2,
@@ -7592,7 +7737,7 @@
             "group": "5@999 Cotton UW",
             "emoji": "\ud83e\ude72",
             "order": 11,
-            "spend": 921541.56,
+            "spend": 921630.95,
             "counts": {
               "scaling": 13,
               "early": 15,
@@ -7618,7 +7763,7 @@
             "group": "Innerwear",
             "emoji": "\ud83e\uddba",
             "order": 1012,
-            "spend": 16487.01,
+            "spend": 16499.41,
             "counts": {
               "scaling": 0,
               "early": 2,
@@ -7631,7 +7776,7 @@
             "group": "Outerwear \u00b7 Bottomwear",
             "emoji": "\ud83d\udc56",
             "order": 4020,
-            "spend": 6558.93,
+            "spend": 6559.38,
             "counts": {
               "scaling": 0,
               "early": 2,
@@ -7670,7 +7815,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83e\uddd8",
             "order": 2003,
-            "spend": 113664.38,
+            "spend": 113691.12,
             "counts": {
               "scaling": 3,
               "early": 8,
@@ -7683,7 +7828,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83e\uddf6",
             "order": 2007,
-            "spend": 147375.47,
+            "spend": 147380.89,
             "counts": {
               "scaling": 0,
               "early": 7,
@@ -7696,7 +7841,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83e\udde5",
             "order": 2004,
-            "spend": 2884615.75,
+            "spend": 2885183.57,
             "counts": {
               "scaling": 14,
               "early": 13,
@@ -7709,7 +7854,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83c\udf21\ufe0f",
             "order": 2002,
-            "spend": 761771.99,
+            "spend": 761875.24,
             "counts": {
               "scaling": 1,
               "early": 2,
@@ -7735,7 +7880,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83d\udc55",
             "order": 2008,
-            "spend": 480556.98,
+            "spend": 480566.74,
             "counts": {
               "scaling": 2,
               "early": 2,
@@ -7748,7 +7893,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83e\udde3",
             "order": 2009,
-            "spend": 242954.14,
+            "spend": 242967.49,
             "counts": {
               "scaling": 6,
               "early": 7,
@@ -7761,7 +7906,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83d\udc54",
             "order": 2006,
-            "spend": 62528.21,
+            "spend": 62530.69,
             "counts": {
               "scaling": 1,
               "early": 7,
@@ -7774,7 +7919,7 @@
             "group": "Winter Overview",
             "emoji": "\ud83d\udfe5",
             "order": 2005,
-            "spend": 225947.77,
+            "spend": 225953.55,
             "counts": {
               "scaling": 0,
               "early": 0,
@@ -7799,7 +7944,7 @@
       },
       "no_prefix": {
         "ads": 14,
-        "spend": 105952.13,
+        "spend": 105957.42,
         "examples": [
           "Pros-MB23-Invisible-Vest-Creative-Flatlay-Under-Everything-Static-18.03.2026",
           "Pros-MB23-Invisible-Vest-Barely-There-Model-Static-27.03.2026",
@@ -7820,7 +7965,7 @@
             {
               "n": "November2026-Locks-In-The-Heat-AI-Thermal-R68-Static-Model-Internal-02.11.2026",
               "c": "Thermals",
-              "s": 43027,
+              "s": 43050,
               "r": 1.48,
               "from": "proving",
               "to": "notworking"
@@ -7828,7 +7973,7 @@
             {
               "n": "November2026-Faux-Suede-Collar-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-18.11.2026",
               "c": "Jackets",
-              "s": 11593,
+              "s": 11594,
               "r": 1.41,
               "from": "proving",
               "to": "notworking"
@@ -7870,7 +8015,7 @@
             {
               "n": "November2026-The-Collar-Makes-AI-Canvas-Jackets-MB43-Static-Creative-Flatlay-Internal-13.11.2026",
               "c": "Jackets",
-              "s": 18487,
+              "s": 18488,
               "r": 2.17,
               "from": "proving",
               "to": "scaling"
@@ -7896,7 +8041,7 @@
             {
               "n": "November2026-Sub-Zero-Thermals-AI-Thermal-R68-Static-Creative-Flatlay-Internal-06.11.2026",
               "c": "Thermals",
-              "s": 177388,
+              "s": 177415,
               "r": 1.93,
               "from": "scaling",
               "to": "proving"
@@ -7904,7 +8049,7 @@
             {
               "n": "November2026-Classic-Blue-AI-Denim-Jackets-MB44-Static-Creative-Flatlay-Internal-13.11.2026",
               "c": "Jackets",
-              "s": 56714,
+              "s": 56715,
               "r": 1.98,
               "from": "scaling",
               "to": "proving"
@@ -7912,7 +8057,7 @@
             {
               "n": "November2026-New-In-Corduroy-Canvas-AI-Canvas-Jackets-MB43-Static-Creative-Flatlay-Internal-16.11.2026",
               "c": "Jackets",
-              "s": 29674,
+              "s": 29677,
               "r": 1.86,
               "from": "scaling",
               "to": "proving"
@@ -8382,7 +8527,7 @@
             "purchases": 17,
             "category": "Modal / Tactel UW",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJLNKEP9U4SlSMdPQB1auDF9VYw1E08kBjwWAfoKwXVnKGjf4qCCBvmNuW2hdJBV9KANmqCFzaKIG64Z5Yh2eW43zZexZBHMPevrd_cUPQjpxnknq6UNfG91LrOkYAOVDdCmJx5bERtqEtvoGpgtybTayxr3m5gRGdc8nev9vHjdBnVkM1fTsJUec6iW30F823anOq44786hlc43rYJORiROROAYETLmgqTeQSs3UTw3_XHrh69tRtKcJ7b6HP6p9KA4k2jJUne8hXkefJTXSNvDcnBKMfWlo4zGtopSx8_2dnODYXUe5h7aP8TC1btX8v0ckaHRq4Gx6LG1DR16B8Ij4AEu6A76_711vhzRvqSSW543helbzjRcTylYCFa1cbi9X2fFlbAUNrMWaixWwiZbFspzmRyeBO9wxJYEiJ8cKk8TlXQSVPG44KmHn4U3OI&t=AQI8jhWiidjer8lmJ6U"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLYQ9c8gh2JDiRideA2u1TjXnHi-fXiWsqmTjl3uy82HA1koWMCWt6RUGeWVccvguMwdvCiy1hRCeTHQ2gGpfM8YzUOmpfbeOJlKsdihCHvq2Gb-nfmefvxv21vewiIcKhe5--y7HwXYgmHnt5XPwV0qzHG4pcR0GDHBufCVB1_-6Q7NbPaqpIB3gmrPrqkJ3vWzjFOGaDva6XVUSLrJ98E_p52P4Vcf9zsXFdWdvw3JBxcD0HO1HsG17RsnD91JLKpgoKjNh_JyFS8lbgW4JbZ4Enlo3k8uXrgRaHQkhGPbCX-Z_Ko93x4o2WQtYPQ4Bn1l1nKuEfzYSFA0F2mD0rWaJncvx33I-Juh5FoiJqSS8Y0hgIwKmd_TWEdWnYVrfcYQo-AkUQL4QeJELxGunMIbilHBZafrnZUN66mM8C2IT7EfuHMWXMBGcnaBSk1xDw&t=AQKKhNT7mWkM3UApRts"
           },
           {
             "ad_id": "120250272289930298",
@@ -8394,7 +8539,7 @@
             "purchases": 5,
             "category": "Polos",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIhvb2MiXMjq4-vG_aWdHDtly1uKwPJVMECdOZavgWYLaz-bARPpqT86OojLsjOdax3qcaQOfQrA-35EhLl1sze5pab68P9ztAnnb48jWZdcsUtFR_F5jcYtRWbwlWed_pKOI8Z-xICpWSguMj4xqEDzkgUZwfRJrciX3yg98WWNkAaQviZ8UhV51jyYq0Gq98ShH5A2iCiUZAgdJoDoU8N_IZxmRUA49IVNkKuYX2QyekH10u0lnTMcWcOAeaqRx9rFtSyGQHdqvhCvEGPTcRyinfH96DgUio8nNnYgWTN-99OWZ-uYYJOS6sztwRQL72VXeyFIvIxO1aE7DGU6P7VsLwhCpANqUnIH3xW2Q0HZ3nl0_OodzdVTRXqYpyTuPrHpT6qOZZZ9oajASYJvhVU2vHutA_reRlL-7IYrXTsBv-lzIXutr1U7VAje9uDSKk&t=AQLf2fLXZ9H7nU-mEo4"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKF20KY63hsNwBTJ-L6HN0hw0VuNVsW5yRp7sWm2DYS3RqXYzip9BL8Nvla8cUoQ4-w2zUZu28kTCRlpoT5AuoFupUmbS1VNuVVRTn_m_cAMOu559sY-GVQavxu0Co4Bser2JAzOUjn-JCAhjFArb_cAvChSfhWQkk7IDuCXnxzBhtYKlt_hgA3ooXEXCalS-rFji0qqmg3-RMxMVZdmkLXojItBRYvlZkC-j_vsUftk-TV_1JJRlHTStHop8QeaE4LyVBTjDQaKuCtEqOg0lP9wOkowOrPt1lb6cR6Hy6MeaVR95dlhvysTGKESi6pYWVtI3U6YzTgCulIm7R8_xCf5obhMNBnd248e_iYbG_mhHGjnbAkUfvJ-fJkaIkVAAmnQf6I0NlKw3tSq5PpiL3xvuKnstWm5hf6Y0ZdJnfoWn4rTA7SquXwc6cl2onbvA4&t=AQI0Byym4Hd_jpQeLP0"
           },
           {
             "ad_id": "120250651079530298",
@@ -8406,7 +8551,7 @@
             "purchases": 23,
             "category": "Modal / Tactel UW",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQKfY5IXM7-eFh-m-QQqBg5U8Eg_6UeLbYjjpxNP1IbygG11UhH_u9QxnID4rzBEeaDvXzt4RtHmTq3XtFwCpOCrPxipf6wGfcEP523_akIEAK2wp0L2QW729CIfG-bHQTWBXwWdvdJuJT5J_GgZngZNSheYmO7Un1P3kAorJDi3KX3SGJh9OA1dYPQYoPm-p4nJqwd-QEVOql5SCmODJhjJDTqFCgQzAOrE3Ju3kVAN5uUJiFjW-aIVZ8-sMObmvHQQLCNuwT9BHtDm2tTO1D5fjNRfjlm490ioVpHF3EN9CTiyW9QZ2QtgylKCoK3lWzHYB3y67pbjAabO3AsBlvF_HACTjKUq99wvm95mLN99jmzFKn3JHVj9LHdX5whxQLSd7LXG7UYJff9iFZFX3kN-4_5P_h1BVIKp0iQZy1vkQARjtCWOimjI88diZFlGUtU&t=AQKiPocF5HKUBHuyLoQ"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLD29y0AKaFgPDtGgUTDvC8ICnOmha_Ob_WUspN5x71lKoQS9m1dS-vKkxUnxd0iG6JAropjoQD1z4shJT3L5is6Iz1dDTx_sAHZvcN8yStfK7nTJ9ax9uEMy-JNkkgxGqB4ruKD-Y46SL5JSb7x4YFaDhUbW2MzrV01VNFmuRX2PG7fvYXlAyGY4a6GlnmIRR5WhMxTthrFf9TXxxWg3SInGC4qi4ZWSraXxIMsMUvtAhOkhrRT3mFqSIiAhHgYSLvoXWPGxgdZKveVzd5GzvpRhHFwaW6wBEUyHVcIPyvIK-rW3MGeSzu8pJd0nyPSfmjZoHZRsUbHyY5Gvsx4Gq6nmEb_BXhHo5RrbUuuHeo7CGUNCVBsKJT7HTMADtySPG39xmfQZyMZ6s-4HgIa1cAJ-mOWkvPA4wvncFVW8-IY4CGKyI3y5Jsr_Pvl2ZwoiI&t=AQIockocsYwRCirdk-I"
           },
           {
             "ad_id": "120250269457910298",
@@ -8418,7 +8563,7 @@
             "purchases": 70,
             "category": "Modal / Tactel UW",
             "tier": "scaling",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQL3B2dERJKtUpLJ1ukCkFo9SqMEGvWkLLDGLvNK98O0nOFkJ0YaXOYWxKvcELH3Bjl5OfqDhfUg_JTwQ1xLRNwX51HrovNJt72fveypYCHuIhk_BKrviZtbeyGY_BT6-nj4J8PWnypiBOGhYrJc9uXsohOsyn-u0IsUf4TY1Itng3D_9rNKmBWxUjLD_L6Pv1MoSwpgUnc0vB0pNwd5k60xKJh0KDoTTgm7tQqpgFlZ_aPGIBArkln4icfvBftuXNQJbi2wZ7qgFSc6jR6BRweZl6cJ1yQ_UX9oaWvi6AYw9tzohjYwIC-4JoC3DyXV87SLbVZim4LpfKOMTKVkuFGIezT9qjqAef7i7cROtSIU65IiGu-K5sHTr_L_ANnpggU0GAXXIlgqWzxZouJHkgX8ksrbm2IGQOgxzVzDKt8fEPZgGih9Z_UbSO1rwLna9So&t=AQIwg9Psynlh4T51C3I"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLYRgqKoBZqnoq-c2-8pOWeoopOJ7k_DEgCbB0m8nptZ11yJ_BCsw7MUGKqbBZlzbZ-PKkFEmPxo4xQiBA77kPPdDyHgv_uPV32PycRBbkzt0pE6X8rQYPDMbZ3htSTM3Qnv3vprj2N8dcVylTsjn4DmNySpSlBG3ZsaXdsg1nfY6DOl2MfCeXqkJCkwKmOWq1C4uMlHVmgZHTrZdqbZZmmuEwvhGn8ptbVJgUcbI__VDNVgwnEHlDAWnib8Mr_3iwrvipiy2LWJ1tgP_Cu32sK1fRkQ2qkCTdzZlwBpz0vMNZVihwCb9fvJzqpkvL-bHOf10vu7po42Dj11FG1D5_WCBxooqk0tAuONV3TB6YaC7CBCnQUnU8Sr4eru9Mp5eHJqrdBZkD5VAVS3DPQmXWSdmgdOyLWzIldS_3iC6qPEnawTxIT9mfT-vC3BZmnvvI&t=AQJSEPC5HNlrpOP9-zg"
           },
           {
             "ad_id": "120250527161290298",
@@ -8430,7 +8575,7 @@
             "purchases": 16,
             "category": "Denim Pants",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQJTTAF14armHNFo7jw5HQxwLOueSqxKWoyJshJYa1wyiI9oXo8QyGsI_DfdR8LxX8XshZ5nuGuuMN0WtfrO21i7NVPeALhfDJg-g6UFjtsfNvyeIZXBRSStF_yKotlhSNGZ_b8aLPUogaL6GViGcsB0s2xuM4Rvsd3CWv8GpHM-P_SiWNZmFhUpuAkVdEpGiX-BN3NI0ufUtTRDxB5uIlPknKV-iwCqVmQi7JeZoO-GTymfZOAif3-ssmNi82wyv71-VjGfW9ykREg9sXdf0RCaunpiyeWVGdx8ym-hBk_8ugxh6tkguBRQc7xCUKKRVbvuvXCRpi5xt2TAMmzTe1XPlK7jDzLY5L_BBg_iBNzSrNAWB4XVNS9aDR3dWoDQY0Be8j5k8TCg79sBwynyFKrOxUMYtZLb4wLMgcWyzVf7199aSgL145cta1MKfhLEdIE&t=AQIgK2vW2kxGn90c_cc"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQIGT76IWgOZ7IR9aN_pdweaILSquQ-uY64oTPlCURsXpzHgm6Sc8XnDITIQgCOqReZNUt6EEtunKkjzcdfkBbeuw5LNKxcXsDtEbwEtzHW3Kxy5r5lBs8UhGo4WE0b_XkqGc2KWwv7GxJpGRXcp4HMPQsNxhSGWaEyJPsBr2IQPgD8YjYAh1qrhDBX11KEZ_AXE88T6p2NurvA3k2HFgtMqJJW9Sjd2qWA7FUFKWQLVva9ijVJTGAXJA-T511tWxH7Y-tKfTAYu_MFdpXjinuIujQ8PVADgg_vdCE5qVWYB7qdzVbbqUXOLpFekzjNbouNbounC6Ax3DhwhZ9Dhhk1K4adqRhcvX6L55ZWq3UB3Rb8MExTm9lhVEO3jOlgMH4Djyyuo3yerkBbD1mNnL7tbPzoCepUr15rzWfunQqzLO4dlwQHZtDgzb67JiIwmdTc&t=AQKOHohj3YfRM-XjKqs"
           },
           {
             "ad_id": "120250387952440298",
@@ -8442,7 +8587,7 @@
             "purchases": 6,
             "category": "Barrel Pants",
             "tier": "early",
-            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLdGzv295RVDoBdpY_oi9ZAiqh1vhTeGMn0alS2-ZwNWoVMriROD4tuKFXOBlBz4izs6IS79ckT0YEuREgfOBy2YraEtXUusBsmTppBiNPk_1gZdOhjf2wGhBXRXyCX7Et5c_Fb4MnfSqbqyEFlAdjVU5QN2eLEJJJ6SeH0plHrSC7K5nNtq9vhFp1WYrnD74cg3p2BMgCUYSioZ9YJMxqj0JQhz4OGIfp4vS9o0G6r8M6nWqbp25s2EDZ_0nfcU1Y7yYSxBYl6pkm7paqEtowW29uNh5F3SdjTVDJNGiwILjN-ltmX4Y10QIxU-dijlAiBQfiftHhAi1lGYYbE5KVfBP4Sj4CqSddpfufP3iOD9M-zpwc_2s_85shegyDlTiZ7Uh5wMRH0rc7MdTFbXfSlRmWdkqDXulWJEazStlOsHv65AwGIsHe26NNPrT0blrI&t=AQJOX9RZoMxrVscwA1E"
+            "preview_url": "https://business.facebook.com/ads/api/preview_iframe.php?d=AQLZI_OSLUsW-KRyiWG3QiAyJXTzsHJ5Ao4ZaHCuyGwiMyIJHORFFr9LVL9Jp1gUaIQeb5bkUJHuwTY6uDY_CqcPPWh9ThX5jl_TeNrsyprC3j4gjFmjVfz6upKumqewHvTNKR71KG3DdLpgZOW3bj_a2KS8S0n_FEZfbh6yfaPGN20pzFznqH5EzTdQKPuSGJwFoGCKz2I9hyMOVRPx-cdUJVXvmuqAy65Tr06ta3pZCH28PxWUbFpwsn2MkmyEpoKVVcCveoH3Kt5-3tG5CCFq9Vxumy3pVpCu4hvMg9A3okf58Nf9YrVuIirBdnIcLKQYZUzpFItZ4pSRAc6Ry-cQ_xYiTgXz2YWLozfgyCFTU4XKJWCWZymG4Vopfy1lcONjseHttIPYCQDnR_I3IqhUkPAH5AJcTih06bPzUXgU6Vo3cOrZBXvvYEVI-YFAB1M&t=AQJ-uI03AgLmVRlf1_o"
           }
         ],
         "decisions": [
