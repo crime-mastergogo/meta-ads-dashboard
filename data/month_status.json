@@ -1,1 +1,1 @@
-{"ok": false, "error": "MetaAPIError: Meta API 400 (code 2/1504044): Service temporarily unavailable", "at": "2026-12-18T10:03:28.199842"}
+{"ok": false, "error": "MetaAPIError: Meta API 403 (code 4/1504022): Application request limit reached | rate limited for about 51 more minutes, giving up for this run", "at": "2026-12-19T09:44:12.458463"}
